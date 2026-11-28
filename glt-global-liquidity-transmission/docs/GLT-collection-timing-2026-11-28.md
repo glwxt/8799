@@ -55,3 +55,20 @@
 两次开工各晚约 5 小时 32 分、5 小时 19 分。主采集开工到写回约 33 秒，可判定主要延迟发生在运行之前，不能据此区分定时事件生成与 runner 排队。普通 Actions 列表可能有滞后，优先用[已筛选列表](https://github.com/glwxt/8799/actions/workflows/glt-fred-staging.yml?query=event%3Aschedule)定位后读 runner 日志、读回提交。
 
 后到批次 OK 10/10；准备金周均 2,963,667、Fed 周三资产 6,732,044、周三互换 145，三项均为 11/25 且与官方公报一致（百万美元）。[官方补充](https://github.com/glwxt/8799/blob/11d71f3aace139391ae6e83fab7249c340036da9/glt-global-liquidity-transmission/data/feeds/official_latest.json)的 11/25 DTS 财政部现金期末余额为 923,563 百万美元，较 11/24 减 34,827，和 Fed H.4.1 周三点一致，不是 902,038 的周均值；TWSE 11/27 净卖出 29,628,066,640 TWD 与归档一致。[资金流快照](https://github.com/glwxt/8799/blob/11d71f3aace139391ae6e83fab7249c340036da9/glt-global-liquidity-transmission/data/feeds/l4_scheduled_latest.json)已实采 JPX 11/16–20 周、与独立归档文件哈希相同，净流 −923,058,678,000 JPY；Farside 保留 11/12 已报小计 −61.8 百万美元及空的完整总额；ICI 仍为 403。新文只供后续报告，不回填 08:23 快照；首日时效失败不变。评分器有效输入 13%、可计分 0%，持续停发正式分。
+
+### GitHub REST 复核：延迟在对外运行记录出现之前
+
+从仓库公开 REST API 逐项核查。六次 `event` 都是 `schedule`；每行 `created_at` 和 `run_started_at` 相同。下列时间已经从 API 的 UTC 换算为台北时间，和日志首行（晚 0–1 秒，另见上文）不是同一字段。
+
+| 期次 | REST 原始运行 | 运行记录创建 | Job 实际开始 | 计划至记录创建 | 记录创建至 Job 开始 |
+| --- | --- | ---: | ---: | ---: | ---: |
+| 11/24 | [run](https://api.github.com/repos/glwxt/8799/actions/runs/45344094938) / [jobs](https://api.github.com/repos/glwxt/8799/actions/runs/45344094938/jobs) | 14:55:46 | 14:55:48 | 7:45:46 | 2 秒 |
+| 11/25 | [run](https://api.github.com/repos/glwxt/8799/actions/runs/45553319780) / [jobs](https://api.github.com/repos/glwxt/8799/actions/runs/45553319780/jobs) | 13:24:08 | 13:24:10 | 6:14:08 | 2 秒 |
+| 11/26 | [run](https://api.github.com/repos/glwxt/8799/actions/runs/45758493004) / [jobs](https://api.github.com/repos/glwxt/8799/actions/runs/45758493004/jobs) | 12:57:57 | 12:57:59 | 5:47:57 | 2 秒 |
+| 11/27 | [run](https://api.github.com/repos/glwxt/8799/actions/runs/45942937067) / [jobs](https://api.github.com/repos/glwxt/8799/actions/runs/45942937067/jobs) | 12:57:45 | 12:57:47 | 5:47:45 | 2 秒 |
+| 11/28 主 | [run](https://api.github.com/repos/glwxt/8799/actions/runs/46108770729) / [jobs](https://api.github.com/repos/glwxt/8799/actions/runs/46108770729/jobs) | 12:42:15 | 12:42:17 | 5:32:15 | 2 秒 |
+| 11/28 补 | [run](https://api.github.com/repos/glwxt/8799/actions/runs/46109817443) / [jobs](https://api.github.com/repos/glwxt/8799/actions/runs/46109817443/jobs) | 12:56:27 | 12:56:29 | 5:19:27 | 2 秒 |
+
+六次从运行记录创建到 Job 开始均只有 2 秒。从计划到记录创建却相差 5:19:27 至 7:45:46，可排除这六次主要耗在**对外已记录的**运行至 Job 阶段。GitHub 未公开早于 `created_at` 的 cron 内部生成、排队与调度细节，不指定内部故障原因。参见 [GitHub schedule 说明](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule)。验收仍以截点前可见的写回、数据日期与来源质量为准。
+
+11/29 07:05 台北的采集前基线锁在 [f3ffa1d](https://github.com/glwxt/8799/commit/f3ffa1df0b81b08fd1a0a7689c0a503883f9c7be)：FRED 最近为 11/28 23:10、OK 10/10、有效输入 13%、正式可计分 0%。这是计划前的基线，不判定本日迟到。11/29 08:00 早报前采集验收和 Muse 08:11:46 后的 #14 自动读回是两项不同测试。
