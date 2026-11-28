@@ -190,9 +190,15 @@ def jpx_workbook(raw, start, end):
         headers = [next(rows) for _ in range(7)]
         column = next(i for i, label in enumerate(headers[3])
                       if isinstance(label, str) and "Foreigners" in label)
-        if not all(label in str(headers[6][column + i])
-                   for i, label in enumerate(("Sales", "Purchases", "Balance"))):
-            raise ValueError("JPX foreign investor columns changed")
+        # The "Foreigners" header spans two four-column investor groups.
+        # T:W alone is foreign institutions, not the Tokyo/Nagoya foreign total.
+        group_count = 2
+        for i, group in enumerate(("Institutions", "Individuals")):
+            group_col = column + 4 * i
+            if (group not in str(headers[4][group_col])
+                    or not all(label in str(headers[6][group_col + j])
+                               for j, label in enumerate(("Sales", "Purchases", "Balance", "Total")))):
+                raise ValueError("JPX foreign investor subgroup columns changed")
         if "1,000 yen" not in str(headers[6][2]):
             raise ValueError("JPX source unit changed")
         market = None
@@ -201,20 +207,31 @@ def jpx_workbook(raw, start, end):
                 market = " ".join(str(row[1]).split())
             if not market or "Tokyo & Nagoya Markets" not in market or "Value" not in str(row[2]):
                 continue
-            sales, purchases, balance = row[column:column + 3]
-            if any(v is None or v == "" or v == "-" for v in (sales, purchases, balance)):
-                net = None
-            else:
-                if any(type(v) is not int for v in (sales, purchases, balance)):
+            breakdown = {}
+            for i, group in enumerate(("institutions", "individuals")):
+                group_col = column + 4 * i
+                sales, purchases, balance, turnover = row[group_col:group_col + 4]
+                values = (sales, purchases, balance, turnover)
+                if any(v is None or v in ("", "-", "–", "—") for v in values):
+                    breakdown[group] = None
+                    continue
+                if any(type(v) is not int for v in values):
                     raise ValueError("Unexpected JPX value cell")
-                if purchases - sales != balance:
-                    raise ValueError("JPX foreign investor purchases minus sales mismatch")
-                net = balance * 1000
+                if min(sales, purchases) < 0 or purchases - sales != balance or sales + purchases != turnover:
+                    raise ValueError("JPX foreign investor subgroup gross/net mismatch")
+                breakdown[group] = {"sales": sales * 1000, "purchases": purchases * 1000,
+                                    "net": balance * 1000}
+            complete = len(breakdown) == group_count and all(v is not None for v in breakdown.values())
+            totals = {key: sum(v[key] for v in breakdown.values()) if complete else None
+                      for key in ("sales", "purchases", "net")}
             return {
                 "indicator": "asia_equity_flow", "observation_date": end.isoformat(),
                 "period_start": start.isoformat(), "frequency": "weekly",
-                "unit": "JPY", "value": net, "status": "reported" if net is not None else "missing",
-                "scope": "JPX Tokyo and Nagoya markets aggregate, foreign investors",
+                "unit": "JPY", "value": totals["net"],
+                "status": "reported" if complete else "missing",
+                "scope": "JPX Tokyo and Nagoya markets aggregate, foreign institutions and individuals",
+                "sales": totals["sales"], "purchases": totals["purchases"],
+                "foreign_investor_breakdown_jpy": breakdown,
                 "market": "Japan", "published_at": None, "index_url": JPX,
             }
     finally:

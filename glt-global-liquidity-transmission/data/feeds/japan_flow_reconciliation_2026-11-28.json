@@ -1,0 +1,244 @@
+{
+  "schema": "glt-japan-flow-reconciliation-v1",
+  "verification_completed_at": "2026-11-28T15:06:37Z",
+  "eligible_for_official_score": false,
+  "jpx_cash": {
+    "scope": "Tokyo and Nagoya markets domestic common stocks, covered foreign institutions and individuals",
+    "frequency": "weekly",
+    "unit": "JPY",
+    "xlsx_unit": "JPY thousands",
+    "published_at": null,
+    "worksheet_cells": "Tokyo & Nagoya Markets › Value: T15:W15 institutions, X15:AA15 individuals; PDF page 4 full Foreigners row",
+    "archive_note": "Previous project snapshot recorded only the institutional subgroup; original archive preserved.",
+    "ja_links_latest": {
+      "xlsx": "https://www.jpx.co.jp/markets/statistics-equities/investor-type/t13vrt000002qfll-att/stock_1_w_20261116_20261120.xlsx",
+      "pdf": "https://www.jpx.co.jp/markets/statistics-equities/investor-type/t13vrt000002qfll-att/stock_1_w_20261116_20261120.pdf",
+      "same_bytes_as_en_within_format": true
+    },
+    "weeks": [
+      {
+        "period_start": "2026-10-19",
+        "period_end": "2026-10-23",
+        "workbook": {
+          "url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/vk0khi000002thzf-att/stock_1_w_20261019_20261023.xlsx",
+          "sha256": "c0e00b99e4ebe132251f19c4aef3803ca4ec793b70c5d1dfdeb1179fbb25821b"
+        },
+        "pdf": {
+          "url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/vk0khi000002thzf-att/stock_1_w_20261019_20261023.pdf",
+          "sha256": "2d6ca667e465ea52d95e7d75f9f428ff0a4ffb9e6e4845fa5106475bf81de346",
+          "page": 4
+        },
+        "foreign_institutions": {
+          "sales": 26914523552000,
+          "purchases": 26935550835000,
+          "net": 21027283000
+        },
+        "foreign_individuals": {
+          "sales": 70488741000,
+          "purchases": 73882716000,
+          "net": 3393975000
+        },
+        "all_foreign_matches_pdf": {
+          "sales": 26985012293000,
+          "purchases": 27009433551000,
+          "net": 24421258000
+        }
+      },
+      {
+        "period_start": "2026-10-26",
+        "period_end": "2026-10-30",
+        "workbook": {
+          "url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/vk0khi000002tvus-att/stock_1_w_20261026_20261030.xlsx",
+          "sha256": "82db4cfeb6695e995b7b4ada04a15e37783776536304cf08bb0e4eaf1d37ead3"
+        },
+        "pdf": {
+          "url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/vk0khi000002tvus-att/stock_1_w_20261026_20261030.pdf",
+          "sha256": "f7c479129d9794dfbb5a5474f215c5a36432282916c6e8bf38289e7b978e41af",
+          "page": 4
+        },
+        "foreign_institutions": {
+          "sales": 33942595979000,
+          "purchases": 33726990424000,
+          "net": -215605555000
+        },
+        "foreign_individuals": {
+          "sales": 79537527000,
+          "purchases": 77518683000,
+          "net": -2018844000
+        },
+        "all_foreign_matches_pdf": {
+          "sales": 34022133506000,
+          "purchases": 33804509107000,
+          "net": -217624399000
+        }
+      },
+      {
+        "period_start": "2026-11-02",
+        "period_end": "2026-11-06",
+        "workbook": {
+          "url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/vk0khi000002u47h-att/stock_1_w_20261102_20261106.xlsx",
+          "sha256": "371e8f5847c58374413a092e8424ed03476a6b7e5b724fc1ca76dbadcd0f1f43"
+        },
+        "pdf": {
+          "url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/vk0khi000002u47h-att/stock_1_w_20261102_20261106.pdf",
+          "sha256": "d3a8440dc53f40e494893555fa2fe300120b6d7fe62360db1eb32766e6daccd5",
+          "page": 4
+        },
+        "foreign_institutions": {
+          "sales": 32615809879000,
+          "purchases": 32545292205000,
+          "net": -70517674000
+        },
+        "foreign_individuals": {
+          "sales": 74856898000,
+          "purchases": 73972179000,
+          "net": -884719000
+        },
+        "all_foreign_matches_pdf": {
+          "sales": 32690666777000,
+          "purchases": 32619264384000,
+          "net": -71402393000
+        }
+      },
+      {
+        "period_start": "2026-11-09",
+        "period_end": "2026-11-13",
+        "workbook": {
+          "url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/vk0khi000002wtoi-att/stock_1_w_20261109_20261113.xlsx",
+          "sha256": "1d785a739808bb611cf5d1f30d57b906f25a87beba51d139ad7d79fab3c24069"
+        },
+        "pdf": {
+          "url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/vk0khi000002wtoi-att/stock_1_w_20261109_20261113.pdf",
+          "sha256": "b4af97b06c0f3f5cdf09203b3e00dfe1b5e73aa7600656b35f57903bbafb9b39",
+          "page": 4
+        },
+        "foreign_institutions": {
+          "sales": 33212384040000,
+          "purchases": 32902236631000,
+          "net": -310147409000
+        },
+        "foreign_individuals": {
+          "sales": 88954061000,
+          "purchases": 86614219000,
+          "net": -2339842000
+        },
+        "all_foreign_matches_pdf": {
+          "sales": 33301338101000,
+          "purchases": 32988850850000,
+          "net": -312487251000
+        }
+      },
+      {
+        "period_start": "2026-11-16",
+        "period_end": "2026-11-20",
+        "workbook": {
+          "url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/vk0khi000002x65f-att/stock_1_w_20261116_20261120.xlsx",
+          "sha256": "c2d3eaebeb79949877255e7c8ca5146a4083cb9e66bf6118b12f8b87ddb4c8c5"
+        },
+        "pdf": {
+          "url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/vk0khi000002x65f-att/stock_1_w_20261116_20261120.pdf",
+          "sha256": "25ff6a96423de3b5df2c92de4cfe8447febf8d0543f9711d3304c759d1ab4a2f",
+          "page": 4
+        },
+        "foreign_institutions": {
+          "sales": 30814944424000,
+          "purchases": 29891885746000,
+          "net": -923058678000
+        },
+        "foreign_individuals": {
+          "sales": 77480738000,
+          "purchases": 81695686000,
+          "net": 4214948000
+        },
+        "all_foreign_matches_pdf": {
+          "sales": 30892425162000,
+          "purchases": 29973581432000,
+          "net": -918843730000
+        }
+      }
+    ]
+  },
+  "ose_futures": {
+    "period_start": "2026-11-16",
+    "period_end": "2026-11-20",
+    "published_at": null,
+    "frequency": "weekly",
+    "unit": "JPY traded notional, not cash flow",
+    "scope": "Five OSE equity index future products, category 60 foreign investors, amount code 2, cycle 1",
+    "csv": {
+      "url": "https://www.jpx.co.jp/markets/statistics-derivatives/sector/t13vrt000002qff8-att/Tousi_DV_W_20261116_20261120.csv",
+      "sha256": "1c4f4a63e16cbf3225a545402060242b610b03cb637ba7f0a37404b7781886ba"
+    },
+    "pdf": {
+      "url": "https://www.jpx.co.jp/markets/statistics-derivatives/sector/t13vrt000002qff8-att/Tousi_DV_pdf_W_20261116_20261120.pdf",
+      "sha256": "8754a678f48d98fabf74fa346bc50cda1e3ecd472934d288dc4dbefc4488a695"
+    },
+    "products": [
+      {
+        "code": "301",
+        "product": "Nikkei 225",
+        "sales": 12782447165442,
+        "purchases": 13535437560566,
+        "net": 752990395124
+      },
+      {
+        "code": "313",
+        "product": "Nikkei 225 mini",
+        "sales": 20767416414576,
+        "purchases": 20715587386976,
+        "net": -51829027600
+      },
+      {
+        "code": "331",
+        "product": "Nikkei 225 Micro",
+        "sales": 2915061384600,
+        "purchases": 2896391788250,
+        "net": -18669596350
+      },
+      {
+        "code": "314",
+        "product": "TOPIX",
+        "sales": 12098118804221,
+        "purchases": 12373728130020,
+        "net": 275609325799
+      },
+      {
+        "code": "316",
+        "product": "mini-TOPIX",
+        "sales": 450099201200,
+        "purchases": 442553959650,
+        "net": -7545241550
+      }
+    ],
+    "selected_five_net_traded_notional": 950555855423
+  },
+  "mof_portfolio_liabilities": {
+    "scope": "Nonresident securities transactions reported by designated major investors",
+    "url": "https://www.mof.go.jp/english/policy/international_policy/reference/itn_transactions_in_securities/week.pdf",
+    "rolling_url": true,
+    "sha256": "8879866dd8381ec29376a4ac22a865d43d20cd527d999f91ad26ace6546f8959",
+    "release_date_japan": "2026-11-27",
+    "scheduled_release_at": "2026-11-26T23:50:00Z",
+    "published_at": null,
+    "period_start": "2026-11-15",
+    "period_end": "2026-11-21",
+    "frequency": "weekly",
+    "published_unit": "100 million JPY",
+    "equity_and_investment_fund_shares_net": -5716,
+    "long_term_debt_net": 2085,
+    "short_term_debt_net": -17864,
+    "total_net": -21495,
+    "prior_week_revised_equity_and_fund_shares_net": -2380,
+    "rounding": "Retain published net; gross figures rounded independently."
+  },
+  "taiwan_gdp": {
+    "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/236908/news11511.pdf",
+    "sha256": "fb435454d6e2b10ac8f7db5ebb1b16dbafa17512c9bebf6faa9ebd9a52e25255",
+    "published_at": "2026-11-27T16:00:00+08:00",
+    "q3_preliminary_gdp_yoy_pct": 14.39,
+    "q3_preliminary_minus_advance_pp": 0.03,
+    "full_year_2026_growth_forecast_pct": 13.28,
+    "full_year_forecast_revision_pp": 2.23,
+    "lookahead_warning": "Publication after November 27 local equities close; can inform later sessions, cannot explain the already closed session as published news."
+  }
+}
