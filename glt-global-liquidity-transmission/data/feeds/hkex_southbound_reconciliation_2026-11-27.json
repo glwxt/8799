@@ -1,0 +1,113 @@
+{
+  "schema": "glt-hkex-dated-reconciliation-v1",
+  "retrieved_at": "2026-11-28T20:14:36.992756+00:00",
+  "published_at": null,
+  "eligible_for_official_score": false,
+  "unit": "HKD million",
+  "scope": "Two Southbound Stock Connect routes; not overall HK foreign net flow",
+  "northbound_signed_aggregate_net": null,
+  "comparison": "Ten channel pairs, buy sell and gross agree to the precision of the earlier SSE/SZSE source (0.01 HKD 100 million). No directional inference from northbound gross or quota.",
+  "rows": [
+    {
+      "date": "2026-11-23",
+      "url": "https://www.hkex.com.hk/chi/csm/DailyStat/data_tab_daily_20261123c.js",
+      "sha256": "567090abfdd2c9a6b60c4cf776cd1acb2bfb6744b7e46316b3a7a2babb7c96b8",
+      "channels": {
+        "shanghai_link": {
+          "buy": "27709.31",
+          "sell": "30156.53",
+          "reported_gross": "57865.84",
+          "derived_net": "-2447.22"
+        },
+        "shenzhen_link": {
+          "buy": "15261.15",
+          "sell": "22441.31",
+          "reported_gross": "37702.46",
+          "derived_net": "-7180.16"
+        }
+      },
+      "derived_net": "-9627.38"
+    },
+    {
+      "date": "2026-11-24",
+      "url": "https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261124e.js",
+      "sha256": "b7b8865cb937679b9cfd0a78401d16ef41aa999462eea5bc3917171166617e21",
+      "channels": {
+        "shanghai_link": {
+          "buy": "28540.54",
+          "sell": "25035.88",
+          "reported_gross": "53576.42",
+          "derived_net": "3504.66"
+        },
+        "shenzhen_link": {
+          "buy": "16475.15",
+          "sell": "13776.43",
+          "reported_gross": "30251.58",
+          "derived_net": "2698.72"
+        }
+      },
+      "derived_net": "6203.38"
+    },
+    {
+      "date": "2026-11-25",
+      "url": "https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261125e.js",
+      "sha256": "fa7b46f4058f0f6ce4a6e8e911a95044e9ec2e19a80cc0f904a254c36e0ffc09",
+      "channels": {
+        "shanghai_link": {
+          "buy": "28980.15",
+          "sell": "24970.27",
+          "reported_gross": "53950.42",
+          "derived_net": "4009.88"
+        },
+        "shenzhen_link": {
+          "buy": "17592.49",
+          "sell": "15168.04",
+          "reported_gross": "32760.53",
+          "derived_net": "2424.45"
+        }
+      },
+      "derived_net": "6434.33"
+    },
+    {
+      "date": "2026-11-26",
+      "url": "https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261126e.js",
+      "sha256": "5083c7be501feecbb89efde2276e4025c58670c57c6f710e2d4da122078aa7f8",
+      "channels": {
+        "shanghai_link": {
+          "buy": "19211.87",
+          "sell": "29809.87",
+          "reported_gross": "49021.74",
+          "derived_net": "-10598.00"
+        },
+        "shenzhen_link": {
+          "buy": "10261.66",
+          "sell": "21014.52",
+          "reported_gross": "31276.18",
+          "derived_net": "-10752.86"
+        }
+      },
+      "derived_net": "-21350.86"
+    },
+    {
+      "date": "2026-11-27",
+      "url": "https://www.hkex.com.hk/chi/csm/DailyStat/data_tab_daily_20261127c.js",
+      "sha256": "3617c782e5ccd1498e841dffc289ceec454e58f1fd950fbd54a7b76ebcd2c923",
+      "channels": {
+        "shanghai_link": {
+          "buy": "37284.19",
+          "sell": "36091.41",
+          "reported_gross": "73375.60",
+          "derived_net": "1192.78"
+        },
+        "shenzhen_link": {
+          "buy": "19926.61",
+          "sell": "16532.82",
+          "reported_gross": "36459.43",
+          "derived_net": "3393.79"
+        }
+      },
+      "derived_net": "4586.57"
+    }
+  ],
+  "weekly_net": "-13753.96"
+}
