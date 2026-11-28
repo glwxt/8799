@@ -1,0 +1,265 @@
+{
+  "retrieved_at": "2026-11-28T17:12:36.429982+00:00",
+  "unit": "TWD nominal",
+  "series": "TWSE 外資及陸資(不含外資自營商)",
+  "calendar": {
+    "url": "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20261030&response=json",
+    "sha256": "12540502bc77fe7a4a27da1967f668dd2e79a89a98992a1d2ea0099d7cd97aa7"
+  },
+  "published_at": null,
+  "rows": [
+    {
+      "date": "2026-10-01",
+      "buy": 316713635850,
+      "sell": 294776306978,
+      "net": 21937328872,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261001&type=day&response=json",
+      "sha256": "d45e541a57b2915fca669db8c4c6dfbeba06512f034d3405957028fb1fda73b2",
+      "title": "115年10月01日 三大法人買賣金額統計表"
+    },
+    {
+      "date": "2026-10-02",
+      "buy": 319746934396,
+      "sell": 317125134434,
+      "net": 2621799962,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261002&type=day&response=json",
+      "sha256": "69a27dbd57f1250df4e95feee8db632e25c1e4c74466ffa7397cb7ca90efc7f3",
+      "title": "115年10月02日 三大法人買賣金額統計表"
+    },
+    {
+      "date": "2026-10-05",
+      "buy": 440691306171,
+      "sell": 368794697926,
+      "net": 71896608245,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261005&type=day&response=json",
+      "sha256": "74c13d4c54ff65822fa8e958fda009050467a33571162e1737d508be8c6ff992",
+      "title": "115年10月05日 三大法人買賣金額統計表"
+    },
+    {
+      "date": "2026-10-06",
+      "buy": 361368559612,
+      "sell": 368025901222,
+      "net": -6657341610,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261006&type=day&response=json",
+      "sha256": "23a90a836454e7f004f53d9ed31d3d6e106e17682a0155e6bc5d2daa66c73379",
+      "title": "115年10月06日 三大法人買賣金額統計表"
+    },
+    {
+      "date": "2026-10-07",
+      "buy": 330798361443,
+      "sell": 343842247808,
+      "net": -13043886365,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261007&type=day&response=json",
+      "sha256": "26367673cc5decf86252416aac737061032a11e0b42889372b47904e2363f440",
+      "title": "115年10月07日 三大法人買賣金額統計表"
+    },
+    {
+      "date": "2026-10-08",
+      "buy": 286056136234,
+      "sell": 361908429724,
+      "net": -75852293490,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261008&type=day&response=json",
+      "sha256": "c31bab715f3422ffc852f9ed6b5e1711d8ad370af0c9a08100b2e82271bd78b6",
+      "title": "115年10月08日 三大法人買賣金額統計表"
+    },
+    {
+      "date": "2026-10-12",
+      "buy": 312724764934,
+      "sell": 364922911390,
+      "net": -52198146456,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261012&type=day&response=json",
+      "sha256": "050834260c5cdd34bc17281e360fdca8d2446e62e4311653a40aeec4b047bdfd",
+      "title": "115年10月12日 三大法人買賣金額統計表"
+    },
+    {
+      "date": "2026-10-13",
+      "buy": 342184505336,
+      "sell": 507475013421,
+      "net": -165290508085,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261013&type=day&response=json",
+      "sha256": "10b781b173d1bbae629bb8f47d347a81ebfb5a0b4dbe86fcc3c3f3b4bfabf460",
+      "title": "115年10月13日 三大法人買賣金額統計表"
+    },
+    {
+      "date": "2026-10-14",
+      "buy": 383378736978,
+      "sell": 403416077606,
+      "net": -20037340628,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261014&type=day&response=json",
+      "sha256": "5425ec2044c707602bd49302ace4de48b71c7b7500dd4d11b60fadcb32c38f37",
+      "title": "115年10月14日 三大法人買賣金額統計表"
+    },
+    {
+      "date": "2026-10-15",
+      "buy": 379111402669,
+      "sell": 681666886727,
+      "net": -302555484058,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261015&type=day&response=json",
+      "sha256": "e320baeae136d66e04d442d1feb1586e95a22e80b9db5ac430362bb65931fd00",
+      "title": "115年10月15日 三大法人買賣金額統計表"
+    },
+    {
+      "date": "2026-10-16",
+      "buy": 356324360692,
+      "sell": 402471523529,
+      "net": -46147162837,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261016&type=day&response=json",
+      "sha256": "342919252c7a655a9fbd1b06e95e74527149a6f862b07c1a41709ab98c60b639",
+      "title": "115年10月16日 三大法人買賣金額統計表"
+    },
+    {
+      "date": "2026-10-19",
+      "buy": 276460340925,
+      "sell": 353203076694,
+      "net": -76742735769,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261019&type=day&response=json",
+      "sha256": "4562291155f5717ba7793a100360094d523319b8872ea4071caf420067ae6cd6",
+      "title": "115年10月19日 三大法人買賣金額統計表"
+    },
+    {
+      "date": "2026-10-20",
+      "buy": 248675549542,
+      "sell": 328215241938,
+      "net": -79539692396,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261020&type=day&response=json",
+      "sha256": "9302f828a94a7f9da051b31cdfcdc6b5f8166ace9a8d03de12255a144668a03b",
+      "title": "115年10月20日 三大法人買賣金額統計表"
+    },
+    {
+      "date": "2026-10-21",
+      "buy": 347069351600,
+      "sell": 344830441784,
+      "net": 2238909816,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261021&type=day&response=json",
+      "sha256": "416513a091e09741d3d483a85114a4f12b51ef32053a651ef95e19e198910e7d",
+      "title": "115年10月21日 三大法人買賣金額統計表"
+    },
+    {
+      "date": "2026-10-22",
+      "buy": 304133658440,
+      "sell": 385715759892,
+      "net": -81582101452,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261022&type=day&response=json",
+      "sha256": "6e6d727e42eb1fce0589560dff57ccc97e26e8d2a7b8f7acdb7c528585e70fa4",
+      "title": "115年10月22日 三大法人買賣金額統計表"
+    },
+    {
+      "date": "2026-10-27",
+      "buy": 514123007104,
+      "sell": 522161880243,
+      "net": -8038873139,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261027&type=day&response=json",
+      "sha256": "73a5f6fed6d8fea9356e6cedd73d072121e5cc226602462c2844011c335b268a",
+      "title": "115年10月27日 三大法人買賣金額統計表"
+    },
+    {
+      "date": "2026-10-28",
+      "buy": 326204972366,
+      "sell": 310248352578,
+      "net": 15956619788,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261028&type=day&response=json",
+      "sha256": "4120546bbb079ef17f172e0d287845773533833f9421cd6d9a61c2fd8862cf8b",
+      "title": "115年10月28日 三大法人買賣金額統計表"
+    },
+    {
+      "date": "2026-10-29",
+      "buy": 285346964081,
+      "sell": 354162240591,
+      "net": -68815276510,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261029&type=day&response=json",
+      "sha256": "0c6541589817d7408912635c5dd247403b967b911072337eb0feec359958acbb",
+      "title": "115年10月29日 三大法人買賣金額統計表"
+    },
+    {
+      "date": "2026-10-30",
+      "buy": 340478117346,
+      "sell": 452945367240,
+      "net": -112467249894,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261030&type=day&response=json",
+      "sha256": "6074c56c48af944b3cf03744f12d5883fb7ca37c28160e866705027be6fe4272",
+      "title": "115年10月30日 三大法人買賣金額統計表"
+    }
+  ],
+  "daily_sum": {
+    "buy": 6471590665719,
+    "sell": 7465907491725,
+    "net": -994316826006
+  },
+  "monthly_row": {
+    "date": null,
+    "buy": 6471590665719,
+    "sell": 7465907491725,
+    "net": -994316826006,
+    "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?monthDate=20261001&type=month&response=json",
+    "sha256": "cd16d22102b02e4ade7113bc689865cb555f029732779b4128a8f114d6485c7d",
+    "title": "115年10月01日至115年10月30日 三大法人買賣金額統計表"
+  },
+  "daily_sum_minus_monthly_row": {
+    "buy": 0,
+    "sell": 0,
+    "net": 0
+  },
+  "schema": "glt-taiwan-cross-border-2026-10-v1",
+  "eligible_for_official_score": false,
+  "fsc": {
+    "unit_stock": "100 million TWD",
+    "unit_remittance": "100 million USD",
+    "report_date_october": "2026-11-05",
+    "report_date_september": "2026-10-05",
+    "first_published_at": null,
+    "sources": [
+      {
+        "url": "https://www.sfb.gov.tw/uploaddowndoc?file=news%2F202611051622290.pdf&filedisplay=115%E5%B9%B410%E6%9C%88-%E5%A4%96%E8%B3%87%E6%96%B0%E8%81%9E%E7%A8%BF-%E4%B8%AD%E6%96%87.pdf&flag=doc",
+        "sha256": "131c83b1036d60248720b24a08191a9880bded81b2bce5b67f9ab0c7e261c43c"
+      },
+      {
+        "url": "https://www.sfb.gov.tw/uploaddowndoc?file=news%2F202610051620190.pdf&filedisplay=115%E5%B9%B410%E6%9C%88-%E5%A4%96%E8%B3%87%E6%96%B0%E8%81%9E%E7%A8%BF-%E4%B8%AD%E6%96%87.pdf&flag=doc",
+        "sha256": "a4dad224567d64aa4cd85a2a2d9ba2c80cde8e5f7e6a3308ce9778cd02044ada"
+      }
+    ],
+    "october_remittance_net": -64.61,
+    "january_october_remittance_net": 1019.29,
+    "september_remittance_net": 178.7,
+    "january_september_remittance_net": 1083.9,
+    "jan_oct_stock_net": {
+      "listed": -21018.14,
+      "otc": -1928.96,
+      "total": -22947.1
+    },
+    "jan_sep_stock_net": {
+      "listed": -12259.27,
+      "otc": -1266.02,
+      "total": -13525.29
+    },
+    "october_stock_net_implied_by_ytd_difference": {
+      "listed": -8758.87,
+      "otc": -662.94,
+      "total": -9421.81
+    },
+    "twse_month_net_minus_fsc_implied_month_listed_twd": -118429826006
+  },
+  "cbc_remittance": {
+    "source_url": "https://lis.ly.gov.tw/lydbmeetr/uploadn/115/1151028/401.pdf#page=36",
+    "sha256": "1944cf938987c052a45d6d42b2ff2277d6d09ff98de033e1093eaf9e4ba26c7a",
+    "report_date": "2026-10-28",
+    "unit": "100 million USD",
+    "basis": "cash flow; distinct from FSC asset-side measure per CBC note",
+    "first_published_at": null,
+    "jan_jun_net": -233,
+    "jul_1_to_oct_21_net": -543,
+    "jan_to_oct_21_net_sum": -776,
+    "nov_20_context_url": "https://www.cbc.gov.tw/tw/cp-302-194215-1e291-1.html"
+  },
+  "cbc_reserves": {
+    "source_url": "https://www.cbc.gov.tw/tw/cp-302-194150-5dd50-1.html",
+    "sha256": "ebe5f1ef8ff6997eba05e132082e1ddc0466565d61771c4ece9e7863d1ff1202",
+    "release_date": "2026-11-05",
+    "month_end": "2026-10-31",
+    "unit": "100 million USD",
+    "outstanding": 5964.37,
+    "monthly_change": -43.08,
+    "foreign_held_securities_at_market_prices_plus_twd_deposits": 17426,
+    "november_next_release_scheduled_at": "2026-12-04T16:20:00+08:00",
+    "not_cross_border_flow": true
+  }
+}
