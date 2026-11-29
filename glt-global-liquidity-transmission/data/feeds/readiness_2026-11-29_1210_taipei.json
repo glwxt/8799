@@ -1,0 +1,155 @@
+{
+  "method_version": "V1.0",
+  "asof": "2026-11-29T04:10:00+00:00",
+  "raw_input_coverage": 0.13,
+  "score_coverage": 0,
+  "official_publishable": false,
+  "layers": {
+    "L1": {
+      "raw_input_points": 13,
+      "scorable_points": 0,
+      "total_points": 30,
+      "raw_input_coverage": 0.4333,
+      "score_coverage": 0,
+      "publication_qualified": false,
+      "issues": [
+        {
+          "indicator": "reserves",
+          "weight": 8,
+          "status": "requires_context_review"
+        },
+        {
+          "indicator": "tga",
+          "weight": 8,
+          "status": "stale"
+        },
+        {
+          "indicator": "on_rrp",
+          "weight": 5,
+          "status": "stale"
+        },
+        {
+          "indicator": "fed_assets",
+          "weight": 5,
+          "status": "requires_context_review"
+        },
+        {
+          "indicator": "global_usd",
+          "weight": 4,
+          "status": "missing"
+        }
+      ]
+    },
+    "L2": {
+      "raw_input_points": 0,
+      "scorable_points": 0,
+      "total_points": 25,
+      "raw_input_coverage": 0,
+      "score_coverage": 0,
+      "publication_qualified": false,
+      "issues": [
+        {
+          "indicator": "dxy",
+          "weight": 8,
+          "status": "missing"
+        },
+        {
+          "indicator": "us_10y_real",
+          "weight": 8,
+          "status": "stale"
+        },
+        {
+          "indicator": "us_10y_nominal",
+          "weight": 4,
+          "status": "stale"
+        },
+        {
+          "indicator": "usd_funding",
+          "weight": 5,
+          "status": "missing"
+        }
+      ]
+    },
+    "L3": {
+      "raw_input_points": 0,
+      "scorable_points": 0,
+      "total_points": 20,
+      "raw_input_coverage": 0,
+      "score_coverage": 0,
+      "publication_qualified": false,
+      "issues": [
+        {
+          "indicator": "vix",
+          "weight": 5,
+          "status": "stale"
+        },
+        {
+          "indicator": "hy_spread",
+          "weight": 5,
+          "status": "stale"
+        },
+        {
+          "indicator": "us_breadth",
+          "weight": 4,
+          "status": "missing"
+        },
+        {
+          "indicator": "safe_haven",
+          "weight": 3,
+          "status": "missing"
+        },
+        {
+          "indicator": "global_vol",
+          "weight": 3,
+          "status": "missing"
+        }
+      ]
+    },
+    "L4": {
+      "raw_input_points": 0,
+      "scorable_points": 0,
+      "total_points": 25,
+      "raw_input_coverage": 0,
+      "score_coverage": 0,
+      "publication_qualified": false,
+      "issues": [
+        {
+          "indicator": "btc_flow",
+          "weight": 7,
+          "status": "missing"
+        },
+        {
+          "indicator": "gold_flow",
+          "weight": 6,
+          "status": "missing"
+        },
+        {
+          "indicator": "us_equity_flow",
+          "weight": 6,
+          "status": "missing"
+        },
+        {
+          "indicator": "asia_equity_flow",
+          "weight": 4,
+          "status": "missing"
+        },
+        {
+          "indicator": "bond_flow",
+          "weight": 2,
+          "status": "missing"
+        }
+      ]
+    }
+  },
+  "notes": [
+    "Raw input coverage means dated source entries are present within engineering freshness limits; it is not official source verification.",
+    "Score coverage requires calibration or approved context rules and cannot be substituted for raw coverage.",
+    "Official V1.0 context-dependent signals stay qualitative only; V1.1-proposal cannot publish formal scores."
+  ],
+  "evidence_snapshot": {
+    "observation_ledger_commit": "50ab95ce01620b4cd9ea6f6cc7bd325316bdbd8d",
+    "previous_collection_commit": "202710f7656103e12bdb4cecd56d31e5ec28908b",
+    "purpose": "Independent later readiness rerun, not the November 29 morning report or a successful early scheduled run.",
+    "tests_passed": 50
+  }
+}
