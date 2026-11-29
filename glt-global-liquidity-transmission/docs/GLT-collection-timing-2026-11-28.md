@@ -101,3 +101,17 @@ GitHub #14 的 [双向手动读回](https://github.com/glwxt/8799/issues/14#issu
 11:42 的[看板快照](https://github.com/glwxt/8799/blob/202710f7656103e12bdb4cecd56d31e5ec28908b/glt-global-liquidity-transmission/data/feeds/monitor_status.md)真实为 **0% 有效、0% 可计分**：准备金（8 权重点）与联储资产（5 权重点）的独立台账仍停在 11/18，两行超过 10 天时效。10/10 是采集成功率，与评分就绪率无关。
 
 12:08:31 台北已复取 [11/27 官方 H.4.1](https://www.federalreserve.gov/releases/h41/20261127/)，按表 1 周均准备金 2,963,667 与表 5 周三资产 6,732,044（百万美元）追加两行，[台账证据](https://github.com/glwxt/8799/commit/50ab95ce01620b4cd9ea6f6cc7bd325316bdbd8d)。原始 HTML SHA-256 `04c623c8a6a7b834dfc758bcab333664a6ed80c3fb469db6682147a6904d9247`。Fed 计划公布为台北 11/28 05:30；精确首次可取时点未核实。评分台账必须有时间戳，故这两行的 `published_at` 暂用本次证实可见的保守上界，并以 `dated_release_verified_by_retrieval` 明示，不代表首发。`retrieved_at` 为本次实测核验时间。固定在 12:10 台北重跑现有 readiness：**13% 有效、0% 正式可计分**（L1 13/30、0/30），两行均仍须情境审核，综合分继续停发。用追加后的台账再算 08:22 仍不会纳入这两行；该复算不覆盖原始晨报或下午归档。50 项离线测试通过。
+
+## 三档同一提交验收工具（研究运维，不触发采集）
+
+`engineering/v0.2.0/src/early_batch_gate.py` 离线检查 FRED、Treasury/TWSE、L4 三份 JSON。先在报告实际截点之前读回 main 的完整 SHA，记下真实读回时刻，再**只从该 SHA**取得三个文件。不要用提交作者时间、后来查到的 SHA 或可变的 `latest` 代替截点可见性。例（将变量赋值为真实证据）：
+
+```sh
+python engineering/v0.2.0/src/early_batch_gate.py \
+  --feed-dir "$PINNED_FEED_DIR" --sha "$OBSERVED_SHA" \
+  --readback "$ACTUAL_READBACK_WITH_OFFSET" --cutoff "$ACTUAL_REPORT_CUTOFF_WITH_OFFSET"
+```
+
+`TIMELY_BUNDLE` 仅表示三档存在于给定已读回版本、批次和时序满足当地 07:10 后、截点前的检查。源警告独立列出，ICI 403 不会被消除，也不会把未发布填零。若 `UNPROVEN`，进程退出 2，表示不要认定批次按时，不等于工作流从未启动。资格、实际 cron 事件和发布时间仍需各自的证据。工具不调用 workflow_dispatch、不改排程、不向正式评分写入。
+
+用 11/28 23:10 的旧批次和 11/29 11:42 的晚到批次复验 11/29 08:22 截点：两者均返回 `UNPROVEN`，迟读不证明可见，晚到批次另有其时间晚于截点的明确证据。合成早到批次带 ICI 源错误时，时效和源健康分别返回 `TIMELY_BUNDLE`、`DEGRADED`。新增 12 个测试，全部工程测试本地共 62 项通过。
