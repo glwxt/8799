@@ -54,7 +54,7 @@
 
 两次开工各晚约 5 小时 32 分、5 小时 19 分。主采集开工到写回约 33 秒，可判定主要延迟发生在运行之前，不能据此区分定时事件生成与 runner 排队。普通 Actions 列表可能有滞后，优先用[已筛选列表](https://github.com/glwxt/8799/actions/workflows/glt-fred-staging.yml?query=event%3Aschedule)定位后读 runner 日志、读回提交。
 
-后到批次 OK 10/10；准备金周均 2,963,667、Fed 周三资产 6,732,044、周三互换 145，三项均为 11/25 且与官方公报一致（百万美元）。[官方补充](https://github.com/glwxt/8799/blob/11d71f3aace139391ae6e83fab7249c340036da9/glt-global-liquidity-transmission/data/feeds/official_latest.json)的 11/25 DTS 财政部现金期末余额为 923,563 百万美元，较 11/24 减 34,827，和 Fed H.4.1 周三点一致，不是 902,038 的周均值；TWSE 11/27 净卖出 29,628,066,640 TWD 与归档一致。[资金流快照](https://github.com/glwxt/8799/blob/11d71f3aace139391ae6e83fab7249c340036da9/glt-global-liquidity-transmission/data/feeds/l4_scheduled_latest.json)已实采 JPX 11/16–20 周、与独立归档文件哈希相同，净流 −923,058,678,000 JPY；Farside 保留 11/12 已报小计 −61.8 百万美元及空的完整总额；ICI 仍为 403。新文只供后续报告，不回填 08:23 快照；首日时效失败不变。评分器有效输入 13%、可计分 0%，持续停发正式分。
+后到批次 OK 10/10；准备金周均 2,963,667、Fed 周三资产 6,732,044、周三互换 145，三项均为 11/25 且与官方公报一致（百万美元）。[官方补充](https://github.com/glwxt/8799/blob/11d71f3aace139391ae6e83fab7249c340036da9/glt-global-liquidity-transmission/data/feeds/official_latest.json)的 11/25 DTS 财政部现金期末余额为 923,563 百万美元，较 11/24 减 34,827，和 Fed H.4.1 周三点一致，不是 902,038 的周均值；TWSE 11/27 净卖出 29,628,066,640 TWD 与归档一致。[资金流快照](https://github.com/glwxt/8799/blob/11d71f3aace139391ae6e83fab7249c340036da9/glt-global-liquidity-transmission/data/feeds/l4_scheduled_latest.json)已实采 JPX 11/16–20 周、与独立归档文件哈希相同，当时存档的 −923,058,678,000 JPY 为外资法人小计；[随后核对](GLT-Japan-flow-reconciliation-2026-11-28.md)显示加计海外个人后全体为 −918,843,730,000 JPY；Farside 保留 11/12 已报小计 −61.8 百万美元及空的完整总额；ICI 仍为 403。新文只供后续报告，不回填 08:23 快照；首日时效失败不变。评分器有效输入 13%、可计分 0%，持续停发正式分。
 
 ### GitHub REST 复核：延迟在对外运行记录出现之前
 
@@ -72,3 +72,7 @@
 六次从运行记录创建到 Job 开始均只有 2 秒。从计划到记录创建却相差 5:19:27 至 7:45:46，可排除这六次主要耗在**对外已记录的**运行至 Job 阶段。GitHub 未公开早于 `created_at` 的 cron 内部生成、排队与调度细节，不指定内部故障原因。参见 [GitHub schedule 说明](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule)。验收仍以截点前可见的写回、数据日期与来源质量为准。
 
 11/29 07:05 台北的采集前基线锁在 [f3ffa1d](https://github.com/glwxt/8799/commit/f3ffa1df0b81b08fd1a0a7689c0a503883f9c7be)：FRED 最近为 11/28 23:10、OK 10/10、有效输入 13%、正式可计分 0%。这是计划前的基线，不判定本日迟到。11/29 08:00 早报前采集验收和 Muse 08:11:46 后的 #14 自动读回是两项不同测试。
+
+### 第二天：11/29 08:00 台北预定截点未达标
+
+08:06:42 和 08:08:10 台北分别复查，`main` 的 [FRED 归档](https://github.com/glwxt/8799/blob/cb5459041503e69f85a37a125ea7f1a386299d8f/glt-global-liquidity-transmission/data/feeds/fred_latest.json)仍为 11/28 23:10:01、OK 10/10，未见 11/29 早报同日批次。第二次查 [工作流 REST 定时运行清单](https://api.github.com/repos/glwxt/8799/actions/workflows/glt-fred-staging.yml/runs?event=schedule&per_page=4)，最新两条仍是 11/28 的 #23、#22。记为预定 08:00 截点未达；实际早报截点、两个动作的后到记录仍独立核实。未人工触发，保留例行检验；Muse #14 验收另算。
