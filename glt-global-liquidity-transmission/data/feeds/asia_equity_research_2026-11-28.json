@@ -9,12 +9,18 @@
       "period_end": "2026-11-20",
       "frequency": "weekly",
       "unit": "JPY",
-      "scope": "JPX Tokyo and Nagoya markets, foreign investors",
+      "scope": "JPX Tokyo and Nagoya markets, foreign institutions only (historical subtotal)",
       "source_url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/vk0khi000002x65f-att/stock_1_w_20261116_20261120.xlsx",
       "published_at": null,
       "sales": 30814944424000,
       "purchases": 29891885746000,
       "value": -923058678000,
+      "scope_correction": {
+        "corrected_all_foreign_value_jpy": -918843730000,
+        "foreign_individual_value_jpy": 4214948000,
+        "evidence_file": "data/feeds/japan_flow_reconciliation_2026-11-28.json",
+        "note": "Original subtotal and retrieval timestamp preserved. For total foreign flows, use institutions plus individuals from the reconciliation."
+      },
       "sha256": "c2d3eaebeb79949877255e7c8ca5146a4083cb9e66bf6118b12f8b87ddb4c8c5"
     },
     {
