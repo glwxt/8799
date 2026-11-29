@@ -1,6 +1,6 @@
 {
   "schema": "glt-l4-scheduled-evidence-v1",
-  "started_at": "2026-11-28T15:10:12.816330+00:00",
+  "started_at": "2026-11-29T03:42:36.398109+00:00",
   "eligible_for_official_score": false,
   "observations": [
     {
@@ -15,8 +15,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "20d7f35f5783f2024938614505feee94046c0648544e445ddded49717b3bb0fb",
-      "retrieved_at": "2026-11-28T15:10:13.993265+00:00"
+      "sha256": "f4c47573514c382fb0e4ce2571ee80253453d12d9e236b272ab1f8cf5e70d917",
+      "retrieved_at": "2026-11-29T03:42:37.382783+00:00"
     },
     {
       "indicator": "asia_equity_flow",
@@ -46,7 +46,7 @@
       "index_url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/",
       "source_url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/vk0khi000002x65f-att/stock_1_w_20261116_20261120.xlsx",
       "sha256": "c2d3eaebeb79949877255e7c8ca5146a4083cb9e66bf6118b12f8b87ddb4c8c5",
-      "retrieved_at": "2026-11-28T15:10:15.042718+00:00"
+      "retrieved_at": "2026-11-29T03:42:39.251175+00:00"
     },
     {
       "indicator": "gold_flow",
@@ -63,7 +63,7 @@
       "release_url": "https://www.gold.org/goldhub/gold-focus/2026/11/weekly-markets-monitor-ai-reckoning",
       "source_url": "https://www.gold.org/download/file/21413/WMM-23-Nov-2026-AI-reckoning.pdf",
       "sha256": "1093a5c4c8b890387318df7fc77c98585cd7b5da44b6882973be270eae9ffb0c",
-      "retrieved_at": "2026-11-28T15:10:17.921162+00:00",
+      "retrieved_at": "2026-11-29T03:42:42.079601+00:00",
       "article_published_at": "2026-11-23T11:00:00+00:00",
       "pdf_first_available_at": null,
       "pdf_first_verified_at": "2026-11-28T11:07:44.743523+00:00",

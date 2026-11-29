@@ -1,16 +1,16 @@
 # GLT 运行状态
 
-评分检查截点：2026-11-28T15:10:17+00:00
-采集证据时间：2026-11-28T23:10:01.525963+08:00（台湾时间）
+评分检查截点：2026-11-29T03:42:42+00:00
+采集证据时间：2026-11-29T11:42:22.134186+08:00（台湾时间）
 FRED：10/10 条成功，状态 OK
-评分输入覆盖：13%；可计分覆盖：0%
+评分输入覆盖：0%；可计分覆盖：0%
 正式综合分发布条件：未通过
 
 ## 各层缺口
 
 | 层级 | 有效输入权重点 | 可计分权重点 | 未通过的指标 |
 | --- | ---: | ---: | --- |
-| 流动性供给 | 13/30 | 0/30 | reserves（需情境审核）、tga（超出时效）、on_rrp（超出时效）、fed_assets（需情境审核）、global_usd（没有有效输入） |
+| 流动性供给 | 0/30 | 0/30 | reserves（超出时效）、tga（超出时效）、on_rrp（超出时效）、fed_assets（超出时效）、global_usd（没有有效输入） |
 | 金融条件 | 0/25 | 0/25 | dxy（没有有效输入）、us_10y_real（超出时效）、us_10y_nominal（超出时效）、usd_funding（没有有效输入） |
 | 风险偏好 | 0/20 | 0/20 | vix（超出时效）、hy_spread（超出时效）、us_breadth（没有有效输入）、safe_haven（没有有效输入）、global_vol（没有有效输入） |
 | 实际资金流向 | 0/25 | 0/25 | btc_flow（没有有效输入）、gold_flow（没有有效输入）、us_equity_flow（没有有效输入）、asia_equity_flow（没有有效输入）、bond_flow（没有有效输入） |
@@ -19,29 +19,29 @@ FRED：10/10 条成功，状态 OK
 
 | 序列 | 观测日 | 数值 | 单位 |
 | --- | --- | ---: | --- |
-| [BAMLH0A0HYM2](https://api.stlouisfed.org/fred/series/observations?series_id=BAMLH0A0HYM2&file_type=json&observation_start=2026-11-07&observation_end=2026-11-28) | 2026-11-26 | 3.77 | Percent |
-| [DFII10](https://api.stlouisfed.org/fred/series/observations?series_id=DFII10&file_type=json&observation_start=2026-11-07&observation_end=2026-11-28) | 2026-11-25 | 2.73 | Percent |
-| [DGS10](https://api.stlouisfed.org/fred/series/observations?series_id=DGS10&file_type=json&observation_start=2026-11-07&observation_end=2026-11-28) | 2026-11-25 | 4.85 | Percent |
-| [IORB](https://api.stlouisfed.org/fred/series/observations?series_id=IORB&file_type=json&observation_start=2026-11-07&observation_end=2026-11-28) | 2026-11-28 | 3.9 | Percent |
-| [RRPONTSYD](https://api.stlouisfed.org/fred/series/observations?series_id=RRPONTSYD&file_type=json&observation_start=2026-11-07&observation_end=2026-11-28) | 2026-11-27 | 0.35 | Billions of USD |
-| [SOFR](https://api.stlouisfed.org/fred/series/observations?series_id=SOFR&file_type=json&observation_start=2026-11-07&observation_end=2026-11-28) | 2026-11-25 | 3.95 | Percent |
-| [SWPT](https://api.stlouisfed.org/fred/series/observations?series_id=SWPT&file_type=json&observation_start=2026-11-07&observation_end=2026-11-28) | 2026-11-25 | 145.0 | Millions of USD |
-| [VIXCLS](https://api.stlouisfed.org/fred/series/observations?series_id=VIXCLS&file_type=json&observation_start=2026-11-07&observation_end=2026-11-28) | 2026-11-26 | 26.8 | Percent |
-| [WALCL](https://api.stlouisfed.org/fred/series/observations?series_id=WALCL&file_type=json&observation_start=2026-11-07&observation_end=2026-11-28) | 2026-11-25 | 6732044.0 | Millions of USD |
-| [WRESBAL](https://api.stlouisfed.org/fred/series/observations?series_id=WRESBAL&file_type=json&observation_start=2026-11-07&observation_end=2026-11-28) | 2026-11-25 | 2963667.0 | Millions of USD |
+| [BAMLH0A0HYM2](https://api.stlouisfed.org/fred/series/observations?series_id=BAMLH0A0HYM2&file_type=json&observation_start=2026-11-08&observation_end=2026-11-29) | 2026-11-26 | 3.77 | Percent |
+| [DFII10](https://api.stlouisfed.org/fred/series/observations?series_id=DFII10&file_type=json&observation_start=2026-11-08&observation_end=2026-11-29) | 2026-11-25 | 2.73 | Percent |
+| [DGS10](https://api.stlouisfed.org/fred/series/observations?series_id=DGS10&file_type=json&observation_start=2026-11-08&observation_end=2026-11-29) | 2026-11-25 | 4.85 | Percent |
+| [IORB](https://api.stlouisfed.org/fred/series/observations?series_id=IORB&file_type=json&observation_start=2026-11-08&observation_end=2026-11-29) | 2026-11-29 | 3.9 | Percent |
+| [RRPONTSYD](https://api.stlouisfed.org/fred/series/observations?series_id=RRPONTSYD&file_type=json&observation_start=2026-11-08&observation_end=2026-11-29) | 2026-11-27 | 0.35 | Billions of USD |
+| [SOFR](https://api.stlouisfed.org/fred/series/observations?series_id=SOFR&file_type=json&observation_start=2026-11-08&observation_end=2026-11-29) | 2026-11-25 | 3.95 | Percent |
+| [SWPT](https://api.stlouisfed.org/fred/series/observations?series_id=SWPT&file_type=json&observation_start=2026-11-08&observation_end=2026-11-29) | 2026-11-25 | 145.0 | Millions of USD |
+| [VIXCLS](https://api.stlouisfed.org/fred/series/observations?series_id=VIXCLS&file_type=json&observation_start=2026-11-08&observation_end=2026-11-29) | 2026-11-26 | 26.8 | Percent |
+| [WALCL](https://api.stlouisfed.org/fred/series/observations?series_id=WALCL&file_type=json&observation_start=2026-11-08&observation_end=2026-11-29) | 2026-11-25 | 6732044.0 | Millions of USD |
+| [WRESBAL](https://api.stlouisfed.org/fred/series/observations?series_id=WRESBAL&file_type=json&observation_start=2026-11-08&observation_end=2026-11-29) | 2026-11-25 | 2963667.0 | Millions of USD |
 
 ## 财政部与台湾证交所
 
-采集时间：2026-11-28T23:10:03.924466+08:00（台湾时间）
+采集时间：2026-11-29T11:42:25.427017+08:00（台湾时间）
 
 | 指标 | 观测日 | 数值 | 单位 | 口径 |
 | --- | --- | ---: | --- | --- |
-| [TGA](https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/operating_cash_balance?filter=record_date%3Agte%3A2026-11-21%2Crecord_date%3Alte%3A2026-11-28&sort=-record_date&page%5Bsize%5D=100) | 2026-11-25 | 923563 | USD millions | Treasury DTS Table I closing balance |
+| [TGA](https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/operating_cash_balance?filter=record_date%3Agte%3A2026-11-22%2Crecord_date%3Alte%3A2026-11-29&sort=-record_date&page%5Bsize%5D=100) | 2026-11-25 | 923563 | USD millions | Treasury DTS Table I closing balance |
 | [TWSE_FOREIGN_NET](https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261127&type=day&response=json) | 2026-11-27 | -29628066640 | TWD | 外資及陸資(不含外資自營商) |
 
 ## 实际资金流采集证据
 
-采集开始：2026-11-28T15:10:12.816330+00:00（UTC）
+采集开始：2026-11-29T03:42:36.398109+00:00（UTC）
 
 | 指标与来源 | 统计日或周末 | 频率 | 净流 | 单位 | 状态 |
 | --- | --- | --- | ---: | --- | --- |
