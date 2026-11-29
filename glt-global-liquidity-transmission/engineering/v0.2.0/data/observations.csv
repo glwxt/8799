@@ -7,3 +7,5 @@ us_10y_real,2026-11-18,2026-11-21T00:27:00+08:00,2.88,Percent,https://fred.stlou
 us_10y_nominal,2026-11-18,2026-11-21T00:27:00+08:00,5.07,Percent,https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10,2026-11-21T00:27:00+08:00,initial,raw
 hy_spread,2026-11-19,2026-11-21T00:27:00+08:00,3.52,Percent,https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2,2026-11-21T00:27:00+08:00,initial,raw
 vix,2026-11-19,2026-11-21T00:27:00+08:00,28.44,Index,https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS,2026-11-21T00:27:00+08:00,initial,raw
+reserves,2026-11-25,2026-11-29T04:08:31Z,2963667,Millions of USD,https://www.federalreserve.gov/releases/h41/20261127/,2026-11-29T04:08:31Z,dated_release_verified_by_retrieval,raw
+fed_assets,2026-11-25,2026-11-29T04:08:31Z,6732044,Millions of USD,https://www.federalreserve.gov/releases/h41/20261127/,2026-11-29T04:08:31Z,dated_release_verified_by_retrieval,raw
