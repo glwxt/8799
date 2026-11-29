@@ -8,7 +8,7 @@
 | tga | 8 | 日 / 百万美元 | 美国财政部 DTS，TGA Closing Balance | 已实采；登记日表披露日及修订，与 H.4.1 周均区分 |
 | on_rrp | 5 | 日 / 十亿美元 | NY Fed 操作结果，FRED RRPONTSYD | 已实采；按操作日记录、节假日留缺，与外国官方逆回购区分 |
 | fed_assets | 5 | 周 / 百万美元 | Fed H.4.1，WALCL | 已实采；总资产用周三时点，MBS 等分项按各自频率登记 |
-| global_usd | 4 | 周 / 综合 | H.4.1 SWPT、NY Fed 互换、BIS 境外美元信贷 | 已有多频资料；缺可回放的同期限跨币种基差和综合映射 |
+| global_usd | 4 | 周 / 综合 | H.4.1 SWPT、NY Fed 互换、[BIS E2.1 境外美元信贷](#bis-境外美元信贷季度背景) | BIS 季度两序列已实采，只作结构背景；仍缺可回放的同期限跨币种基差和综合映射 |
 | dxy | 8 | 日 / 指数 | ICE U.S. Dollar Index | ICE 已核实日频现货收盘定义与数据渠道；未取得持续官方收盘序列；ECB 六币篮子及 DTWEXBGS 仅作研究代理 |
 | us_10y_real | 8 | 日 / % | Fed H.15 / FRED DFII10 | 已实采；登记发布时间和历史版本 |
 | us_10y_nominal | 4 | 日 / % | Fed H.15 / FRED DGS10 | 已实采；登记发布时间和历史版本 |
@@ -41,3 +41,17 @@
 [四市场股票隐波与 CME 欧元基差核验](GLT-volatility-and-currency-basis-2026-11-28.md)：美、日、台、欧官方日档共 71 个匹配日期；11/27 四市较 11/25 共同基准回落，台湾仍高于 11/24 自身水平；缺 FX 与利率日终成分，不能当全球完整指标。CME XEURBI 仅欧元 IMM 前起息基差，历史 API 401，已核原始修订公告，原发布值未取得。推进步骤 2、3、5，保持研究状态。
 
 台湾资金流口径见 [TWSE、金管会与央行分口径实采](GLT-Taiwan-cross-border-scope-2026-10.md)：TWSE 日交易净额是 L4 亚洲股票研究输入；金管会证券投资资产面统计、央行现金流口径、外汇存底及外资证券和存款余额分别储存，仅作月频或区间背景，不替代日交易或计分。
+
+## BIS 境外美元信贷（季度背景）
+
+[BIS E2.1 原表](https://data.bis.org/topics/GLI/tables-and-dashboards/BIS%2CGLI_E2_1%2C1.0)的口径为美国境外非银行借款人的美元信贷总量（银行贷款加国际债务证券），不是境外净流入或美元融资价格。余额键 `Q.USD.3P.N.A.I.B.USD`，BIS 经汇率和断点调整的同比键 `Q.USD.3P.N.A.I.B.771`；不从名义余额自行反推官方同比。2026-11-29 11:09:05 UTC 完成该版两条 BIS SDMX CSV 核对：余额原值单位为百万美元（`UNIT_MULT=6`）。
+
+| 参考期 | 余额（百万美元，API 原值） | BIS 同比（%） |
+| --- | ---: | ---: |
+| 2025-Q4 | 14264166.94 | 8.671 |
+| 2026-Q1 | 14770950.729 | 7.308 |
+| 2026-Q2 | 15132723.957 | 8.03 |
+
+原件：[余额 SDMX](https://stats.bis.org/api/v1/data/BIS,WS_GLI,1.0/Q.USD.3P.N.A.I.B.USD?startPeriod=2025-Q4&endPeriod=2026-Q2) SHA-256 `b0b652da3bd42d52113b07e4f3b5040ed6b87726e02f94c663a8aac0439c4fe0`；[同比 SDMX](https://stats.bis.org/api/v1/data/BIS,WS_GLI,1.0/Q.USD.3P.N.A.I.B.771?startPeriod=2025-Q4&endPeriod=2026-Q2) SHA-256 `2a1e518c3eb3d4f3ed822a23549a6569979d850414558191cf34940dffe812f8`；请求头 `Accept: application/vnd.sdmx.data+csv;version=1.0.0`。首发原件与首次可取时间不由本次查询推定。
+
+[BIS 详细发布日历](https://data.bis.org/release-calendar?m=216)将 2026-12-07 列为 2026-Q2 修订、2027-01-29 列为 2026-Q3 发布，均为最迟计划日；同日出现的 2026-Q3 国际债务证券是另一数据集。采集时保留参考期及版本，不将修订当新季度。[BIS 10 月说明](https://www.bis.org/publications/202610-commentary-ibs-gli)所载美元债务证券同比 6.7% 是分项，40.7 万亿美元是另一口径的跨境银行信贷，两者均不能替代本表。季度背景不纳入 GLT 当前正式分、不填日/周缺口，不替代日频 `usd_funding` 的同日 SOFR−IORB 或跨币种基差，也不等于独立的 GLI 评分。
