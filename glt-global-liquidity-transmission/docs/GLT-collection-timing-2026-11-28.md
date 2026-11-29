@@ -90,3 +90,14 @@ GitHub #14 的 [双向手动读回](https://github.com/glwxt/8799/issues/14#issu
 11/29 台湾 09:53 验收读回：FRED 仍是前晚 23:10:01、OK 10/10。[固定快照](https://github.com/glwxt/8799/blob/cb5459041503e69f85a37a125ea7f1a386299d8f/glt-global-liquidity-transmission/data/feeds/fred_latest.json)的三个 11/25 值（WRESBAL 周均 2,963,667，WALCL 周三 6,732,044，SWPT 周三 145，均百万美元）与 [11/27 H.4.1 表 1 和表 5](https://www.federalreserve.gov/releases/h41/20261127/)相符。即 11/29 早报仍能参考上晚已取得的最新周报期次，但例行采集未在本日截点交付。查定时运行清单到该时刻仍无本日记录，后到时间未确认。
 
 与上述采集验收分开：[Muse #14 首次定时读回](https://github.com/glwxt/8799/issues/14#issuecomment-7248847238)明确记载，台北 08:12–08:14 由原定时日报读到 #14 和既有回复。已核实名单中有该回执，故协作通道定时读回验收通过；不等同于采集、正式评分或周报在空间可见。
+
+#### 11/29 后到与独立输入复算（台北）
+
+| 原计划 | 运行与实际开始 | 结果 |
+| --- | --- | --- |
+| 07:10 主采 | [#27](https://github.com/glwxt/8799/actions/runs/46221560296/job/141217182772)，11:42:18 | 11:42:22 取到 FRED 10/10、OK；11:42:43 写回 [202710f](https://github.com/glwxt/8799/commit/202710f7656103e12bdb4cecd56d31e5ec28908b)，晚于 08:22 约 3 小时 20 分 |
+| 07:37 补采 | [#28](https://github.com/glwxt/8799/actions/runs/46222501327/job/141220144789)，11:55:26 | 11:55:28 读回同一 SHA 后按规则跳过，未另行采集或写回 |
+
+11:42 的[看板快照](https://github.com/glwxt/8799/blob/202710f7656103e12bdb4cecd56d31e5ec28908b/glt-global-liquidity-transmission/data/feeds/monitor_status.md)真实为 **0% 有效、0% 可计分**：准备金（8 权重点）与联储资产（5 权重点）的独立台账仍停在 11/18，两行超过 10 天时效。10/10 是采集成功率，与评分就绪率无关。
+
+12:08:31 台北已复取 [11/27 官方 H.4.1](https://www.federalreserve.gov/releases/h41/20261127/)，按表 1 周均准备金 2,963,667 与表 5 周三资产 6,732,044（百万美元）追加两行，[台账证据](https://github.com/glwxt/8799/commit/50ab95ce01620b4cd9ea6f6cc7bd325316bdbd8d)。原始 HTML SHA-256 `04c623c8a6a7b834dfc758bcab333664a6ed80c3fb469db6682147a6904d9247`。Fed 计划公布为台北 11/28 05:30；精确首次可取时点未核实。评分台账必须有时间戳，故这两行的 `published_at` 暂用本次证实可见的保守上界，并以 `dated_release_verified_by_retrieval` 明示，不代表首发。`retrieved_at` 为本次实测核验时间。固定在 12:10 台北重跑现有 readiness：**13% 有效、0% 正式可计分**（L1 13/30、0/30），两行均仍须情境审核，综合分继续停发。用追加后的台账再算 08:22 仍不会纳入这两行；该复算不覆盖原始晨报或下午归档。50 项离线测试通过。
