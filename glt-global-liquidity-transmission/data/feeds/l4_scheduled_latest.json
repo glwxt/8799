@@ -1,22 +1,22 @@
 {
   "schema": "glt-l4-scheduled-evidence-v1",
-  "started_at": "2026-11-30T04:10:27.906236+00:00",
+  "started_at": "2026-12-01T11:44:22.074937+00:00",
   "eligible_for_official_score": false,
   "observations": [
     {
       "indicator": "btc_flow",
-      "observation_date": "2026-11-27",
+      "observation_date": "2026-11-30",
       "frequency": "daily",
       "unit": "USD millions",
-      "value": -389.0,
+      "value": -423.5,
       "reported_funds": 12,
       "reported_subtotal": null,
       "expected_funds": 12,
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "0010dc5c9ff13544a9d3e3c37c8a64fcebad1911374edc650d211420ad3a802b",
-      "retrieved_at": "2026-11-30T04:10:29.316154+00:00"
+      "sha256": "bc377de41fe1597c4db07f60918feae310e2cef1c8ef784154eb4be60f57c00a",
+      "retrieved_at": "2026-12-01T11:44:22.985837+00:00"
     },
     {
       "indicator": "asia_equity_flow",
@@ -46,7 +46,7 @@
       "index_url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/",
       "source_url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/vk0khi000002x65f-att/stock_1_w_20261116_20261120.xlsx",
       "sha256": "c2d3eaebeb79949877255e7c8ca5146a4083cb9e66bf6118b12f8b87ddb4c8c5",
-      "retrieved_at": "2026-11-30T04:10:30.494630+00:00"
+      "retrieved_at": "2026-12-01T11:44:25.257431+00:00"
     },
     {
       "indicator": "gold_flow",
@@ -63,7 +63,7 @@
       "release_url": "https://www.gold.org/goldhub/gold-focus/2026/11/weekly-markets-monitor-ai-reckoning",
       "source_url": "https://www.gold.org/download/file/21413/WMM-23-Nov-2026-AI-reckoning.pdf",
       "sha256": "1093a5c4c8b890387318df7fc77c98585cd7b5da44b6882973be270eae9ffb0c",
-      "retrieved_at": "2026-11-30T04:10:34.028979+00:00",
+      "retrieved_at": "2026-12-01T11:44:27.967233+00:00",
       "article_published_at": "2026-11-23T11:00:00+00:00",
       "pdf_first_available_at": null,
       "pdf_first_verified_at": "2026-11-28T11:07:44.743523+00:00",
