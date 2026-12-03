@@ -1,6 +1,6 @@
 {
   "schema": "glt-l4-scheduled-evidence-v1",
-  "started_at": "2026-12-03T22:05:15.602999+00:00",
+  "started_at": "2026-12-03T22:18:07.398534+00:00",
   "eligible_for_official_score": false,
   "observations": [
     {
@@ -15,8 +15,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "7c9502a5cfebb390b773c6f0bfdd38087c632ea58075eb25ee46aec91f064f11",
-      "retrieved_at": "2026-12-03T22:05:17.506626+00:00"
+      "sha256": "ae89bf0b7bc04dc21c41697434eb812c99002dcb5c386ab27a35850fab9678e8",
+      "retrieved_at": "2026-12-03T22:18:08.586517+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -30,8 +30,8 @@
       "status": "missing_funds",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "7c9502a5cfebb390b773c6f0bfdd38087c632ea58075eb25ee46aec91f064f11",
-      "retrieved_at": "2026-12-03T22:05:17.507061+00:00"
+      "sha256": "ae89bf0b7bc04dc21c41697434eb812c99002dcb5c386ab27a35850fab9678e8",
+      "retrieved_at": "2026-12-03T22:18:08.587006+00:00"
     },
     {
       "indicator": "asia_equity_flow",
@@ -61,7 +61,7 @@
       "index_url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/",
       "source_url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/vk0khi000002xhdc-att/stock_1_w_20261124_20261127.xlsx",
       "sha256": "c9c242e0c4e53decb5e8f21450cb0f247ef9d57c6537cca23ddf5580438f848e",
-      "retrieved_at": "2026-12-03T22:05:18.870361+00:00"
+      "retrieved_at": "2026-12-03T22:18:09.619181+00:00"
     },
     {
       "indicator": "gold_flow",
@@ -78,7 +78,7 @@
       "release_url": "https://www.gold.org/goldhub/gold-focus/2026/11/weekly-markets-monitor-ai-reckoning",
       "source_url": "https://www.gold.org/download/file/21413/WMM-23-Nov-2026-AI-reckoning.pdf",
       "sha256": "1093a5c4c8b890387318df7fc77c98585cd7b5da44b6882973be270eae9ffb0c",
-      "retrieved_at": "2026-12-03T22:05:21.431993+00:00",
+      "retrieved_at": "2026-12-03T22:18:12.388410+00:00",
       "article_published_at": "2026-11-23T11:00:00+00:00",
       "pdf_first_available_at": null,
       "pdf_first_verified_at": "2026-11-28T11:07:44.743523+00:00",
