@@ -1,26 +1,26 @@
 {
   "schema": "glt-l4-scheduled-evidence-v1",
-  "started_at": "2026-12-02T18:29:15.278283+00:00",
+  "started_at": "2026-12-03T22:05:15.602999+00:00",
   "eligible_for_official_score": false,
   "observations": [
     {
       "indicator": "btc_flow",
-      "observation_date": "2026-12-01",
+      "observation_date": "2026-12-02",
       "frequency": "daily",
       "unit": "USD millions",
-      "value": -314.4,
+      "value": 190.2,
       "reported_funds": 12,
       "reported_subtotal": null,
       "expected_funds": 12,
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "16b4adc5f327ace651cc3512aa2cf75ee3437e2fa4c170ec9c963ea6b850d4c1",
-      "retrieved_at": "2026-12-02T18:29:16.385562+00:00"
+      "sha256": "7c9502a5cfebb390b773c6f0bfdd38087c632ea58075eb25ee46aec91f064f11",
+      "retrieved_at": "2026-12-03T22:05:17.506626+00:00"
     },
     {
       "indicator": "btc_flow",
-      "observation_date": "2026-12-02",
+      "observation_date": "2026-12-03",
       "frequency": "daily",
       "unit": "USD millions",
       "value": null,
@@ -30,38 +30,38 @@
       "status": "missing_funds",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "16b4adc5f327ace651cc3512aa2cf75ee3437e2fa4c170ec9c963ea6b850d4c1",
-      "retrieved_at": "2026-12-02T18:29:16.386065+00:00"
+      "sha256": "7c9502a5cfebb390b773c6f0bfdd38087c632ea58075eb25ee46aec91f064f11",
+      "retrieved_at": "2026-12-03T22:05:17.507061+00:00"
     },
     {
       "indicator": "asia_equity_flow",
-      "observation_date": "2026-11-20",
-      "period_start": "2026-11-16",
+      "observation_date": "2026-11-27",
+      "period_start": "2026-11-24",
       "frequency": "weekly",
       "unit": "JPY",
-      "value": -918843730000,
+      "value": -394807791000,
       "status": "reported",
       "scope": "JPX Tokyo and Nagoya markets aggregate, foreign institutions and individuals",
-      "sales": 30892425162000,
-      "purchases": 29973581432000,
+      "sales": 22956668110000,
+      "purchases": 22561860319000,
       "foreign_investor_breakdown_jpy": {
         "institutions": {
-          "sales": 30814944424000,
-          "purchases": 29891885746000,
-          "net": -923058678000
+          "sales": 22896052639000,
+          "purchases": 22507636396000,
+          "net": -388416243000
         },
         "individuals": {
-          "sales": 77480738000,
-          "purchases": 81695686000,
-          "net": 4214948000
+          "sales": 60615471000,
+          "purchases": 54223923000,
+          "net": -6391548000
         }
       },
       "market": "Japan",
       "published_at": null,
       "index_url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/",
-      "source_url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/vk0khi000002x65f-att/stock_1_w_20261116_20261120.xlsx",
-      "sha256": "c2d3eaebeb79949877255e7c8ca5146a4083cb9e66bf6118b12f8b87ddb4c8c5",
-      "retrieved_at": "2026-12-02T18:29:18.081557+00:00"
+      "source_url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/vk0khi000002xhdc-att/stock_1_w_20261124_20261127.xlsx",
+      "sha256": "c9c242e0c4e53decb5e8f21450cb0f247ef9d57c6537cca23ddf5580438f848e",
+      "retrieved_at": "2026-12-03T22:05:18.870361+00:00"
     },
     {
       "indicator": "gold_flow",
@@ -78,7 +78,7 @@
       "release_url": "https://www.gold.org/goldhub/gold-focus/2026/11/weekly-markets-monitor-ai-reckoning",
       "source_url": "https://www.gold.org/download/file/21413/WMM-23-Nov-2026-AI-reckoning.pdf",
       "sha256": "1093a5c4c8b890387318df7fc77c98585cd7b5da44b6882973be270eae9ffb0c",
-      "retrieved_at": "2026-12-02T18:29:20.819548+00:00",
+      "retrieved_at": "2026-12-03T22:05:21.431993+00:00",
       "article_published_at": "2026-11-23T11:00:00+00:00",
       "pdf_first_available_at": null,
       "pdf_first_verified_at": "2026-11-28T11:07:44.743523+00:00",
