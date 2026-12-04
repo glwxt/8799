@@ -1,8 +1,8 @@
 {
   "schema": "glt-fred-evidence-summary-v1",
-  "generated_at_utc": "2026-12-03T22:17:57.674566+00:00",
-  "data_retrieved_at_utc": "2026-12-03T22:17:55.637104+00:00",
-  "data_retrieved_at_taipei": "2026-12-04T06:17:55.637104+08:00",
+  "generated_at_utc": "2026-12-04T11:30:46.992413+00:00",
+  "data_retrieved_at_utc": "2026-12-04T11:30:40.979475+00:00",
+  "data_retrieved_at_taipei": "2026-12-04T19:30:40.979475+08:00",
   "local_calendar_date": "2026-12-04",
   "source": "FRED official API and graph CSV (current vintage)",
   "expected_series": 10,
@@ -17,11 +17,11 @@
       "value_current_vintage": 2905422.0,
       "unit": "Millions of USD",
       "frequency": "weekly",
-      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=WRESBAL&file_type=json&observation_start=2026-11-12&observation_end=2026-12-03",
-      "retrieved_at_utc": "2026-12-03T22:17:55.872351+00:00",
+      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=WRESBAL&file_type=json&observation_start=2026-11-13&observation_end=2026-12-04",
+      "retrieved_at_utc": "2026-12-04T11:30:42.759999+00:00",
       "release_timestamp_verified": false,
       "historical_vintage_verified": false,
-      "sha256_raw_json": "8a566525157075a1e77511dc86f092d320cca49405429b65152b80998a7cbb60",
+      "sha256_raw_json": "64b1ab66877135189ec0cd4567dec3b62fb15eda5850e6972ad8db00f77177e2",
       "sha256_normalized_csv": "3e2a9ec2d138f70a4fa6cb522ea117436e257368685e32ad807d7906ff982e40"
     },
     "WALCL": {
@@ -30,11 +30,11 @@
       "value_current_vintage": 6737773.0,
       "unit": "Millions of USD",
       "frequency": "weekly",
-      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=WALCL&file_type=json&observation_start=2026-11-12&observation_end=2026-12-03",
-      "retrieved_at_utc": "2026-12-03T22:17:56.067254+00:00",
+      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=WALCL&file_type=json&observation_start=2026-11-13&observation_end=2026-12-04",
+      "retrieved_at_utc": "2026-12-04T11:30:43.160720+00:00",
       "release_timestamp_verified": false,
       "historical_vintage_verified": false,
-      "sha256_raw_json": "fb6be6b6344d7f2abf564b74fffb79fef584e65466c1dd23a70b73976e1e2dae",
+      "sha256_raw_json": "c5a03b767cc4b2d9d823f44074c90b370c180bab4083c9734735cbee3905fad7",
       "sha256_normalized_csv": "dd2b344640465de3222d74d7f53647019093a1526f51d2310ef10914e007a607"
     },
     "RRPONTSYD": {
@@ -43,12 +43,12 @@
       "value_current_vintage": 0.94,
       "unit": "Billions of USD",
       "frequency": "daily",
-      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=RRPONTSYD&file_type=json&observation_start=2026-11-12&observation_end=2026-12-03",
-      "retrieved_at_utc": "2026-12-03T22:17:56.273931+00:00",
+      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=RRPONTSYD&file_type=json&observation_start=2026-11-13&observation_end=2026-12-04",
+      "retrieved_at_utc": "2026-12-04T11:30:43.489911+00:00",
       "release_timestamp_verified": false,
       "historical_vintage_verified": false,
-      "sha256_raw_json": "6a502ee3655a6a3321ebe90eaa8ccbe1dc0eee0098d46f551819b4a40aa4eeb1",
-      "sha256_normalized_csv": "0e0d93ec5128a322494ee8fe8e1df3102d66960e6e83c0298837ece2ae48c16c"
+      "sha256_raw_json": "b46a921ac2e24d5a5f1a840978831957f6c48bc1b989f6ea2e5b584530df3d36",
+      "sha256_normalized_csv": "39899184379ed247de8dd8a96e6a1fa9e4693b851260a7b9b6a2359c25d3be72"
     },
     "DFII10": {
       "indicator": "us_10y_real",
@@ -56,12 +56,12 @@
       "value_current_vintage": 2.91,
       "unit": "Percent",
       "frequency": "daily",
-      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=DFII10&file_type=json&observation_start=2026-11-12&observation_end=2026-12-03",
-      "retrieved_at_utc": "2026-12-03T22:17:56.488819+00:00",
+      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=DFII10&file_type=json&observation_start=2026-11-13&observation_end=2026-12-04",
+      "retrieved_at_utc": "2026-12-04T11:30:43.802673+00:00",
       "release_timestamp_verified": false,
       "historical_vintage_verified": false,
-      "sha256_raw_json": "dbeb43b8e2fe25636f42ddb241b2033477ae459f7fced27fea6129caf929a252",
-      "sha256_normalized_csv": "504793914b726e0e18f436c509cb370548b42c56d021187e712ca7ed4f34f488"
+      "sha256_raw_json": "824d642ae6e4e4eaaf33049412c44a11b54d5f9d80e94f823ad026f0b84f0feb",
+      "sha256_normalized_csv": "94f5d3bc8b0e5e2bad650d037da6670078df7ab1568b261a3066d0f6f6d5850c"
     },
     "DGS10": {
       "indicator": "us_10y_nominal",
@@ -69,12 +69,12 @@
       "value_current_vintage": 5.07,
       "unit": "Percent",
       "frequency": "daily",
-      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS10&file_type=json&observation_start=2026-11-12&observation_end=2026-12-03",
-      "retrieved_at_utc": "2026-12-03T22:17:56.654754+00:00",
+      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS10&file_type=json&observation_start=2026-11-13&observation_end=2026-12-04",
+      "retrieved_at_utc": "2026-12-04T11:30:44.165400+00:00",
       "release_timestamp_verified": false,
       "historical_vintage_verified": false,
-      "sha256_raw_json": "059b4e525c0cad9316ce09660ad4532d020977d11285992025d9edd22816f524",
-      "sha256_normalized_csv": "f751c009058f5e03f1367e350064bbd481b72c02ee562640a71575561a908b8b"
+      "sha256_raw_json": "5fc6e43aa2eb110ecf4ea7866cbe785be6838405ef17b351c8bd8fbadc7a0b7e",
+      "sha256_normalized_csv": "c658fc924dba006c07771cd61d30f9180deecffad0e14262124c7d08e29c50db"
     },
     "BAMLH0A0HYM2": {
       "indicator": "hy_spread",
@@ -82,12 +82,12 @@
       "value_current_vintage": 3.48,
       "unit": "Percent",
       "frequency": "daily",
-      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=BAMLH0A0HYM2&file_type=json&observation_start=2026-11-12&observation_end=2026-12-03",
-      "retrieved_at_utc": "2026-12-03T22:17:56.827068+00:00",
+      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=BAMLH0A0HYM2&file_type=json&observation_start=2026-11-13&observation_end=2026-12-04",
+      "retrieved_at_utc": "2026-12-04T11:30:44.521142+00:00",
       "release_timestamp_verified": false,
       "historical_vintage_verified": false,
-      "sha256_raw_json": "128677355075b4addbf55383fb23987bea742097c3c02c951d73419f0107b1d0",
-      "sha256_normalized_csv": "9dd051084c5dcd6363446c4bf86d99f9fed7a17caa5c7afe66fd8d169a268155"
+      "sha256_raw_json": "a05f66af24c0428576bca1695cd948434af4cbc0237ec3c26183ccec2f0d5a1b",
+      "sha256_normalized_csv": "2982a90c1631e525f5ff6ed2da3a489e8a83cc2c473f8ac8e2803b0711e45d84"
     },
     "VIXCLS": {
       "indicator": "vix",
@@ -95,12 +95,12 @@
       "value_current_vintage": 18.38,
       "unit": "Percent",
       "frequency": "daily",
-      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=VIXCLS&file_type=json&observation_start=2026-11-12&observation_end=2026-12-03",
-      "retrieved_at_utc": "2026-12-03T22:17:57.029577+00:00",
+      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=VIXCLS&file_type=json&observation_start=2026-11-13&observation_end=2026-12-04",
+      "retrieved_at_utc": "2026-12-04T11:30:44.789202+00:00",
       "release_timestamp_verified": false,
       "historical_vintage_verified": false,
-      "sha256_raw_json": "2c906012ff464be0f9044f27ce716b30ee87287d31b1f21fe0ba82649083f6a0",
-      "sha256_normalized_csv": "e0f776e2d209482ff208d0ce14fd988afdc82bebe54874e9f8e1773e7ab80407"
+      "sha256_raw_json": "926449c7a67206d2769854ecc918117379038e07dc0c885be8467a5c1f84c227",
+      "sha256_normalized_csv": "46f3f865fe8c9d0771504728c4b4274a01a85299a89a455ad1293e8b920b6136"
     },
     "SWPT": {
       "indicator": "global_usd",
@@ -108,11 +108,11 @@
       "value_current_vintage": 118.0,
       "unit": "Millions of USD",
       "frequency": "weekly",
-      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=SWPT&file_type=json&observation_start=2026-11-12&observation_end=2026-12-03",
-      "retrieved_at_utc": "2026-12-03T22:17:57.242615+00:00",
+      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=SWPT&file_type=json&observation_start=2026-11-13&observation_end=2026-12-04",
+      "retrieved_at_utc": "2026-12-04T11:30:45.669691+00:00",
       "release_timestamp_verified": false,
       "historical_vintage_verified": false,
-      "sha256_raw_json": "e83ed6eb90686ce444f480112a5af6ef34deadc68dc2bb4177f4f62a070e36f3",
+      "sha256_raw_json": "c2610ae9a44e50a353b0f11aaa270ac51b307795f5d5e94ed834d671eb8a42a5",
       "sha256_normalized_csv": "eac18a66db50d9df1c587efc79e7d7c38ae0ae63ba8ec9eb451566be03290bed"
     },
     "SOFR": {
@@ -121,25 +121,25 @@
       "value_current_vintage": 3.99,
       "unit": "Percent",
       "frequency": "daily",
-      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=SOFR&file_type=json&observation_start=2026-11-12&observation_end=2026-12-03",
-      "retrieved_at_utc": "2026-12-03T22:17:57.424132+00:00",
+      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=SOFR&file_type=json&observation_start=2026-11-13&observation_end=2026-12-04",
+      "retrieved_at_utc": "2026-12-04T11:30:46.058793+00:00",
       "release_timestamp_verified": false,
       "historical_vintage_verified": false,
-      "sha256_raw_json": "c4e9264c13e3b492138432a18ea0289de993eea855b6d61c2f2d2c05003eb7a0",
-      "sha256_normalized_csv": "aa885a6537ad1df6fb8b5852af083ecb0fcbaa614d23788121b3c39a120def98"
+      "sha256_raw_json": "10630eafeb33102634751882a31ce4e7fa302b283ac73b89ef797bab7e6b23a8",
+      "sha256_normalized_csv": "c5e8247dc3a60f7a860aa6f00621ac0d3e8527184ec49ec14f87d5b028d0e40f"
     },
     "IORB": {
       "indicator": "usd_funding",
-      "observation_date": "2026-12-03",
+      "observation_date": "2026-12-04",
       "value_current_vintage": 3.9,
       "unit": "Percent",
       "frequency": "daily",
-      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=IORB&file_type=json&observation_start=2026-11-12&observation_end=2026-12-03",
-      "retrieved_at_utc": "2026-12-03T22:17:57.601291+00:00",
+      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=IORB&file_type=json&observation_start=2026-11-13&observation_end=2026-12-04",
+      "retrieved_at_utc": "2026-12-04T11:30:46.915514+00:00",
       "release_timestamp_verified": false,
       "historical_vintage_verified": false,
-      "sha256_raw_json": "50c7f5f66b905122748e38240b1e49cfb9c64272ab6035505d436976dc6b223e",
-      "sha256_normalized_csv": "325a7bab0c07212d1feea43ffc863093e90c32500bae46697395263a7501c862"
+      "sha256_raw_json": "71243ba31380379a0f50eaacd49e02e08a45d9fcb7c5e597a3ebadaf310f56fa",
+      "sha256_normalized_csv": "e66dc724965506a4a95349164f2645adcd7df51c88d5937d07a52491498d8ee9"
     }
   },
   "errors": {},
