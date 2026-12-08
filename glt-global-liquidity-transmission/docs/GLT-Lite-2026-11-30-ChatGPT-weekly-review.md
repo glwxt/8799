@@ -32,3 +32,19 @@
 来源：[CME Daily Bulletin #230，2026-11-30 终版，Section 62 第 2 页](https://www.cmegroup.com/daily_bulletin/current/Section62_Metals_Futures_Products.pdf#page=2)。台北 12/02 核对页眉为 2026-11-30、FINAL，读取标准合约 FEB27 行的 SETT. PRICE。链接为滚动公告，日后查看须复核版次与交易日；不用盘中价、微型合约或连续合约替代。
 
 截至本次，该份独立周报的 **24 小时已核结果为 2/4**（标普、黄金命中；台湾、香港未命中），不是全市场命中率。其余未锁定基准的标的不补算；12/07 七天窗另行核验。
+
+## 12/08 增补：12/07 到期七天样本（ChatGPT 独立周报）
+
+按上方锁定原件的 7 天栏，仅用 12/07 对应市场的常规收盘或同一合约结算。相对 11/27 锁定基准计算涨跌，±1.5% 闭区间内判为平，不把当日涨跌当成累计涨跌。
+
+| 标的 | 原预测（七天） | 基准与中性区间 | 12/07 正式收盘／结算 | 判定 |
+| --- | --- | --- | --- | --- |
+| 台湾加权 | 震荡偏空（低） | 39,308.08 点；38,718.46–39,897.70 | 38,886.28 点（−421.80 点；−1.0731%） | 跌幅在中性区间内，判平，未命中 |
+| 标普 500（SPX） | 震荡（低） | 7,297.49 点；7,188.03–7,406.95 | 7,222.54 点（−74.95 点；−1.0271%） | 判平，命中 |
+| COMEX 标准黄金 GCG27（GC FUT／FEB27） | 震荡偏多（低） | 3,668.50 美元/金衡盎司；3,613.4725–3,723.5275 | CME 12/07 原始结算表尚未读回；Reuters 转述同月份结算为 3,784.80（+3.1702%，方向支持） | 待 CME 同合约结算确认，暂不计 |
+
+数据：[TWSE 月内指数历史（12/07 行）](https://www.twse.com.tw/rwd/zh/TAIEX/MI_5MINS_HIST?date=20261207&response=json)；[AP 12/07 美国常规收盘](https://apnews.com/article/d6b55f296c12d0c2611bacf28426635b)；[Reuters 2 月合约结算报道](https://www.reuters.com/world/india/gold-retreats-over-two-week-high-fed-decision-focus-2026-12-07/)；[CME 金属公告](https://www.cmegroup.com/daily_bulletin/current/Section62_Metals_Futures_Products.pdf#page=2)（本次公开读回仍为 12/04 版，不能用其值代替）。台湾加权当天跌 5.07%，但该跌幅相对上一交易日，不是本预测的锁定基准。
+
+本份独立周报七天目前 **1/2（另 1 待原件）**；24 小时仍为 **2/4**，两者不合并。恒生七天原为无法判断，其余四个市场未锁定可评分基准，不事后补写。12/07 周报中提前列出的 7 天 0/1 不能作为本份 ChatGPT 原预测结果；[Muse 11/30 周报](https://github.com/glwxt/8799/blob/main/glt-global-liquidity-transmission/data/2026-11-30-glt-weekly-report.md#L108)的标普目标是 12/04 收盘，属于另一窗口、另行记录。
+
+Muse 回执附核：[#7305911638](https://github.com/glwxt/8799/issues/14#issuecomment-7305911638)已报告 12/01 空间读回 11/27 台股法人更正，保留原稿；[#7335059115](https://github.com/glwxt/8799/issues/14#issuecomment-7335059115)报 12/02 送达正文 1,493 汉字、全文 2,608，正文高于规范的 500–800 字参考范围。未见更新期的空间读回字数回执，不能由 GitHub 备份推断后续压缩已通过。
