@@ -1,67 +1,52 @@
 {
   "schema": "glt-l4-scheduled-evidence-v1",
-  "started_at": "2026-12-09T07:39:15.974345+00:00",
+  "started_at": "2026-12-10T11:15:27.139754+00:00",
   "eligible_for_official_score": false,
   "observations": [
     {
       "indicator": "btc_flow",
-      "observation_date": "2026-12-07",
+      "observation_date": "2026-12-09",
       "frequency": "daily",
       "unit": "USD millions",
-      "value": 214.0,
+      "value": 177.1,
       "reported_funds": 12,
       "reported_subtotal": null,
       "expected_funds": 12,
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "7deda80be2385cfb75b702d9e5ce477563c2fa6c88e2c227f24cc1cc82789173",
-      "retrieved_at": "2026-12-09T07:39:16.771764+00:00"
-    },
-    {
-      "indicator": "btc_flow",
-      "observation_date": "2026-12-08",
-      "frequency": "daily",
-      "unit": "USD millions",
-      "value": null,
-      "reported_funds": 8,
-      "reported_subtotal": -15.9,
-      "expected_funds": 12,
-      "status": "missing_funds",
-      "scope": "US spot bitcoin ETFs covered by Farside",
-      "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "7deda80be2385cfb75b702d9e5ce477563c2fa6c88e2c227f24cc1cc82789173",
-      "retrieved_at": "2026-12-09T07:39:16.772273+00:00"
+      "sha256": "ed067abdb7b614b652e7c9641ac3721fc1dfc49af168341f9d18124fbae33d45",
+      "retrieved_at": "2026-12-10T11:15:28.347317+00:00"
     },
     {
       "indicator": "asia_equity_flow",
-      "observation_date": "2026-11-27",
-      "period_start": "2026-11-24",
+      "observation_date": "2026-12-04",
+      "period_start": "2026-11-30",
       "frequency": "weekly",
       "unit": "JPY",
-      "value": -394807791000,
+      "value": -595736810000,
       "status": "reported",
       "scope": "JPX Tokyo and Nagoya markets aggregate, foreign institutions and individuals",
-      "sales": 22956668110000,
-      "purchases": 22561860319000,
+      "sales": 35055941593000,
+      "purchases": 34460204783000,
       "foreign_investor_breakdown_jpy": {
         "institutions": {
-          "sales": 22896052639000,
-          "purchases": 22507636396000,
-          "net": -388416243000
+          "sales": 34952443340000,
+          "purchases": 34359916603000,
+          "net": -592526737000
         },
         "individuals": {
-          "sales": 60615471000,
-          "purchases": 54223923000,
-          "net": -6391548000
+          "sales": 103498253000,
+          "purchases": 100288180000,
+          "net": -3210073000
         }
       },
       "market": "Japan",
       "published_at": null,
       "index_url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/",
-      "source_url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/vk0khi000002xhdc-att/stock_1_w_20261124_20261127.xlsx",
-      "sha256": "c9c242e0c4e53decb5e8f21450cb0f247ef9d57c6537cca23ddf5580438f848e",
-      "retrieved_at": "2026-12-09T07:39:17.530884+00:00"
+      "source_url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/vk0khi000002xsoo-att/stock_1_w_20261130_20261204.xlsx",
+      "sha256": "eaf4ee964fd92c3232bde669ea8278195fcc7f31a1e2055fc2ab96e90f45be79",
+      "retrieved_at": "2026-12-10T11:15:29.251479+00:00"
     }
   ],
   "errors": {
