@@ -1,22 +1,22 @@
 {
   "schema": "glt-l4-scheduled-evidence-v1",
-  "started_at": "2026-12-10T11:15:27.139754+00:00",
+  "started_at": "2026-12-11T11:59:58.026000+00:00",
   "eligible_for_official_score": false,
   "observations": [
     {
       "indicator": "btc_flow",
-      "observation_date": "2026-12-09",
+      "observation_date": "2026-12-10",
       "frequency": "daily",
       "unit": "USD millions",
-      "value": 177.1,
+      "value": -40.8,
       "reported_funds": 12,
       "reported_subtotal": null,
       "expected_funds": 12,
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "ed067abdb7b614b652e7c9641ac3721fc1dfc49af168341f9d18124fbae33d45",
-      "retrieved_at": "2026-12-10T11:15:28.347317+00:00"
+      "sha256": "e44421293b4760631b101b51798df068e3bfd455ca96bec4413025b07db64637",
+      "retrieved_at": "2026-12-11T11:59:59.133239+00:00"
     },
     {
       "indicator": "asia_equity_flow",
@@ -46,7 +46,7 @@
       "index_url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/",
       "source_url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/vk0khi000002xsoo-att/stock_1_w_20261130_20261204.xlsx",
       "sha256": "eaf4ee964fd92c3232bde669ea8278195fcc7f31a1e2055fc2ab96e90f45be79",
-      "retrieved_at": "2026-12-10T11:15:29.251479+00:00"
+      "retrieved_at": "2026-12-11T12:00:00.649728+00:00"
     }
   ],
   "errors": {
