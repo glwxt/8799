@@ -1,0 +1,37 @@
+{
+  "version": "1.1",
+  "assets": {
+    "USD": {
+      "symbol": "UUP",
+      "window": 5,
+      "unit": "T"
+    },
+    "UST": {
+      "symbol": "TLT",
+      "window": 8,
+      "unit": "D"
+    },
+    "EQUITY": {
+      "symbol": "SPY",
+      "window": 5,
+      "unit": "T"
+    },
+    "BTC": {
+      "symbol": "BTC-USD",
+      "window": 3,
+      "unit": "D"
+    },
+    "GOLD": {
+      "symbol": "GLD",
+      "window": 10,
+      "unit": "T"
+    },
+    "OIL": {
+      "symbol": "USO",
+      "window": 5,
+      "unit": "T"
+    }
+  },
+  "history_days": 365,
+  "min_windows": 120
+}
