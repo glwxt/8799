@@ -1,6 +1,6 @@
 {
   "schema": "glt-l4-scheduled-evidence-v1",
-  "started_at": "2026-12-14T10:40:41.420968+00:00",
+  "started_at": "2026-12-15T16:43:43.364625+00:00",
   "eligible_for_official_score": false,
   "observations": [
     {
@@ -15,8 +15,23 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "5bb44f1bbab19dd07d96d0febb04fd5569b48d7aaea172667e8bc59a7e8e8176",
-      "retrieved_at": "2026-12-14T10:40:42.098376+00:00"
+      "sha256": "26a5206bad510697fabb4bd1ee24ba1d3c2e00b346d779bf9bb1bfce14de0efe",
+      "retrieved_at": "2026-12-15T16:43:44.647995+00:00"
+    },
+    {
+      "indicator": "btc_flow",
+      "observation_date": "2026-12-15",
+      "frequency": "daily",
+      "unit": "USD millions",
+      "value": null,
+      "reported_funds": 0,
+      "reported_subtotal": null,
+      "expected_funds": 12,
+      "status": "missing_funds",
+      "scope": "US spot bitcoin ETFs covered by Farside",
+      "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
+      "sha256": "26a5206bad510697fabb4bd1ee24ba1d3c2e00b346d779bf9bb1bfce14de0efe",
+      "retrieved_at": "2026-12-15T16:43:44.648560+00:00"
     },
     {
       "indicator": "asia_equity_flow",
@@ -46,12 +61,12 @@
       "index_url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/",
       "source_url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/vk0khi000002xsoo-att/stock_1_w_20261130_20261204.xlsx",
       "sha256": "eaf4ee964fd92c3232bde669ea8278195fcc7f31a1e2055fc2ab96e90f45be79",
-      "retrieved_at": "2026-12-14T10:40:43.022053+00:00"
+      "retrieved_at": "2026-12-15T16:43:45.943257+00:00"
     }
   ],
   "errors": {
     "ici": "https://www.ici.org/research/stats/etf_flows: HTTPError: HTTP Error 403: Forbidden; https://www.iciglobal.org/research/stats/etf_flows: HTTPError: HTTP Error 403: Forbidden; https://www.ici.org/etf_flows_data_2026.xls: HTTPError: HTTP Error 403: Forbidden; https://www.iciglobal.org/etf_flows_data_2026.xls: HTTPError: HTTP Error 403: Forbidden",
-    "wgc": "HTTPError: HTTP Error 403: Forbidden"
+    "wgc": "ValueError: WGC weekly ETF flow page could not be uniquely located"
   },
   "wgc_recent_verified_versions": [
     {

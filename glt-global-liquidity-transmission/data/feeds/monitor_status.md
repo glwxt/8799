@@ -1,7 +1,7 @@
 # GLT 运行状态
 
-评分检查截点：2026-12-14T10:40:43+00:00
-采集证据时间：2026-12-14T18:40:31.250080+08:00（台湾时间）
+评分检查截点：2026-12-15T16:43:47+00:00
+采集证据时间：2026-12-16T00:43:28.606789+08:00（台湾时间）
 FRED：10/10 条成功，状态 OK
 评分输入覆盖：0%；可计分覆盖：0%
 正式综合分发布条件：未通过
@@ -19,36 +19,37 @@ FRED：10/10 条成功，状态 OK
 
 | 序列 | 观测日 | 数值 | 单位 |
 | --- | --- | ---: | --- |
-| [BAMLH0A0HYM2](https://api.stlouisfed.org/fred/series/observations?series_id=BAMLH0A0HYM2&file_type=json&observation_start=2026-11-23&observation_end=2026-12-14) | 2026-12-10 | 3.76 | Percent |
-| [DFII10](https://api.stlouisfed.org/fred/series/observations?series_id=DFII10&file_type=json&observation_start=2026-11-23&observation_end=2026-12-14) | 2026-12-10 | 2.8 | Percent |
-| [DGS10](https://api.stlouisfed.org/fred/series/observations?series_id=DGS10&file_type=json&observation_start=2026-11-23&observation_end=2026-12-14) | 2026-12-10 | 4.93 | Percent |
-| [IORB](https://api.stlouisfed.org/fred/series/observations?series_id=IORB&file_type=json&observation_start=2026-11-23&observation_end=2026-12-14) | 2026-12-14 | 4.15 | Percent |
-| [RRPONTSYD](https://api.stlouisfed.org/fred/series/observations?series_id=RRPONTSYD&file_type=json&observation_start=2026-11-23&observation_end=2026-12-14) | 2026-12-11 | 0.376 | Billions of USD |
-| [SOFR](https://api.stlouisfed.org/fred/series/observations?series_id=SOFR&file_type=json&observation_start=2026-11-23&observation_end=2026-12-14) | 2026-12-10 | 4.15 | Percent |
-| [SWPT](https://api.stlouisfed.org/fred/series/observations?series_id=SWPT&file_type=json&observation_start=2026-11-23&observation_end=2026-12-14) | 2026-12-09 | 121.0 | Millions of USD |
-| [VIXCLS](https://api.stlouisfed.org/fred/series/observations?series_id=VIXCLS&file_type=json&observation_start=2026-11-23&observation_end=2026-12-14) | 2026-12-10 | 26.23 | Percent |
-| [WALCL](https://api.stlouisfed.org/fred/series/observations?series_id=WALCL&file_type=json&observation_start=2026-11-23&observation_end=2026-12-14) | 2026-12-09 | 6743107.0 | Millions of USD |
-| [WRESBAL](https://api.stlouisfed.org/fred/series/observations?series_id=WRESBAL&file_type=json&observation_start=2026-11-23&observation_end=2026-12-14) | 2026-12-09 | 2992295.0 | Millions of USD |
+| [BAMLH0A0HYM2](https://api.stlouisfed.org/fred/series/observations?series_id=BAMLH0A0HYM2&file_type=json&observation_start=2026-11-24&observation_end=2026-12-15) | 2026-12-11 | 3.8 | Percent |
+| [DFII10](https://api.stlouisfed.org/fred/series/observations?series_id=DFII10&file_type=json&observation_start=2026-11-24&observation_end=2026-12-15) | 2026-12-11 | 2.79 | Percent |
+| [DGS10](https://api.stlouisfed.org/fred/series/observations?series_id=DGS10&file_type=json&observation_start=2026-11-24&observation_end=2026-12-15) | 2026-12-11 | 4.88 | Percent |
+| [IORB](https://api.stlouisfed.org/fred/series/observations?series_id=IORB&file_type=json&observation_start=2026-11-24&observation_end=2026-12-15) | 2026-12-15 | 4.15 | Percent |
+| [RRPONTSYD](https://api.stlouisfed.org/fred/series/observations?series_id=RRPONTSYD&file_type=json&observation_start=2026-11-24&observation_end=2026-12-15) | 2026-12-14 | 0.329 | Billions of USD |
+| [SOFR](https://api.stlouisfed.org/fred/series/observations?series_id=SOFR&file_type=json&observation_start=2026-11-24&observation_end=2026-12-15) | 2026-12-14 | 4.14 | Percent |
+| [SWPT](https://api.stlouisfed.org/fred/series/observations?series_id=SWPT&file_type=json&observation_start=2026-11-24&observation_end=2026-12-15) | 2026-12-09 | 121.0 | Millions of USD |
+| [VIXCLS](https://api.stlouisfed.org/fred/series/observations?series_id=VIXCLS&file_type=json&observation_start=2026-11-24&observation_end=2026-12-15) | 2026-12-14 | 24.61 | Percent |
+| [WALCL](https://api.stlouisfed.org/fred/series/observations?series_id=WALCL&file_type=json&observation_start=2026-11-24&observation_end=2026-12-15) | 2026-12-09 | 6743107.0 | Millions of USD |
+| [WRESBAL](https://api.stlouisfed.org/fred/series/observations?series_id=WRESBAL&file_type=json&observation_start=2026-11-24&observation_end=2026-12-15) | 2026-12-09 | 2992295.0 | Millions of USD |
 
 ## 财政部与台湾证交所
 
-采集时间：2026-12-14T18:40:33.279724+08:00（台湾时间）
+采集时间：2026-12-16T00:43:31.509341+08:00（台湾时间）
 
 | 指标 | 观测日 | 数值 | 单位 | 口径 |
 | --- | --- | ---: | --- | --- |
-| [TGA](https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/operating_cash_balance?filter=record_date%3Agte%3A2026-12-07%2Crecord_date%3Alte%3A2026-12-14&sort=-record_date&page%5Bsize%5D=100) | 2026-12-10 | 805541 | USD millions | Treasury DTS Table I closing balance |
-| [TWSE_FOREIGN_NET](https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261214&type=day&response=json) | 2026-12-14 | 24907277963 | TWD | 外資及陸資(不含外資自營商) |
+| [TGA](https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/operating_cash_balance?filter=record_date%3Agte%3A2026-12-09%2Crecord_date%3Alte%3A2026-12-16&sort=-record_date&page%5Bsize%5D=100) | 2026-12-11 | 811439 | USD millions | Treasury DTS Table I closing balance |
+| [TWSE_FOREIGN_NET](https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261215&type=day&response=json) | 2026-12-15 | -8976774451 | TWD | 外資及陸資(不含外資自營商) |
 
 ## 实际资金流采集证据
 
-采集开始：2026-12-14T10:40:41.420968+00:00（UTC）
+采集开始：2026-12-15T16:43:43.364625+00:00（UTC）
 
 | 指标与来源 | 统计日或周末 | 频率 | 净流 | 单位 | 状态 |
 | --- | --- | --- | ---: | --- | --- |
 | [BTC ETF](https://farside.co.uk/bitcoin-etf-flow-all-data/) | 2026-12-11 | daily | -197.2 | USD millions | 已报齐 12/12 |
+| [BTC ETF](https://farside.co.uk/bitcoin-etf-flow-all-data/) | 2026-12-15 | daily | 缺报 | USD millions | 基金缺报 0/12 |
 | [亚洲股票](https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/vk0khi000002xsoo-att/stock_1_w_20261130_20261204.xlsx) | 2026-12-04 | weekly | -595736810000 | JPY | 已报告 |
 
-资金流采集异常：ici（https://www.ici.org/research/stats/etf_flows: HTTPError: HTTP Error 403: Forbidden; https://www.iciglobal.org/research/stats/etf_flows: HTTPError: HTTP Error 403: Forbidden; https://www.ici.org/etf_flows_data_2026.xls: HTTPError: HTTP Error 403: Forbidden; https://www.iciglobal.org/etf_flows_data_2026.xls: HTTPError: HTTP Error 403: Forbidden）、wgc（HTTPError: HTTP Error 403: Forbidden）。
+资金流采集异常：ici（https://www.ici.org/research/stats/etf_flows: HTTPError: HTTP Error 403: Forbidden; https://www.iciglobal.org/research/stats/etf_flows: HTTPError: HTTP Error 403: Forbidden; https://www.ici.org/etf_flows_data_2026.xls: HTTPError: HTTP Error 403: Forbidden; https://www.iciglobal.org/etf_flows_data_2026.xls: HTTPError: HTTP Error 403: Forbidden）、wgc（ValueError: WGC weekly ETF flow page could not be uniquely located）。
 
 [采集原始记录与披露时点](l4_scheduled_latest.json)
 
