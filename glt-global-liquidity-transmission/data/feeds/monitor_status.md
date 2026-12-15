@@ -1,7 +1,7 @@
 # GLT 运行状态
 
-评分检查截点：2026-12-15T16:43:47+00:00
-采集证据时间：2026-12-16T00:43:28.606789+08:00（台湾时间）
+评分检查截点：2026-12-15T17:02:26+00:00
+采集证据时间：2026-12-16T01:02:00.250760+08:00（台湾时间）
 FRED：10/10 条成功，状态 OK
 评分输入覆盖：0%；可计分覆盖：0%
 正式综合分发布条件：未通过
@@ -19,7 +19,7 @@ FRED：10/10 条成功，状态 OK
 
 | 序列 | 观测日 | 数值 | 单位 |
 | --- | --- | ---: | --- |
-| [BAMLH0A0HYM2](https://api.stlouisfed.org/fred/series/observations?series_id=BAMLH0A0HYM2&file_type=json&observation_start=2026-11-24&observation_end=2026-12-15) | 2026-12-11 | 3.8 | Percent |
+| [BAMLH0A0HYM2](https://api.stlouisfed.org/fred/series/observations?series_id=BAMLH0A0HYM2&file_type=json&observation_start=2026-11-24&observation_end=2026-12-15) | 2026-12-14 | 3.85 | Percent |
 | [DFII10](https://api.stlouisfed.org/fred/series/observations?series_id=DFII10&file_type=json&observation_start=2026-11-24&observation_end=2026-12-15) | 2026-12-11 | 2.79 | Percent |
 | [DGS10](https://api.stlouisfed.org/fred/series/observations?series_id=DGS10&file_type=json&observation_start=2026-11-24&observation_end=2026-12-15) | 2026-12-11 | 4.88 | Percent |
 | [IORB](https://api.stlouisfed.org/fred/series/observations?series_id=IORB&file_type=json&observation_start=2026-11-24&observation_end=2026-12-15) | 2026-12-15 | 4.15 | Percent |
@@ -32,7 +32,7 @@ FRED：10/10 条成功，状态 OK
 
 ## 财政部与台湾证交所
 
-采集时间：2026-12-16T00:43:31.509341+08:00（台湾时间）
+采集时间：2026-12-16T01:02:05.635821+08:00（台湾时间）
 
 | 指标 | 观测日 | 数值 | 单位 | 口径 |
 | --- | --- | ---: | --- | --- |
@@ -41,7 +41,7 @@ FRED：10/10 条成功，状态 OK
 
 ## 实际资金流采集证据
 
-采集开始：2026-12-15T16:43:43.364625+00:00（UTC）
+采集开始：2026-12-15T17:02:20.595854+00:00（UTC）
 
 | 指标与来源 | 统计日或周末 | 频率 | 净流 | 单位 | 状态 |
 | --- | --- | --- | ---: | --- | --- |
