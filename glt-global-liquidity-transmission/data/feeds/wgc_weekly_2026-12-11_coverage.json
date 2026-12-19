@@ -1,0 +1,17 @@
+{
+  "schema": "glt-wgc-verified-coverage-v1",
+  "publisher": "World Gold Council",
+  "release_date": "2026-12-14",
+  "observation_date": "2026-12-11",
+  "source_url": "https://www.gold.org/download/file/21479/WMM_14_Dec_2026_False_claims.pdf",
+  "source_page": 20,
+  "pdf_sha256": "a6362880dddb97bb4a1864402c7038ed167324111e50ea511ed39c28bd7b7b3b",
+  "published_pdf_first_available_at": null,
+  "scope": "WGC global physically backed gold ETF weekly flow estimate, partial coverage",
+  "net_flow_usd_millions": 727.5,
+  "complete_funds": 89,
+  "total_funds": 204,
+  "complete_funds_pct_as_reported": 44,
+  "complete_aum_pct_as_reported": 77.2,
+  "verification_method": "Visual readback of page 20; supplement applies only to the exact PDF/version and observation date, not to newer reports."
+}
