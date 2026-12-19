@@ -1,7 +1,7 @@
 # GLT 运行状态
 
-评分检查截点：2026-12-19T02:01:58+00:00
-采集证据时间：2026-12-19T10:01:38.729849+08:00（台湾时间）
+评分检查截点：2026-12-19T04:35:08+00:00
+采集证据时间：2026-12-19T12:34:52.669117+08:00（台湾时间）
 FRED：10/10 条成功，状态 OK
 评分输入覆盖：0%；可计分覆盖：0%
 正式综合分发布条件：未通过
@@ -32,7 +32,7 @@ FRED：10/10 条成功，状态 OK
 
 ## 财政部与台湾证交所
 
-采集时间：2026-12-19T10:01:42.851733+08:00（台湾时间）
+采集时间：2026-12-19T12:34:55.824567+08:00（台湾时间）
 
 | 指标 | 观测日 | 数值 | 单位 | 口径 |
 | --- | --- | ---: | --- | --- |
@@ -41,15 +41,16 @@ FRED：10/10 条成功，状态 OK
 
 ## 实际资金流采集证据
 
-采集开始：2026-12-19T02:01:50.786456+00:00（UTC）
+采集开始：2026-12-19T04:35:03.252075+00:00（UTC）
 
 | 指标与来源 | 统计日或周末 | 频率 | 净流 | 单位 | 状态 |
 | --- | --- | --- | ---: | --- | --- |
 | [BTC ETF](https://farside.co.uk/bitcoin-etf-flow-all-data/) | 2026-12-17 | daily | -89.4 | USD millions | 已报齐 12/12 |
-| [BTC ETF](https://farside.co.uk/bitcoin-etf-flow-all-data/) | 2026-12-18 | daily | 缺报 | USD millions | 基金缺报 7/12，已报小计 -10.2 USD millions |
+| [BTC ETF](https://farside.co.uk/bitcoin-etf-flow-all-data/) | 2026-12-18 | daily | 缺报 | USD millions | 基金缺报 11/12，已报小计 -6.0 USD millions |
 | [亚洲股票](https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/q9bvm90000002mrr-att/stock_1_w_20261207_20261211.xlsx) | 2026-12-11 | weekly | -531312518000 | JPY | 已报告 |
+| [黄金 ETF](https://www.gold.org/download/file/21479/WMM_14_Dec_2026_False_claims.pdf) | 2026-12-11 | weekly | 727.5 | USD millions | 来源估计 |
 
-资金流采集异常：ici（https://www.ici.org/research/stats/etf_flows: HTTPError: HTTP Error 403: Forbidden; https://www.iciglobal.org/research/stats/etf_flows: HTTPError: HTTP Error 403: Forbidden; https://www.ici.org/etf_flows_data_2026.xls: HTTPError: HTTP Error 403: Forbidden; https://www.iciglobal.org/etf_flows_data_2026.xls: HTTPError: HTTP Error 403: Forbidden）、wgc（ValueError: WGC weekly ETF flow page could not be uniquely located）。
+资金流采集异常：ici（https://www.ici.org/research/stats/etf_flows: HTTPError: HTTP Error 403: Forbidden; https://www.iciglobal.org/research/stats/etf_flows: HTTPError: HTTP Error 403: Forbidden; https://www.ici.org/etf_flows_data_2026.xls: HTTPError: HTTP Error 403: Forbidden; https://www.iciglobal.org/etf_flows_data_2026.xls: HTTPError: HTTP Error 403: Forbidden）。
 
 [采集原始记录与披露时点](l4_scheduled_latest.json)
 

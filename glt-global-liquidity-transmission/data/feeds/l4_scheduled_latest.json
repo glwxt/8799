@@ -1,6 +1,6 @@
 {
   "schema": "glt-l4-scheduled-evidence-v1",
-  "started_at": "2026-12-19T02:01:50.786456+00:00",
+  "started_at": "2026-12-19T04:35:03.252075+00:00",
   "eligible_for_official_score": false,
   "observations": [
     {
@@ -15,8 +15,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "4a85db8328c07f39e29ad1f28af6f4c7fb1c670e2e3f385dcd48b6fc5208607e",
-      "retrieved_at": "2026-12-19T02:01:51.726215+00:00"
+      "sha256": "7150369139db9f200e1fb8bffc6ecb94a8a6f303e7a89696299e3c9d51b23b54",
+      "retrieved_at": "2026-12-19T04:35:04.265166+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -24,14 +24,14 @@
       "frequency": "daily",
       "unit": "USD millions",
       "value": null,
-      "reported_funds": 7,
-      "reported_subtotal": -10.2,
+      "reported_funds": 11,
+      "reported_subtotal": -6.0,
       "expected_funds": 12,
       "status": "missing_funds",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "4a85db8328c07f39e29ad1f28af6f4c7fb1c670e2e3f385dcd48b6fc5208607e",
-      "retrieved_at": "2026-12-19T02:01:51.726625+00:00"
+      "sha256": "7150369139db9f200e1fb8bffc6ecb94a8a6f303e7a89696299e3c9d51b23b54",
+      "retrieved_at": "2026-12-19T04:35:04.265597+00:00"
     },
     {
       "indicator": "asia_equity_flow",
@@ -61,14 +61,40 @@
       "index_url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/",
       "source_url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/q9bvm90000002mrr-att/stock_1_w_20261207_20261211.xlsx",
       "sha256": "94713d82237fbb62ea389f4bb290c35d3a53cddc8f062660b4cf9d54c93087b2",
-      "retrieved_at": "2026-12-19T02:01:53.065508+00:00"
+      "retrieved_at": "2026-12-19T04:35:05.602771+00:00"
+    },
+    {
+      "indicator": "gold_flow",
+      "observation_date": "2026-12-11",
+      "frequency": "weekly",
+      "unit": "USD millions",
+      "value": 727.5,
+      "status": "reported_estimate",
+      "scope": "WGC global physically backed gold ETF flow estimate",
+      "published_at": "2026-12-14T11:45:00+00:00",
+      "source_page": 20,
+      "reported_complete_funds_pct": null,
+      "extraction": "OCR checked against gross flows",
+      "release_url": "https://www.gold.org/goldhub/gold-focus/2026/12/weekly-markets-monitor-false-claims",
+      "source_url": "https://www.gold.org/download/file/21479/WMM_14_Dec_2026_False_claims.pdf",
+      "sha256": "a6362880dddb97bb4a1864402c7038ed167324111e50ea511ed39c28bd7b7b3b",
+      "retrieved_at": "2026-12-19T04:35:07.966904+00:00",
+      "article_published_at": "2026-12-14T11:45:00+00:00",
+      "pdf_first_available_at": null,
+      "pdf_first_verified_at": "2026-12-19T04:35:07.966904+00:00",
+      "pdf_timing_note": "First successful retrieval and validation for this exact SHA-256 observed by this collector, not source first publication."
     }
   ],
   "errors": {
-    "ici": "https://www.ici.org/research/stats/etf_flows: HTTPError: HTTP Error 403: Forbidden; https://www.iciglobal.org/research/stats/etf_flows: HTTPError: HTTP Error 403: Forbidden; https://www.ici.org/etf_flows_data_2026.xls: HTTPError: HTTP Error 403: Forbidden; https://www.iciglobal.org/etf_flows_data_2026.xls: HTTPError: HTTP Error 403: Forbidden",
-    "wgc": "ValueError: WGC weekly ETF flow page could not be uniquely located"
+    "ici": "https://www.ici.org/research/stats/etf_flows: HTTPError: HTTP Error 403: Forbidden; https://www.iciglobal.org/research/stats/etf_flows: HTTPError: HTTP Error 403: Forbidden; https://www.ici.org/etf_flows_data_2026.xls: HTTPError: HTTP Error 403: Forbidden; https://www.iciglobal.org/etf_flows_data_2026.xls: HTTPError: HTTP Error 403: Forbidden"
   },
   "wgc_recent_verified_versions": [
+    {
+      "indicator": "gold_flow",
+      "observation_date": "2026-12-11",
+      "sha256": "a6362880dddb97bb4a1864402c7038ed167324111e50ea511ed39c28bd7b7b3b",
+      "pdf_first_verified_at": "2026-12-19T04:35:07.966904+00:00"
+    },
     {
       "indicator": "gold_flow",
       "observation_date": "2026-11-20",
