@@ -1,7 +1,7 @@
 name: GLT FRED evidence staging
 on:
   schedule:
-    - cron: '10 23 * * *' # 07:10 Asia/Taipei (next local day), UTC
+    - cron: '47 21 * * *' # 05:47 Asia/Taipei (next local day); buffer for delayed events
     - cron: '37 23 * * *' # 07:37 Asia/Taipei backup; not independent of GitHub scheduling
   workflow_dispatch:
   push:
@@ -54,19 +54,28 @@ jobs:
                   if captured.utcoffset() is None:
                       raise ValueError("Missing timestamp offset")
                   captured = captured.astimezone(tz)
+                  # A morning FRED download alone cannot suppress an L4/official retry.
+                  official = json.loads(Path("../../data/feeds/official_latest.json").read_text(encoding="utf-8"))
+                  flows = json.loads(Path("../../data/feeds/l4_scheduled_latest.json").read_text(encoding="utf-8"))
+                  floor = now.replace(hour=7, minute=37, second=0, microsecond=0)
+                  stamps = [captured, *(datetime.fromisoformat(row["started_at"]) for row in (official, flows))]
+                  if any(stamp.utcoffset() is None for stamp in stamps):
+                      raise ValueError("Missing timestamp offset")
                   collect = not (
                       f["local_calendar_date"] == now.date().isoformat()
-                      and now.replace(hour=7, minute=10, second=0, microsecond=0) <= captured <= now
+                      and all(floor <= stamp <= now for stamp in stamps)
+                      and {"TGA", "TWSE_FOREIGN_NET"}.issubset(official["observations"])
+                      and any(row.get("indicator") == "btc_flow" for row in flows["observations"])
                       and f["collection_status"] == "OK"
                       and f["expected_series"] == f["success_count"] == 10
                       and f["failure_count"] == 0
                   )
-              except (OSError, ValueError, TypeError, KeyError):
+              except (OSError, ValueError, TypeError, KeyError, AttributeError):
                   pass
           with open(os.environ["GITHUB_OUTPUT"], "a") as output:
               print(f"collect={str(collect).lower()}", file=output)
           if not collect:
-              print("Backup skipped: today's complete FRED evidence is already on main.")
+              print("Backup skipped: all three feeds were already refreshed after the backup window opened.")
           PY
       - name: Python
         if: steps.backup.outputs.collect == 'true'

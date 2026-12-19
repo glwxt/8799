@@ -6,6 +6,7 @@ import unittest
 from datetime import datetime
 from pathlib import Path
 from tempfile import TemporaryDirectory
+from types import SimpleNamespace
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
@@ -37,6 +38,29 @@ class WgcVintageTest(unittest.TestCase):
         ]:
             result = fund_flows.wgc_vintage_metadata(OBS, data, datetime.fromisoformat(NOW), [row])
             self.assertEqual(result["pdf_first_verified_at"], NOW)
+
+    def test_sentence_case_title_and_ocr_minus(self):
+        title = "Cover page\fWeekly ETF flows\nSource: World Gold Council\f"
+        ocr = ("AUM Fund Flows Holdings\n"
+               "Total 508.4 727.5 4,264.0 4.1\n"
+               "Global inflows / Positive Demand 1,424.4 44.2\n"
+               "Global outflows / Negative Demand ~697.0 10.0\n"
+               "Week ending 11 December, 2026\n")
+        def run_fixture(text, table):
+            with TemporaryDirectory() as temp, patch.object(
+                    fund_flows.subprocess, "run",
+                    side_effect=[SimpleNamespace(stdout=text), None, SimpleNamespace(stdout=table)]):
+                return fund_flows.gold_pdf_observation(
+                    Path(temp) / "weekly.pdf", datetime.fromisoformat("2026-12-19T04:00:00+00:00"),
+                    datetime.fromisoformat("2026-12-14T11:00:00+00:00"))
+        got = run_fixture(title, ocr)
+        self.assertEqual((got["observation_date"], got["source_page"], got["value"]),
+                         ("2026-12-11", 2, 727.5))
+        for bad in ("+697.0", "~697.9"):
+            with self.assertRaisesRegex(ValueError, "reconciliation"):
+                run_fixture(title, ocr.replace("~697.0", bad))
+        with self.assertRaisesRegex(ValueError, "uniquely located"):
+            run_fixture(title + "Weekly ETF Flows\f", ocr)
 
     def test_survives_an_outage_without_emitting_stale_observation(self):
         with TemporaryDirectory() as temp:

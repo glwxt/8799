@@ -270,7 +270,7 @@ def gold_pdf_observation(pdf, started_at, published_at):
     extracted = subprocess.run(["pdftotext", "-layout", str(pdf), "-"], check=True,
                                capture_output=True, text=True, timeout=25).stdout
     pages = [i for i, page in enumerate(extracted.split("\f"), 1)
-             if re.search(r"^\s*Weekly ETF Flows\s*$", page, re.MULTILINE)]
+             if re.search(r"^\s*Weekly ETF Flows\s*$", page, re.MULTILINE | re.IGNORECASE)]
     if len(pages) != 1:
         raise ValueError("WGC weekly ETF flow page could not be uniquely located")
     page = str(pages[0])
@@ -291,12 +291,16 @@ def gold_pdf_observation(pdf, started_at, published_at):
     pattern = rf"^Total\s+{number}\s+{number}\s+{number}(?=\s)"
     total = re.search(pattern, ocr, re.MULTILINE)
     inflow = re.search(rf"^Global inflows\s*/\s*Positive Demand\s+{number}", ocr, re.MULTILINE)
-    outflow = re.search(rf"^Global outflows\s*/\s*Negative Demand\s+{number}", ocr, re.MULTILINE)
+    # A light unary minus in this row is sometimes read as '~' by Tesseract.
+    # Normalize only a marked sign on the Negative Demand row; reconciliation still gates publication.
+    outflow = re.search(r"^Global outflows\s*/\s*Negative Demand\s+([+\-−–~]?\d[\d,]*\.\d)(?=\s)",
+                        ocr, re.MULTILINE)
     period = re.search(r"Week ending\s+(\d{1,2} [A-Za-z]+,\s*\d{4})", ocr)
     if not all((total, inflow, outflow, period)):
         raise ValueError("WGC weekly total, gross flows or period not readable")
     net = amount(total[2])
-    gross_in, gross_out = amount(inflow[1]), amount(outflow[1])
+    gross_in = amount(inflow[1])
+    gross_out = amount(re.sub(r"^[−–~]", "-", outflow[1]))
     reconciled = gross_in + gross_out
     if (gross_in < 0 or gross_out > 0 or abs(abs(reconciled) - abs(net)) > Decimal("0.2")
             or (net < 0 and reconciled >= 0)):
