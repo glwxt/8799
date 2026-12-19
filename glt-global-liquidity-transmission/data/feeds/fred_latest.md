@@ -1,22 +1,22 @@
 # GLT FRED 最新采集证据（非正式评分）
 
-采集时间（台湾）：2026-12-18T10:12:06.119510+08:00
+采集时间（台湾）：2026-12-19T10:01:38.729849+08:00
 采集状态：OK；成功：10/10
 
 **注意：仅反映FRED抓取时可见的当前修订版数据，不代表当时原始发布时间；不能作为GLT正式评分覆盖率，也不能冒充实时报价。**
 
 | FRED | 最新观测日 | 当前版本数值 | 单位 | 来源 |
 |---|---|---:|---|---|
-| WRESBAL | 2026-12-16 | 2995713.0 | Millions of USD | https://api.stlouisfed.org/fred/series/observations?series_id=WRESBAL&file_type=json&observation_start=2026-11-27&observation_end=2026-12-18 |
-| WALCL | 2026-12-16 | 6749679.0 | Millions of USD | https://api.stlouisfed.org/fred/series/observations?series_id=WALCL&file_type=json&observation_start=2026-11-27&observation_end=2026-12-18 |
-| RRPONTSYD | 2026-12-17 | 19.502 | Billions of USD | https://api.stlouisfed.org/fred/series/observations?series_id=RRPONTSYD&file_type=json&observation_start=2026-11-27&observation_end=2026-12-18 |
-| DFII10 | 2026-12-16 | 2.81 | Percent | https://api.stlouisfed.org/fred/series/observations?series_id=DFII10&file_type=json&observation_start=2026-11-27&observation_end=2026-12-18 |
-| DGS10 | 2026-12-16 | 4.9 | Percent | https://api.stlouisfed.org/fred/series/observations?series_id=DGS10&file_type=json&observation_start=2026-11-27&observation_end=2026-12-18 |
-| BAMLH0A0HYM2 | 2026-12-16 | 3.89 | Percent | https://api.stlouisfed.org/fred/series/observations?series_id=BAMLH0A0HYM2&file_type=json&observation_start=2026-11-27&observation_end=2026-12-18 |
-| VIXCLS | 2026-12-16 | 23.77 | Percent | https://api.stlouisfed.org/fred/series/observations?series_id=VIXCLS&file_type=json&observation_start=2026-11-27&observation_end=2026-12-18 |
-| SWPT | 2026-12-16 | 114.0 | Millions of USD | https://api.stlouisfed.org/fred/series/observations?series_id=SWPT&file_type=json&observation_start=2026-11-27&observation_end=2026-12-18 |
-| SOFR | 2026-12-16 | 4.18 | Percent | https://api.stlouisfed.org/fred/series/observations?series_id=SOFR&file_type=json&observation_start=2026-11-27&observation_end=2026-12-18 |
-| IORB | 2026-12-18 | 4.15 | Percent | https://api.stlouisfed.org/fred/series/observations?series_id=IORB&file_type=json&observation_start=2026-11-27&observation_end=2026-12-18 |
+| WRESBAL | 2026-12-16 | 2995713.0 | Millions of USD | https://api.stlouisfed.org/fred/series/observations?series_id=WRESBAL&file_type=json&observation_start=2026-11-28&observation_end=2026-12-19 |
+| WALCL | 2026-12-16 | 6749679.0 | Millions of USD | https://api.stlouisfed.org/fred/series/observations?series_id=WALCL&file_type=json&observation_start=2026-11-28&observation_end=2026-12-19 |
+| RRPONTSYD | 2026-12-18 | 0.468 | Billions of USD | https://api.stlouisfed.org/fred/series/observations?series_id=RRPONTSYD&file_type=json&observation_start=2026-11-28&observation_end=2026-12-19 |
+| DFII10 | 2026-12-17 | 2.86 | Percent | https://api.stlouisfed.org/fred/series/observations?series_id=DFII10&file_type=json&observation_start=2026-11-28&observation_end=2026-12-19 |
+| DGS10 | 2026-12-17 | 4.99 | Percent | https://api.stlouisfed.org/fred/series/observations?series_id=DGS10&file_type=json&observation_start=2026-11-28&observation_end=2026-12-19 |
+| BAMLH0A0HYM2 | 2026-12-17 | 3.71 | Percent | https://api.stlouisfed.org/fred/series/observations?series_id=BAMLH0A0HYM2&file_type=json&observation_start=2026-11-28&observation_end=2026-12-19 |
+| VIXCLS | 2026-12-17 | 20.38 | Percent | https://api.stlouisfed.org/fred/series/observations?series_id=VIXCLS&file_type=json&observation_start=2026-11-28&observation_end=2026-12-19 |
+| SWPT | 2026-12-16 | 114.0 | Millions of USD | https://api.stlouisfed.org/fred/series/observations?series_id=SWPT&file_type=json&observation_start=2026-11-28&observation_end=2026-12-19 |
+| SOFR | 2026-12-17 | 4.17 | Percent | https://api.stlouisfed.org/fred/series/observations?series_id=SOFR&file_type=json&observation_start=2026-11-28&observation_end=2026-12-19 |
+| IORB | 2026-12-19 | 4.15 | Percent | https://api.stlouisfed.org/fred/series/observations?series_id=IORB&file_type=json&observation_start=2026-11-28&observation_end=2026-12-19 |
 
 正式GLT综合分：不生成；BTC-GT / GOLD-GT / EQUITY-GT：不生成。
 

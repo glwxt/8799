@@ -1,37 +1,37 @@
 {
   "schema": "glt-l4-scheduled-evidence-v1",
-  "started_at": "2026-12-18T02:12:22.743432+00:00",
+  "started_at": "2026-12-19T02:01:50.786456+00:00",
   "eligible_for_official_score": false,
   "observations": [
     {
       "indicator": "btc_flow",
-      "observation_date": "2026-12-16",
+      "observation_date": "2026-12-17",
       "frequency": "daily",
       "unit": "USD millions",
-      "value": -281.6,
+      "value": -89.4,
       "reported_funds": 12,
       "reported_subtotal": null,
       "expected_funds": 12,
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "fddfac8646ccb848e4472590bda5af0c3ab30b14cb14d577754ba9ece723f785",
-      "retrieved_at": "2026-12-18T02:12:23.924070+00:00"
+      "sha256": "4a85db8328c07f39e29ad1f28af6f4c7fb1c670e2e3f385dcd48b6fc5208607e",
+      "retrieved_at": "2026-12-19T02:01:51.726215+00:00"
     },
     {
       "indicator": "btc_flow",
-      "observation_date": "2026-12-17",
+      "observation_date": "2026-12-18",
       "frequency": "daily",
       "unit": "USD millions",
       "value": null,
-      "reported_funds": 9,
-      "reported_subtotal": -53.0,
+      "reported_funds": 7,
+      "reported_subtotal": -10.2,
       "expected_funds": 12,
       "status": "missing_funds",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "fddfac8646ccb848e4472590bda5af0c3ab30b14cb14d577754ba9ece723f785",
-      "retrieved_at": "2026-12-18T02:12:23.924582+00:00"
+      "sha256": "4a85db8328c07f39e29ad1f28af6f4c7fb1c670e2e3f385dcd48b6fc5208607e",
+      "retrieved_at": "2026-12-19T02:01:51.726625+00:00"
     },
     {
       "indicator": "asia_equity_flow",
@@ -61,7 +61,7 @@
       "index_url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/",
       "source_url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/q9bvm90000002mrr-att/stock_1_w_20261207_20261211.xlsx",
       "sha256": "94713d82237fbb62ea389f4bb290c35d3a53cddc8f062660b4cf9d54c93087b2",
-      "retrieved_at": "2026-12-18T02:12:25.426723+00:00"
+      "retrieved_at": "2026-12-19T02:01:53.065508+00:00"
     }
   ],
   "errors": {
