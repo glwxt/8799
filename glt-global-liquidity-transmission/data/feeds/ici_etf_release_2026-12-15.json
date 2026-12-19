@@ -1,0 +1,24 @@
+{
+  "schema": "glt-verified-ici-etf-weekly-extract-v1",
+  "publisher": "Investment Company Institute",
+  "source_url": "https://www.ici.org/research/stats/etf_flows",
+  "release_date": "2026-12-15",
+  "exact_first_publication_time": null,
+  "checked_date_taipei": "2026-12-19",
+  "scope": "U.S. ETF estimated net issuance: domestic equity and bond, selected rows of the official ETF-only table; not mutual funds or daily cash flow",
+  "unit": "USD millions",
+  "observations": [
+    {
+      "week_ended": "2026-12-09",
+      "domestic_equity_etf": 40944,
+      "bond_etf": 8799
+    },
+    {
+      "week_ended": "2026-12-02",
+      "domestic_equity_etf": 19455,
+      "bond_etf": 8152,
+      "vintage": "as revised in the December 15 release"
+    }
+  ],
+  "usage": "Dated fallback evidence, not an automatically refreshed feed. Prefer a newer verified release. Apply the report cutoff and V2.2 freshness policy before using; never use this to backfill an already-published report."
+}
