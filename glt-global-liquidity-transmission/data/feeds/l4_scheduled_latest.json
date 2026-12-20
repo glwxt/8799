@@ -1,37 +1,22 @@
 {
   "schema": "glt-l4-scheduled-evidence-v1",
-  "started_at": "2026-12-19T04:35:03.252075+00:00",
+  "started_at": "2026-12-20T00:03:06.875866+00:00",
   "eligible_for_official_score": false,
   "observations": [
     {
       "indicator": "btc_flow",
-      "observation_date": "2026-12-17",
+      "observation_date": "2026-12-18",
       "frequency": "daily",
       "unit": "USD millions",
-      "value": -89.4,
+      "value": 12.6,
       "reported_funds": 12,
       "reported_subtotal": null,
       "expected_funds": 12,
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "7150369139db9f200e1fb8bffc6ecb94a8a6f303e7a89696299e3c9d51b23b54",
-      "retrieved_at": "2026-12-19T04:35:04.265166+00:00"
-    },
-    {
-      "indicator": "btc_flow",
-      "observation_date": "2026-12-18",
-      "frequency": "daily",
-      "unit": "USD millions",
-      "value": null,
-      "reported_funds": 11,
-      "reported_subtotal": -6.0,
-      "expected_funds": 12,
-      "status": "missing_funds",
-      "scope": "US spot bitcoin ETFs covered by Farside",
-      "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "7150369139db9f200e1fb8bffc6ecb94a8a6f303e7a89696299e3c9d51b23b54",
-      "retrieved_at": "2026-12-19T04:35:04.265597+00:00"
+      "sha256": "0d0115621b732b01e87273aa7f00268b84dfab16506603b4b5685c6c2a629b0e",
+      "retrieved_at": "2026-12-20T00:03:07.973698+00:00"
     },
     {
       "indicator": "asia_equity_flow",
@@ -61,7 +46,7 @@
       "index_url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/",
       "source_url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/q9bvm90000002mrr-att/stock_1_w_20261207_20261211.xlsx",
       "sha256": "94713d82237fbb62ea389f4bb290c35d3a53cddc8f062660b4cf9d54c93087b2",
-      "retrieved_at": "2026-12-19T04:35:05.602771+00:00"
+      "retrieved_at": "2026-12-20T00:03:09.033219+00:00"
     },
     {
       "indicator": "gold_flow",
@@ -78,7 +63,7 @@
       "release_url": "https://www.gold.org/goldhub/gold-focus/2026/12/weekly-markets-monitor-false-claims",
       "source_url": "https://www.gold.org/download/file/21479/WMM_14_Dec_2026_False_claims.pdf",
       "sha256": "a6362880dddb97bb4a1864402c7038ed167324111e50ea511ed39c28bd7b7b3b",
-      "retrieved_at": "2026-12-19T04:35:07.966904+00:00",
+      "retrieved_at": "2026-12-20T00:03:11.275866+00:00",
       "article_published_at": "2026-12-14T11:45:00+00:00",
       "pdf_first_available_at": null,
       "pdf_first_verified_at": "2026-12-19T04:35:07.966904+00:00",
