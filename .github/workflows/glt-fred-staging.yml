@@ -10,6 +10,7 @@ on:
       - '.github/workflows/glt-fred-staging.yml'
       - 'glt-global-liquidity-transmission/engineering/v0.2.0/src/batch_stage.py'
       - 'glt-global-liquidity-transmission/engineering/v0.2.0/src/fund_flows.py'
+      - 'glt-global-liquidity-transmission/engineering/v0.2.0/src/pressure_evidence.py'
 
 permissions:
   contents: write
@@ -118,6 +119,10 @@ jobs:
           fi
           python src/fund_flows.py --output ../../data/feeds/l4_scheduled_latest.json \
             --raw-dir staging/fund_flows
+      - name: Collect completed six-asset trading pressure
+        if: steps.backup.outputs.collect == 'true'
+        continue-on-error: true
+        run: python src/pressure_evidence.py --output ../../data/feeds/pressure_latest.json
       - name: Render operations report
         if: steps.backup.outputs.collect == 'true'
         run: |
@@ -133,6 +138,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add glt-global-liquidity-transmission/data/feeds/fred_latest.json glt-global-liquidity-transmission/data/feeds/fred_latest.md glt-global-liquidity-transmission/data/feeds/monitor_status.md glt-global-liquidity-transmission/data/feeds/official_latest.json glt-global-liquidity-transmission/data/feeds/l4_scheduled_latest.json
+          pressure=glt-global-liquidity-transmission/data/feeds/pressure_latest.json
+          if test -s "$pressure"; then git add "$pressure"; fi
           if git diff --cached --quiet; then
             echo "No changed evidence summary"
           else
