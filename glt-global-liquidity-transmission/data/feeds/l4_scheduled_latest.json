@@ -1,6 +1,6 @@
 {
   "schema": "glt-l4-scheduled-evidence-v1",
-  "started_at": "2026-12-21T00:45:35.294857+00:00",
+  "started_at": "2026-12-21T12:26:11.233003+00:00",
   "eligible_for_official_score": false,
   "observations": [
     {
@@ -15,8 +15,23 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "20358cf11ac5c7982cbe79b0e1bd6876878625907e55e164c7224c37e0d12f91",
-      "retrieved_at": "2026-12-21T00:45:36.189396+00:00"
+      "sha256": "2de32bc1d1a686aab3f313ea45fcb213a1be1a39dafcd80f8e6dd387f2d9d3fd",
+      "retrieved_at": "2026-12-21T12:26:12.482405+00:00"
+    },
+    {
+      "indicator": "btc_flow",
+      "observation_date": "2026-12-21",
+      "frequency": "daily",
+      "unit": "USD millions",
+      "value": null,
+      "reported_funds": 0,
+      "reported_subtotal": null,
+      "expected_funds": 12,
+      "status": "missing_funds",
+      "scope": "US spot bitcoin ETFs covered by Farside",
+      "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
+      "sha256": "2de32bc1d1a686aab3f313ea45fcb213a1be1a39dafcd80f8e6dd387f2d9d3fd",
+      "retrieved_at": "2026-12-21T12:26:12.482971+00:00"
     },
     {
       "indicator": "asia_equity_flow",
@@ -46,32 +61,12 @@
       "index_url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/",
       "source_url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/q9bvm90000002mrr-att/stock_1_w_20261207_20261211.xlsx",
       "sha256": "94713d82237fbb62ea389f4bb290c35d3a53cddc8f062660b4cf9d54c93087b2",
-      "retrieved_at": "2026-12-21T00:45:36.973504+00:00"
-    },
-    {
-      "indicator": "gold_flow",
-      "observation_date": "2026-12-11",
-      "frequency": "weekly",
-      "unit": "USD millions",
-      "value": 727.5,
-      "status": "reported_estimate",
-      "scope": "WGC global physically backed gold ETF flow estimate",
-      "published_at": "2026-12-14T11:45:00+00:00",
-      "source_page": 20,
-      "reported_complete_funds_pct": null,
-      "extraction": "OCR checked against gross flows",
-      "release_url": "https://www.gold.org/goldhub/gold-focus/2026/12/weekly-markets-monitor-false-claims",
-      "source_url": "https://www.gold.org/download/file/21479/WMM_14_Dec_2026_False_claims.pdf",
-      "sha256": "a6362880dddb97bb4a1864402c7038ed167324111e50ea511ed39c28bd7b7b3b",
-      "retrieved_at": "2026-12-21T00:45:38.939935+00:00",
-      "article_published_at": "2026-12-14T11:45:00+00:00",
-      "pdf_first_available_at": null,
-      "pdf_first_verified_at": "2026-12-19T04:35:07.966904+00:00",
-      "pdf_timing_note": "First successful retrieval and validation for this exact SHA-256 observed by this collector, not source first publication."
+      "retrieved_at": "2026-12-21T12:26:13.764144+00:00"
     }
   ],
   "errors": {
-    "ici": "https://www.ici.org/research/stats/etf_flows: HTTPError: HTTP Error 403: Forbidden; https://www.iciglobal.org/research/stats/etf_flows: HTTPError: HTTP Error 403: Forbidden; https://www.ici.org/etf_flows_data_2026.xls: HTTPError: HTTP Error 403: Forbidden; https://www.iciglobal.org/etf_flows_data_2026.xls: HTTPError: HTTP Error 403: Forbidden"
+    "ici": "https://www.ici.org/research/stats/etf_flows: HTTPError: HTTP Error 403: Forbidden; https://www.iciglobal.org/research/stats/etf_flows: HTTPError: HTTP Error 403: Forbidden; https://www.ici.org/etf_flows_data_2026.xls: HTTPError: HTTP Error 403: Forbidden; https://www.iciglobal.org/etf_flows_data_2026.xls: HTTPError: HTTP Error 403: Forbidden",
+    "wgc": "ValueError: WGC reported total failed gross-flow reconciliation"
   },
   "wgc_recent_verified_versions": [
     {
