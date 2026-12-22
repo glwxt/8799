@@ -1,14 +1,14 @@
 {
-  "started_at": "2026-12-21T20:26:01.413103+08:00",
+  "started_at": "2026-12-22T10:53:00.062063+08:00",
   "observations": {
     "TGA": {
-      "observation_date": "2026-12-17",
-      "value": 902930,
+      "observation_date": "2026-12-18",
+      "value": 901730,
       "unit": "USD millions",
       "scope": "Treasury DTS Table I closing balance",
-      "source_url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/operating_cash_balance?filter=record_date%3Agte%3A2026-12-14%2Crecord_date%3Alte%3A2026-12-21&sort=-record_date&page%5Bsize%5D=100",
-      "sha256": "58f093267300899886a1f1b4db8b246af8c426af58f586fd33b44f693fbebbde",
-      "retrieved_at": "2026-12-21T20:26:01.920866+08:00"
+      "source_url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/operating_cash_balance?filter=record_date%3Agte%3A2026-12-15%2Crecord_date%3Alte%3A2026-12-22&sort=-record_date&page%5Bsize%5D=100",
+      "sha256": "bc6473d93a441e1f6afd79ef5c708eb50732d6eecb81752047f0e3b56067b669",
+      "retrieved_at": "2026-12-22T10:53:00.260885+08:00"
     },
     "TWSE_FOREIGN_NET": {
       "observation_date": "2026-12-21",
@@ -17,7 +17,7 @@
       "scope": "外資及陸資(不含外資自營商)",
       "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261221&type=day&response=json",
       "sha256": "1d42231a1ca8a32fc8a33450f2f40260cc1589f5bf6fc7dadc41d1ef9eca8bb1",
-      "retrieved_at": "2026-12-21T20:26:03.026161+08:00"
+      "retrieved_at": "2026-12-22T10:53:01.553175+08:00"
     }
   },
   "errors": {},
