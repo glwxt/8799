@@ -11,6 +11,7 @@ on:
       - 'glt-global-liquidity-transmission/engineering/v0.2.0/src/batch_stage.py'
       - 'glt-global-liquidity-transmission/engineering/v0.2.0/src/fund_flows.py'
       - 'glt-global-liquidity-transmission/engineering/v0.2.0/src/pressure_evidence.py'
+      - 'glt-global-liquidity-transmission/engineering/v0.2.0/src/report_packet.py'
 
 permissions:
   contents: write
@@ -41,7 +42,7 @@ jobs:
         run: |
           python3 - <<'PY'
           import json, os
-          from datetime import datetime
+          from datetime import datetime, timedelta, timezone
           from pathlib import Path
           from zoneinfo import ZoneInfo
 
@@ -58,8 +59,11 @@ jobs:
                   # A morning FRED download alone cannot suppress an L4/official retry.
                   official = json.loads(Path("../../data/feeds/official_latest.json").read_text(encoding="utf-8"))
                   flows = json.loads(Path("../../data/feeds/l4_scheduled_latest.json").read_text(encoding="utf-8"))
+                  pressure = json.loads(Path("../../data/feeds/pressure_latest.json").read_text(encoding="utf-8"))
+                  latest_btc_day = (now.astimezone(timezone.utc).date() - timedelta(days=1)).isoformat()
+                  complete_pressure = pressure.get("schema") == "glt-v2.2-pressure-v1" and {row.get("asset") for row in pressure["observations"] if row.get("status") == "complete"} == {"UUP", "TLT", "SPY", "BTC", "GLD", "USO"} and any(row.get("asset") == "BTC" and row.get("window_end") == latest_btc_day for row in pressure["observations"])
                   floor = now.replace(hour=7, minute=37, second=0, microsecond=0)
-                  stamps = [captured, *(datetime.fromisoformat(row["started_at"]) for row in (official, flows))]
+                  stamps = [captured, *(datetime.fromisoformat(row["started_at"]) for row in (official, flows)), datetime.fromisoformat(pressure["finished_at"])]
                   if any(stamp.utcoffset() is None for stamp in stamps):
                       raise ValueError("Missing timestamp offset")
                   collect = not (
@@ -70,13 +74,14 @@ jobs:
                       and f["collection_status"] == "OK"
                       and f["expected_series"] == f["success_count"] == 10
                       and f["failure_count"] == 0
+                      and complete_pressure
                   )
               except (OSError, ValueError, TypeError, KeyError, AttributeError):
                   pass
           with open(os.environ["GITHUB_OUTPUT"], "a") as output:
               print(f"collect={str(collect).lower()}", file=output)
           if not collect:
-              print("Backup skipped: all three feeds were already refreshed after the backup window opened.")
+              print("Backup skipped: all four feeds were refreshed and pressure coverage checked after the backup window opened.")
           PY
       - name: Python
         if: steps.backup.outputs.collect == 'true'
@@ -123,6 +128,9 @@ jobs:
         if: steps.backup.outputs.collect == 'true'
         continue-on-error: true
         run: python src/pressure_evidence.py --output ../../data/feeds/pressure_latest.json
+      - name: Pack evidence for daily brief (one bounded read)
+        if: steps.backup.outputs.collect == 'true'
+        run: python src/report_packet.py --feeds ../../data/feeds --output ../../data/feeds/report_packet_latest.json
       - name: Render operations report
         if: steps.backup.outputs.collect == 'true'
         run: |
@@ -140,6 +148,7 @@ jobs:
           git add glt-global-liquidity-transmission/data/feeds/fred_latest.json glt-global-liquidity-transmission/data/feeds/fred_latest.md glt-global-liquidity-transmission/data/feeds/monitor_status.md glt-global-liquidity-transmission/data/feeds/official_latest.json glt-global-liquidity-transmission/data/feeds/l4_scheduled_latest.json
           pressure=glt-global-liquidity-transmission/data/feeds/pressure_latest.json
           if test -s "$pressure"; then git add "$pressure"; fi
+          git add glt-global-liquidity-transmission/data/feeds/report_packet_latest.json
           if git diff --cached --quiet; then
             echo "No changed evidence summary"
           else
