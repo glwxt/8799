@@ -13,6 +13,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urljoin
 from urllib.request import Request, urlopen
+from asia_flows import collect_asia
 
 BTC = "https://farside.co.uk/bitcoin-etf-flow-all-data/"
 ICI = "https://www.ici.org/research/stats/etf_flows"
@@ -509,6 +510,15 @@ def main():
         except (OSError, ValueError, KeyError, IndexError, StopIteration, ImportError,
                 subprocess.SubprocessError) as error:
             errors[name] = f"{type(error).__name__}: {error}"
+    if not args.ici_only:
+        try:
+            prior_history = json.loads(args.output.read_text(encoding="utf-8")).get("history_observations", [])
+        except (OSError, ValueError, TypeError, AttributeError):
+            prior_history = []
+        asia, asia_history, asia_errors = collect_asia(start, args.raw_dir, prior_history)
+        observations.extend(asia)
+        history.extend(asia_history)
+        errors.update(asia_errors)
     result = {
         "schema": "glt-l4-scheduled-evidence-v1", "started_at": start.isoformat(),
         "eligible_for_official_score": False, "observations": observations, "history_observations": history, "errors": errors,
