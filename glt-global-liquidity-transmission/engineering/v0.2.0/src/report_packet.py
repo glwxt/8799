@@ -4,6 +4,7 @@ import hashlib
 import json
 from datetime import datetime, timezone
 from pathlib import Path
+from flow_windows import build_windows
 
 SCHEMA = "glt-v2.2-report-evidence-v1"
 SOURCES = {
@@ -41,6 +42,7 @@ def build(folder, generated_at=None):
     result = {"schema": SCHEMA, "generated_at": generated_at or datetime.now(timezone.utc).isoformat(),
               "note": "Raw evidence only; validate source time, cutoff, observation period, coverage and freshness independently. Not scores or actual ETF flows from pressure.",
               "source_files": {}, "data": {}, "errors": {}}
+    flow_history = []
     for key, filename in SOURCES.items():
         try:
             raw = (folder / filename).read_bytes()
@@ -52,11 +54,12 @@ def build(folder, generated_at=None):
                 rows = {s: pick(v, "indicator observation_date value_current_vintage unit frequency source_url retrieved_at_utc release_timestamp_verified historical_vintage_verified") for s, v in d["series"].items()}
                 result["data"][key] = dict(pick(d, "schema data_retrieved_at_utc data_retrieved_at_taipei generated_at_utc collection_status expected_series success_count failure_count errors"), series=rows)
             elif key == "official":
-                rows = {s: pick(v, "observation_date value unit scope source_url retrieved_at") for s, v in d["observations"].items()}
+                rows = {s: pick(v, "observation_date value unit scope source_url retrieved_at purchases sales sha256") for s, v in d["observations"].items()}
                 result["data"][key] = dict(pick(d, "started_at errors source_release_timestamps_verified"), observations=rows)
             elif key == "flows":
-                rows = [pick(v, "indicator market observation_date period_start frequency value reported_subtotal unit scope source_url retrieved_at status reported_funds expected_funds published_at source_page complete_funds total_funds complete_funds_pct_as_reported complete_aum_pct_as_reported pdf_first_verified_at") for v in d["observations"]]
+                rows = [pick(v, "indicator market observation_date period_start frequency value reported_subtotal unit scope source_url retrieved_at status reported_funds expected_funds published_at source_page complete_funds total_funds complete_funds_pct_as_reported complete_aum_pct_as_reported pdf_first_verified_at reported_complete_funds_pct gross_inflow gross_outflow purchases sales fund_ids sha256") for v in d["observations"]]
                 result["data"][key] = dict(pick(d, "schema started_at errors wgc_recent_verified_versions"), observations=rows)
+                flow_history = d.get("history_observations", [])
             else:
                 if d.get("schema") != "glt-v2.2-pressure-v1":
                     raise ValueError("unrecognized pressure schema")
@@ -72,6 +75,11 @@ def build(folder, generated_at=None):
             result["dated_references"][filename] = json.loads((folder / filename).read_text(encoding="utf-8"))
         except (OSError, ValueError) as e:
             result["errors"][filename] = f"{type(e).__name__}: {e}"
+    try:
+        result["flow_windows"] = build_windows(result["data"], result["dated_references"], result["generated_at"], history=flow_history)
+    except (ValueError, KeyError, TypeError, AttributeError, ArithmeticError) as error:
+        # A derived auxiliary module must not block the original data packet.
+        result["errors"]["flow_windows"] = f"{type(error).__name__}: {error}"
     return result
 
 def main():

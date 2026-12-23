@@ -73,7 +73,7 @@ def amount(cell):
     return value
 
 
-def bitcoin(tables, today):
+def bitcoin(tables, today, history=None):
     table = next(t for t in tables if t and t[0][0] == "Date" and t[0][-1] == "Total")
     funds = table[0][1:-1]
     if "IBIT" not in funds or "FBTC" not in funds or len(set(funds)) != len(funds):
@@ -98,10 +98,12 @@ def bitcoin(tables, today):
             "frequency": "daily", "unit": "USD millions",
             "value": float(total) if complete else None, "reported_funds": len(reports),
             "reported_subtotal": float(sum(reports)) if reports and not complete else None,
-            "expected_funds": len(funds), "status": "complete" if complete else "missing_funds",
+            "expected_funds": len(funds), "fund_ids": funds, "status": "complete" if complete else "missing_funds",
             "scope": "US spot bitcoin ETFs covered by Farside",
         }
     latest = max(rows)
+    if history is not None:
+        history.extend(rows[day] for day in sorted(rows) if day >= latest - timedelta(days=85))
     complete_dates = [day for day, row in rows.items() if row["status"] == "complete"]
     selected = {latest}
     if complete_dates:
@@ -109,7 +111,7 @@ def bitcoin(tables, today):
     return [rows[day] for day in sorted(selected)]
 
 
-def issuance(tables, today):
+def issuance(tables, today, history=None):
     table = next(t for t in tables if {"Domestic", "World", "Bond", "Taxable", "Municipal"}
                  <= {row[0] for row in t})
     labels = {row[0]: row for row in table}
@@ -121,7 +123,21 @@ def issuance(tables, today):
     if (abs(values["Equity"] - values["Domestic"] - values["World"]) > 2
             or abs(values["Bond"] - values["Taxable"] - values["Municipal"]) > 2):
         raise ValueError("ICI totals do not reconcile within rounding tolerance")
-    return issuance_rows(day, values)
+    latest = issuance_rows(day, values)
+    if history is not None:
+        for i, label in enumerate(table[0][1:], start=1):
+            try:
+                past = datetime.strptime(label, "%m/%d/%Y").date()
+                if past > today:
+                    continue
+                here = {name: amount(labels[name][i]) for name in values}
+                if (abs(here["Equity"] - here["Domestic"] - here["World"]) > 2
+                        or abs(here["Bond"] - here["Taxable"] - here["Municipal"]) > 2):
+                    continue
+                history.extend(issuance_rows(past, here))
+            except (ValueError, KeyError, IndexError, ArithmeticError):
+                continue
+    return latest
 
 
 def issuance_rows(day, values):
@@ -137,7 +153,7 @@ def issuance_rows(day, values):
     ]
 
 
-def workbook_issuance(raw, today):
+def workbook_issuance(raw, today, history=None):
     import xlrd
 
     try:
@@ -168,7 +184,18 @@ def workbook_issuance(raw, today):
     if (abs(values["Equity"] - values["Domestic"] - values["World"]) > 2
             or abs(values["Bond"] - values["Taxable"] - values["Municipal"]) > 2):
         raise ValueError("ICI workbook totals do not reconcile")
-    return issuance_rows(day, values)
+    latest = issuance_rows(day, values)
+    if history is not None:
+        for past in sorted(dates, reverse=True)[:12]:
+            try:
+                here = {name: amount(str(sheet.cell_value(dates[past], col))) for (_, col), name in labels.items()}
+                if (abs(here["Equity"] - here["Domestic"] - here["World"]) > 2
+                        or abs(here["Bond"] - here["Taxable"] - here["Municipal"]) > 2):
+                    continue
+                history.extend(issuance_rows(past, here))
+            except (ValueError, KeyError, IndexError, ArithmeticError):
+                continue
+    return latest
 
 
 def download(url):
@@ -317,7 +344,8 @@ def gold_pdf_observation(pdf, started_at, published_at):
         "frequency": "weekly", "unit": "USD millions", "value": float(net),
         "status": "reported_estimate", "scope": "WGC global physically backed gold ETF flow estimate",
         "published_at": published_at.isoformat(), "source_page": int(page),
-        "reported_complete_funds_pct": pct, "extraction": "OCR checked against gross flows",
+        "reported_complete_funds_pct": pct, "gross_inflow": float(gross_in), "gross_outflow": float(-gross_out),
+        "extraction": "OCR checked against gross flows",
     }
 
 
@@ -432,22 +460,36 @@ def main():
     start = datetime.now(timezone.utc)
     today = start.astimezone(ZoneInfo("America/New_York")).date()
     observations, errors = [], {}
+    history, bitcoin_history = [], []
     previous = previous_wgc_rows(args.output)
     attempts = {}
     if not args.ici_only:
         try:
             raw = download(BTC)
             (args.raw_dir / "farside.html").write_bytes(raw)
-            for row in bitcoin(Tables(raw).tables, today):
-                observations.append(dict(row, source_url=BTC, sha256=hashlib.sha256(raw).hexdigest(),
-                                         retrieved_at=datetime.now(timezone.utc).isoformat()))
+            selected = bitcoin(Tables(raw).tables, today, bitcoin_history)
+            stamp = datetime.now(timezone.utc).isoformat()
+            digest = hashlib.sha256(raw).hexdigest()
+            observations.extend(dict(row, source_url=BTC, sha256=digest, retrieved_at=stamp) for row in selected)
+            history.extend(dict(row, source_url=BTC, sha256=digest, retrieved_at=stamp) for row in bitcoin_history)
         except (OSError, ValueError, KeyError, IndexError, StopIteration, ArithmeticError) as error:
             errors["farside"] = f"{type(error).__name__}: {error}"
     ici, attempts = collect_ici(today, args.raw_dir)
     if ici:
         _, url, raw, rows, seen = ici
-        observations.extend(dict(row, source_url=url, sha256=hashlib.sha256(raw).hexdigest(),
+        digest = hashlib.sha256(raw).hexdigest()
+        observations.extend(dict(row, source_url=url, sha256=digest,
                                  retrieved_at=seen, published_at=None) for row in rows)
+        ici_history = []
+        try:
+            if url.endswith(".xls"):
+                workbook_issuance(raw, today, ici_history)
+            else:
+                issuance(Tables(raw).tables, today, ici_history)
+            history.extend(dict(row, source_url=url, sha256=digest,
+                                retrieved_at=seen, published_at=None) for row in ici_history)
+        except (ValueError, KeyError, IndexError, StopIteration, ArithmeticError, ImportError) as error:
+            errors["ici_history"] = f"{type(error).__name__}: {error}"
     else:
         errors["ici"] = "; ".join(f"{url}: {why}" for url, why in attempts.items())
     for name, collect in (() if args.ici_only else (("jpx", collect_jpx), ("wgc", collect_wgc))):
@@ -469,7 +511,7 @@ def main():
             errors[name] = f"{type(error).__name__}: {error}"
     result = {
         "schema": "glt-l4-scheduled-evidence-v1", "started_at": start.isoformat(),
-        "eligible_for_official_score": False, "observations": observations, "errors": errors,
+        "eligible_for_official_score": False, "observations": observations, "history_observations": history, "errors": errors,
         "wgc_recent_verified_versions": previous[:8],
         "ici_route_errors": attempts,
     }

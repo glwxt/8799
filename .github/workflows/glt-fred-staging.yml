@@ -2,7 +2,7 @@ name: GLT FRED evidence staging
 on:
   schedule:
     - cron: '47 21 * * *' # 05:47 Asia/Taipei (next local day); buffer for delayed events
-    - cron: '37 23 * * *' # 07:37 Asia/Taipei backup; not independent of GitHub scheduling
+    - cron: '15 0 * * *' # 08:15 Asia/Taipei backup; not independent of GitHub scheduling
   workflow_dispatch:
   push:
     branches: [main]
@@ -12,6 +12,8 @@ on:
       - 'glt-global-liquidity-transmission/engineering/v0.2.0/src/fund_flows.py'
       - 'glt-global-liquidity-transmission/engineering/v0.2.0/src/pressure_evidence.py'
       - 'glt-global-liquidity-transmission/engineering/v0.2.0/src/report_packet.py'
+      - 'glt-global-liquidity-transmission/engineering/v0.2.0/src/flow_windows.py'
+      - 'glt-global-liquidity-transmission/engineering/v0.2.0/src/official_sources.py'
       - 'glt-global-liquidity-transmission/engineering/v0.2.0/src/packet_receipt.py'
 
 permissions:
@@ -48,7 +50,7 @@ jobs:
           from zoneinfo import ZoneInfo
 
           collect = True
-          if os.environ["EVENT_NAME"] == "schedule" and os.environ["CRON"] == "37 23 * * *":
+          if os.environ["EVENT_NAME"] == "schedule" and os.environ["CRON"] == "15 0 * * *":
               try:
                   f = json.loads(Path("../../data/feeds/fred_latest.json").read_text(encoding="utf-8"))
                   tz = ZoneInfo("Asia/Taipei")
@@ -63,7 +65,7 @@ jobs:
                   pressure = json.loads(Path("../../data/feeds/pressure_latest.json").read_text(encoding="utf-8"))
                   latest_btc_day = (now.astimezone(timezone.utc).date() - timedelta(days=1)).isoformat()
                   complete_pressure = pressure.get("schema") == "glt-v2.2-pressure-v1" and {row.get("asset") for row in pressure["observations"] if row.get("status") == "complete"} == {"UUP", "TLT", "SPY", "BTC", "GLD", "USO"} and any(row.get("asset") == "BTC" and row.get("window_end") == latest_btc_day for row in pressure["observations"])
-                  floor = now.replace(hour=7, minute=37, second=0, microsecond=0)
+                  floor = now.replace(hour=8, minute=15, second=0, microsecond=0)
                   stamps = [captured, *(datetime.fromisoformat(row["started_at"]) for row in (official, flows)), datetime.fromisoformat(pressure["finished_at"])]
                   if any(stamp.utcoffset() is None for stamp in stamps):
                       raise ValueError("Missing timestamp offset")

@@ -57,7 +57,7 @@ def taiwan(today):
         if buy - sell != net:
             raise ValueError("TWSE net flow does not reconcile with buy and sell amounts")
         return url, raw, {"observation_date": day.isoformat(), "value": net,
-                           "unit": "TWD", "scope": FOREIGN}
+                           "unit": "TWD", "scope": FOREIGN, "purchases": buy, "sales": sell}
     raise ValueError("No TWSE trading session found in the last eight days")
 
 
