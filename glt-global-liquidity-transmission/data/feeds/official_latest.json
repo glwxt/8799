@@ -1,25 +1,25 @@
 {
-  "started_at": "2026-12-23T10:40:12.529805+08:00",
+  "started_at": "2026-12-24T01:12:52.528658+08:00",
   "observations": {
     "TGA": {
       "observation_date": "2026-12-21",
       "value": 916207,
       "unit": "USD millions",
       "scope": "Treasury DTS Table I closing balance",
-      "source_url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/operating_cash_balance?filter=record_date%3Agte%3A2026-12-16%2Crecord_date%3Alte%3A2026-12-23&sort=-record_date&page%5Bsize%5D=100",
-      "sha256": "173dfbf7775987bdd97b6957e2b7a2ec530f81834cc8b4328625198873da5e69",
-      "retrieved_at": "2026-12-23T10:40:12.838803+08:00"
+      "source_url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/operating_cash_balance?filter=record_date%3Agte%3A2026-12-17%2Crecord_date%3Alte%3A2026-12-24&sort=-record_date&page%5Bsize%5D=100",
+      "sha256": "2515b4db74a5d1d15ea9232b04f642d54cf6efa6f320c11b123191021cad7ccc",
+      "retrieved_at": "2026-12-24T01:12:52.791957+08:00"
     },
     "TWSE_FOREIGN_NET": {
-      "observation_date": "2026-12-22",
-      "value": -15810879436,
+      "observation_date": "2026-12-23",
+      "value": 10437493070,
       "unit": "TWD",
       "scope": "外資及陸資(不含外資自營商)",
-      "purchases": 264956843024,
-      "sales": 280767722460,
-      "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261222&type=day&response=json",
-      "sha256": "1c10261cc2dfcd99682adbaffe76f129c5a854ae828621d43a132664cc9dde24",
-      "retrieved_at": "2026-12-23T10:40:14.120156+08:00"
+      "purchases": 265642324574,
+      "sales": 255204831504,
+      "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261223&type=day&response=json",
+      "sha256": "8ca789cc3459b652c0832824a89d1ed1acad9f0623e78c651fdd8888a0b23b69",
+      "retrieved_at": "2026-12-24T01:12:54.395129+08:00"
     }
   },
   "errors": {},
