@@ -34,6 +34,8 @@ class GateTests(unittest.TestCase):
                       "eligible_for_official_score": False, "errors": {}, "observations": [
                           dict(record(20, "retrieved_at"), indicator=s, status="reported")
                           for s in ("btc_flow", "asia_equity_flow", "gold_flow", "us_equity_flow", "bond_flow")]}
+        self.flows["observations"][1]["market"] = "Japan"
+        self.flows["observations"].extend(dict(record(20, "retrieved_at"), indicator="asia_equity_flow", status="reported", market=m) for m in ("Hong Kong","South Korea","Mainland China"))
 
     def run_gate(self, *, readback=None, omit=None):
         for name, doc in (("fred_latest", self.fred), ("official_latest", self.official),
@@ -56,6 +58,12 @@ class GateTests(unittest.TestCase):
         self.assertEqual(result["timing_gate"], "TIMELY_BUNDLE")
         self.assertEqual(result["source_health"], "DEGRADED")
         self.assertIn("L4 source error: ici", result["source_warnings"])
+
+    def test_missing_asian_market_is_visible(self):
+        self.flows["observations"] = [r for r in self.flows["observations"] if r.get("market") != "Hong Kong"]
+        result = self.run_gate()
+        self.assertEqual(result["source_health"], "DEGRADED")
+        self.assertIn("L4 missing Asian market: Hong Kong", result["source_warnings"])
 
     def test_ten_count_is_not_enough(self):
         del self.fred["series"]["VIXCLS"]

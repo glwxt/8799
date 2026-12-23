@@ -57,7 +57,7 @@ def build(folder, generated_at=None):
                 rows = {s: pick(v, "observation_date value unit scope source_url retrieved_at purchases sales sha256") for s, v in d["observations"].items()}
                 result["data"][key] = dict(pick(d, "started_at errors source_release_timestamps_verified"), observations=rows)
             elif key == "flows":
-                rows = [pick(v, "indicator market observation_date period_start frequency value reported_subtotal unit scope source_url retrieved_at status reported_funds expected_funds published_at source_page complete_funds total_funds complete_funds_pct_as_reported complete_aum_pct_as_reported pdf_first_verified_at reported_complete_funds_pct gross_inflow gross_outflow purchases sales fund_ids sha256") for v in d["observations"]]
+                rows = [pick(v, "indicator market observation_date period_start frequency value reported_subtotal unit scope source_url retrieved_at status reported_funds expected_funds published_at source_page complete_funds total_funds complete_funds_pct_as_reported complete_aum_pct_as_reported pdf_first_verified_at reported_complete_funds_pct gross_inflow gross_outflow purchases sales fund_ids sha256 coverage_key channel_count channels query_date request_bld proxy_method previous_observation_date current_shares previous_shares net_share_change nav nav_date nav_source_url nav_sha256 previous_share_source_url previous_share_sha256") for v in d["observations"]]
                 result["data"][key] = dict(pick(d, "schema started_at errors wgc_recent_verified_versions"), observations=rows)
                 flow_history = d.get("history_observations", [])
             else:

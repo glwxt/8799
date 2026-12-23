@@ -119,15 +119,21 @@ def assess(folder, sha, readback, cutoff):
         reasons.append("L4 attempt batch missing or malformed")
     else:
         found = set()
+        markets = set()
+        seen = set()
         for row in rows:
             try:
                 name = row["indicator"]
                 status = row["status"]
                 if not isinstance(name, str) or not isinstance(status, str) or not status:
                     raise ValueError()
-                if name in found:
-                    reasons.append("L4 duplicate observation: " + name)
+                key = (name, row.get("market"), row.get("observation_date"))
+                if key in seen:
+                    reasons.append("L4 duplicate observation: " + str(key))
+                seen.add(key)
                 found.add(name)
+                if name=="asia_equity_flow" and row.get("market") and row.get("value") is not None:
+                    markets.add(row["market"])
                 timestamp(row, "retrieved_at", "L4 " + name, l4_start or start)
                 if status == "partial":
                     warnings.append("L4 partial: " + name)
@@ -136,6 +142,7 @@ def assess(folder, sha, readback, cutoff):
             except (AttributeError, KeyError, TypeError, ValueError):
                 reasons.append("L4 malformed observation")
         warnings.extend("L4 missing observation: " + s for s in sorted(FLOWS - found))
+        warnings.extend("L4 missing Asian market: " + m for m in sorted({"Japan","Hong Kong","South Korea","Mainland China"} - markets))
         if not {"us_equity_flow", "bond_flow"} <= found:
             warnings.append("ICI equity/bond evidence not both present")
         warnings.extend("L4 source error: " + s for s in sorted(errors))

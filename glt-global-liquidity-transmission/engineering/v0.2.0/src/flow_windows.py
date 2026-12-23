@@ -230,6 +230,58 @@ def ici_windows(rows, references, history):
         out.append(item)
     return out
 
+
+def asian_daily_windows(latest_rows, history):
+    """Use only contiguous observed weekdays. A holiday needs independent calendar proof;
+    otherwise do not manufacture a complete 5/20-session window across a missing weekday."""
+    out=[]
+    for market in ("Hong Kong","South Korea","Mainland China"):
+        current=[r for r in latest_rows if r.get("market")==market and complete(r) and r.get("coverage_key")]
+        if not current:
+            continue
+        row=max(current,key=lambda r:r["observation_date"])
+        end=iso(row.get("observation_date"))
+        if not end:
+            continue
+        accepted={}
+        for r in [*history,*current]:
+            d=iso(r.get("observation_date"))
+            if (d and d<=end and complete(r) and r.get("market")==market
+                and r.get("coverage_key")==row["coverage_key"]
+                and r.get("scope")==row.get("scope") and r.get("unit")==row.get("unit")
+                and r.get("sha256") and r.get("retrieved_at")):
+                accepted[d]=r
+        def workdays(n):
+            days=[]; d=end
+            while len(days)<n:
+                if d.weekday()<5: days.append(d)
+                d-=timedelta(days=1)
+            return list(reversed(days))
+        def window(days):
+            records=[accepted.get(d) for d in days]
+            ok=all(records)
+            base=dict(row)
+            for name in ("purchases","sales","gross_inflow","gross_outflow","reported_subtotal"):
+                base.pop(name,None)
+            base["value"]=float(sum((decimal(r["value"]) for r in records),Decimal(0))) if ok else None
+            base["status"]=("estimated" if market=="Mainland China" else "reported") if ok else "missing"
+            if ok and all(decimal(r.get("purchases")) is not None and decimal(r.get("sales")) is not None for r in records):
+                base["purchases"]=float(sum(decimal(r["purchases"]) for r in records))
+                base["sales"]=float(sum(decimal(r["sales"]) for r in records))
+            item=single(base,f"{len(days)} weekday sessions (gaps not filled)",days[0],days[-1])
+            item.update(period_count=len(days),reported_periods=sum(r is not None for r in records),
+                        source_vintage=row["coverage_key"], window_role="latest_observed",
+                        missing_dates=[d.isoformat() for d,r in zip(days,records) if r is None])
+            if market=="Mainland China":
+                item["is_estimated_proxy"]=True
+                item["proxy_method"]=row.get("proxy_method")
+            if not ok: item["reason"]="Missing weekday observation; holiday/disclosure not independently established"
+            return item
+        for n in (1,5,20):
+            dates=workdays(2*n)
+            item=window(dates[n:]); speed_pair(item,window(dates[:n])); out.append(item)
+    return out
+
 def build_windows(data, references, generated_at, history=None):
     observations=[]
     history=history if isinstance(history,list) else []
@@ -246,6 +298,7 @@ def build_windows(data, references, generated_at, history=None):
         start,end=iso(row.get("period_start")),iso(row.get("observation_date"))
         if start is not None and end is not None and start<=end:
             observations.append(single(row,"JPX dated reporting period",start,end))
+    observations.extend(asian_daily_windows(rows, history))
     gold=[r for r in rows if r.get("indicator")=="gold_flow"]
     for ref in references.values():
         if ref.get("schema")=="glt-wgc-verified-coverage-v1":
