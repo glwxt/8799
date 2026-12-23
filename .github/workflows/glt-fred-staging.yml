@@ -149,7 +149,7 @@ jobs:
           git add glt-global-liquidity-transmission/data/feeds/fred_latest.json glt-global-liquidity-transmission/data/feeds/fred_latest.md glt-global-liquidity-transmission/data/feeds/monitor_status.md glt-global-liquidity-transmission/data/feeds/official_latest.json glt-global-liquidity-transmission/data/feeds/l4_scheduled_latest.json
           pressure=glt-global-liquidity-transmission/data/feeds/pressure_latest.json
           if test -s "$pressure"; then git add "$pressure"; fi
-          git add glt-global-liquidity-transmission/data/feeds/report_packet_latest.json
+          git add glt-global-liquidity-transmission/data/feeds/report_packet_latest.json glt-global-liquidity-transmission/data/feeds/pressure_last_complete.json
           if git diff --cached --quiet; then
             echo "No changed evidence summary"
           else

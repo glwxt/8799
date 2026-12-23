@@ -15,6 +15,28 @@ SOURCES = {
 def pick(row, fields):
     return {k: row[k] for k in fields.split() if k in row}
 
+def complete_history(folder, current):
+    cachefile = folder / "pressure_last_complete.json"
+    try:
+        cached = json.loads(cachefile.read_text(encoding="utf-8"))
+        if cached.get("schema") != "glt-v2.2-pressure-last-complete-v1":
+            raise ValueError("unrecognized historical cache")
+        rows = cached["observations"]
+    except (OSError, ValueError, TypeError, KeyError, AttributeError):
+        rows = []
+    histories = {}
+    for row in [*rows, *current]:
+        if (row.get("asset") not in {"UUP","TLT","SPY","BTC","GLD","USO"} or row.get("status") != "complete"
+            or not row.get("window_end") or not row.get("retrieved_at") or not row.get("source_url")
+            or row.get("net_pressure_usd") is None):
+            continue
+        old = histories.get(row["asset"])
+        if old is None or (row["window_end"], row["retrieved_at"]) > (old["window_end"], old["retrieved_at"]):
+            histories[row["asset"]] = row
+    return {"schema": "glt-v2.2-pressure-last-complete-v1", "note": "Historical completed windows only; compare to the selected report cutoff and current expected session; never inflate latest coverage.",
+            "observations": list(histories.values())}
+
+
 def build(folder, generated_at=None):
     result = {"schema": SCHEMA, "generated_at": generated_at or datetime.now(timezone.utc).isoformat(),
               "note": "Raw evidence only; validate source time, cutoff, observation period, coverage and freshness independently. Not scores or actual ETF flows from pressure.",
@@ -42,6 +64,7 @@ def build(folder, generated_at=None):
                 result["data"][key] = dict(pick(d, "schema started_at finished_at complete_count_at_collection is_actual_fund_flow calendar_source market_references"), observations=rows)
         except (OSError, ValueError, TypeError, KeyError, AttributeError) as e:
             result["errors"][key] = f"{type(e).__name__}: {e}"
+    result["last_complete_pressure"] = complete_history(folder, result["data"].get("pressure", {}).get("observations", []))
     # These are dated, previously verified public reference extracts, not current data.
     result["dated_references"] = {}
     for filename in sorted({p.name for p in folder.glob("ici_etf_release_*.json")} | {p.name for p in folder.glob("wgc_weekly_*_coverage.json")}):
@@ -57,6 +80,10 @@ def main():
     p.add_argument("--output", type=Path, required=True)
     args = p.parse_args()
     result = build(args.feeds)
+    cache = args.feeds / "pressure_last_complete.json"
+    cache_tmp = cache.with_suffix(".tmp")
+    cache_tmp.write_text(json.dumps(result["last_complete_pressure"], ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    cache_tmp.replace(cache)
     temp = args.output.with_suffix(".tmp")
     temp.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     temp.replace(args.output)
