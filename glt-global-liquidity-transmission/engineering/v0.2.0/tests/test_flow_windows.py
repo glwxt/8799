@@ -3,7 +3,7 @@ import unittest
 from pathlib import Path
 from datetime import date
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"src"))
-from flow_windows import build_windows, btc_windows, sessions_before
+from flow_windows import build_windows, btc_windows, sessions_before, speed_pair
 from fund_flows import bitcoin, issuance
 
 class FlowWindows(unittest.TestCase):
@@ -19,8 +19,19 @@ class FlowWindows(unittest.TestCase):
         self.assertEqual(current["net_flow"],-400)
         self.assertEqual(current["natural_days"],(date.fromisoformat(current["end"])-date.fromisoformat(current["start"])).days+1)
         self.assertAlmostEqual(current["net_per_natural_day"],-400/current["natural_days"])
-        self.assertEqual(current["speed_direction"],"reversal")
-        self.assertEqual(current["prior_equivalent"]["net_flow"],200)
+        previous=current["prior_window"]
+        self.assertEqual(previous["net_flow"],200)
+        if current["natural_days"] != previous["natural_days"]:
+            self.assertIsNone(current["speed_direction"])
+            self.assertIsNone(current["prior_equivalent"])
+            self.assertEqual(current["comparison_status"],"not_comparable_unequal_window_length")
+        else:
+            self.assertEqual(current["speed_direction"],"reversal")
+            self.assertEqual(current["prior_equivalent"]["net_flow"],200)
+        rows=self.btc()
+        rows[-2]["value"]=10
+        day=next(r for r in btc_windows(rows,"2026-12-23T00:30:00+00:00") if r["window"]=="1 completed trading sessions")
+        self.assertEqual(day["speed_direction"],"reversal")
         self.assertIsNone(current["gross_in"])
     def test_partial_and_changed_fund_scope_do_not_make_window(self):
         rows=self.btc()
@@ -30,6 +41,17 @@ class FlowWindows(unittest.TestCase):
         self.assertIsNone(item["net_flow"])
         self.assertIsNone(item["speed_direction"])
         self.assertEqual(result[0]["partial_subtotal"],5)
+        self.assertEqual(result[0]["status"],"partial")
+        self.assertIsNone(result[0]["net_flow"])
+        self.assertIsNone(result[0]["net_per_natural_day"])
+        self.assertNotIn("reported_funds",item["coverage"])
+        self.assertEqual(item["coverage"]["reported_funds_per_session_min"],1)
+        historical=next(x for x in result if x["window"]=="5 historical complete trading sessions")
+        self.assertEqual(historical["coverage"]["reported_funds"],2)
+        self.assertEqual(historical["coverage"]["expected_funds"],2)
+        self.assertEqual(historical["coverage"]["reported_funds_per_session_min"],2)
+        self.assertEqual(historical["coverage"]["reported_funds_per_session_max"],2)
+        self.assertEqual(historical["prior_window"]["coverage"]["reported_funds"],2)
         rows=self.btc()
         rows[-2]["fund_ids"]=["IBIT","OTHER"]
         self.assertIsNone(next(x for x in btc_windows(rows,"2026-12-23T00:30:00+00:00") if x["window"]=="5 completed trading sessions")["net_flow"])
@@ -61,6 +83,7 @@ class FlowWindows(unittest.TestCase):
         self.assertEqual(g["net_flow"],535.9)
         self.assertIsNone(g["prior_equivalent"])
         self.assertIsNone(g["gross_in"])
+        self.assertIsNone(g["net_per_natural_day"])
     def test_parser_keeps_legacy_output_and_full_dated_history(self):
         rows=[["Date","IBIT","FBTC","Total"],["18 Dec 2026","1","2","3"],["21 Dec 2026","3","4","7"],["22 Dec 2026","2","-","2"]]
         history=[]
@@ -87,5 +110,23 @@ class FlowWindows(unittest.TestCase):
         row=build_windows({"official":{"observations":{"TWSE_FOREIGN_NET":tw}}},{},"2026-12-23T00:30:00+00:00")["observations"][0]
         self.assertIsNone(row["gross_in"])
         self.assertIsNone(row["gross_out"])
+    def test_strict_same_length_and_zero_transitions(self):
+        def row(start,end,speed,days):
+            return {"status":"complete","start":start,"end":end,"natural_days":days,
+                    "period_count":5,"scope":"same","unit":"USD","source_vintage":"same","coverage":{},
+                    "net_per_natural_day":speed,"speed_direction":None,"prior_equivalent":None}
+        current=row("2026-12-15","2026-12-21",10,7)
+        previous=row("2026-12-08","2026-12-12",-20,5)
+        speed_pair(current,previous)
+        self.assertEqual(current["comparison_status"],"not_comparable_unequal_window_length")
+        self.assertIs(current["prior_window"],previous)
+        self.assertIsNone(current["speed_direction"])
+        previous=row("2026-12-08","2026-12-14",0,7)
+        speed_pair(current,previous)
+        self.assertEqual(current["speed_direction"],"from_zero")
+        current=row("2026-12-15","2026-12-21",0,7)
+        previous=row("2026-12-08","2026-12-14",-10,7)
+        speed_pair(current,previous)
+        self.assertEqual(current["speed_direction"],"to_zero")
 if __name__=="__main__":
     unittest.main()

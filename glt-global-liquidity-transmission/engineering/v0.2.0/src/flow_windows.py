@@ -27,11 +27,23 @@ def speed_pair(current, previous):
     if (current["status"]!="complete" or previous is None or previous["status"]!="complete"
         or current["net_per_natural_day"] is None or previous["net_per_natural_day"] is None):
         return
+    current["prior_window"] = previous
+    if (current["natural_days"] != previous["natural_days"]
+            or current.get("period_count") != previous.get("period_count")):
+        current["comparison_status"] = "not_comparable_unequal_window_length"
+        return
+    if (current["start"] <= previous["end"]
+            or any(current.get(key) != previous.get(key) for key in
+                   ("scope", "unit", "source_vintage", "coverage"))):
+        current["comparison_status"] = "not_comparable_coverage_scope_or_overlap"
+        return
     new, old = map(Decimal, map(str, (current["net_per_natural_day"], previous["net_per_natural_day"])))
     current["prior_equivalent"] = previous
     current["comparison_status"] = "comparable"
     current["speed_change_per_natural_day"] = float(new - old)
     current["speed_direction"] = ("reversal" if new * old < 0 else
+        "from_zero" if old == 0 and new != 0 else
+        "to_zero" if new == 0 and old != 0 else
         "accelerating" if abs(new) > abs(old) else
         "slowing" if abs(new) < abs(old) else "unchanged")
 
@@ -39,6 +51,8 @@ def single(row, label, start, end, *, partial=False):
     net = decimal(row.get("value"))
     valid = net is not None
     days = (end - start).days + 1
+    status = ("partial" if (partial and valid) or decimal(row.get("reported_subtotal")) is not None
+              else "complete" if complete(row) else "missing")
     gross_in, gross_out = (decimal(row.get(k)) for k in ("purchases", "sales"))
     gross_kind = "reported securities purchase and sale amounts"
     if gross_in is None and gross_out is None:
@@ -52,14 +66,14 @@ def single(row, label, start, end, *, partial=False):
             "scope": row.get("scope"), "unit": row.get("unit"), "source_url": row.get("source_url"),
             "source_vintage": row.get("vintage") or row.get("sha256") or row.get("retrieved_at"),
             "coverage": {k: row[k] for k in ("reported_funds", "expected_funds", "complete_funds", "total_funds", "complete_aum_pct_as_reported", "reported_complete_funds_pct") if k in row},
-            "status": "partial" if partial and valid else "complete" if complete(row) else "missing",
+            "status": status,
             "net_flow": float(net) if valid else None,
             "partial_subtotal": row.get("reported_subtotal"),
-            "net_per_natural_day": float(net / days) if valid else None,
+            "net_per_natural_day": float(net / days) if status == "complete" else None,
             "gross_in": float(gross_in) if gross_in is not None else None,
             "gross_out": float(gross_out) if gross_out is not None else None,
             "gross_definition": gross_kind if gross_in is not None else None,
-            "comparison_status": "not_comparable", "prior_equivalent": None,
+            "comparison_status": "not_comparable", "prior_window": None, "prior_equivalent": None,
             "speed_change_per_natural_day": None, "speed_direction": None}
 
 def sessions_before(end, n):
@@ -74,18 +88,31 @@ def sessions_before(end, n):
 
 def sum_window(rows_by_day, days, label, template):
     rows = [rows_by_day.get(d) for d in days]
-    matching = all(row and complete(row) and row.get("scope") == template.get("scope")
-                   and row.get("unit") == template.get("unit") and row.get("sha256")
-                   and row.get("sha256") == template.get("sha256")
-                   and row.get("fund_ids") and row.get("fund_ids") == template.get("fund_ids")
-                   and row.get("reported_funds") == row.get("expected_funds") == len(template["fund_ids"])
-                   for row in rows)
+    def matches(row):
+        return bool(row and complete(row) and row.get("scope") == template.get("scope")
+            and row.get("unit") == template.get("unit") and row.get("sha256")
+            and row.get("sha256") == template.get("sha256")
+            and row.get("fund_ids") and row.get("fund_ids") == template.get("fund_ids")
+            and row.get("reported_funds") == row.get("expected_funds") == len(template["fund_ids"]))
+    valid = [matches(row) for row in rows]
+    matching = all(valid)
     value = sum((decimal(row["value"]) for row in rows), Decimal(0)) if matching else None
     base = dict(template, value=float(value) if value is not None else None,
                 status="complete" if matching else "missing", reported_subtotal=None)
+    # Template is the current vintage/fund identity, not the coverage of this window.
+    base.pop("reported_funds", None)
+    if matching:
+        base["reported_funds"] = base["expected_funds"] = len(template["fund_ids"])
     item = single(base, label, days[0], days[-1])
-    item.update(period_count=len(days), reported_periods=sum(bool(row and complete(row)) for row in rows),
-                missing_dates=[d.isoformat() for d,row in zip(days, rows) if not row or not complete(row)])
+    counts = [row["reported_funds"] for row in rows if row
+              and row.get("sha256") == template.get("sha256")
+              and row.get("fund_ids") == template.get("fund_ids")
+              and type(row.get("reported_funds")) is int]
+    if counts:
+        item["coverage"].update(reported_funds_per_session_min=min(counts),
+                                reported_funds_per_session_max=max(counts))
+    item.update(period_count=len(days), reported_periods=sum(valid),
+                missing_dates=[d.isoformat() for d,ok in zip(days,valid) if not ok])
     if not matching:
         item["reason"] = "Missing, partial, unlike-scope or unverified vintage/fund coverage in expected sessions"
     return item
@@ -116,7 +143,7 @@ def btc_windows(rows, generated_at):
             end -= timedelta(days=1)
         end = sessions_before(end, 1)[0]
         if last > end:   # a published partial current session is not a completed window
-            native["status"] = "partial" if native["net_flow"] is not None else "missing"
+            native["status"] = "partial" if native["net_flow"] is not None or native["partial_subtotal"] is not None else "missing"
             native["net_per_natural_day"] = None
         elif last < end:
             native["current_session_missing"] = end.isoformat()
@@ -229,4 +256,4 @@ def build_windows(data, references, generated_at, history=None):
         end=iso(row.get("observation_date"))
         if end:
             observations.append(single(row,"WGC 7 natural days ending reported week",end-timedelta(days=6),end,partial=True))
-    return {"schema":SCHEMA,"note":"Derived actual-flow evidence only, not pressure, score, or proof of pre-cutoff availability. Divide disclosed net by inclusive calendar days. Gross only as directly disclosed; partial estimates are not complete and no cross-coverage comparison. No currencies are aggregated. Missing is not zero; comparisons require matched coverage, scope and vintage.", "observations":observations}
+    return {"schema":SCHEMA,"note":"Derived actual-flow evidence only, not pressure, score, or proof of pre-cutoff availability. Divide disclosed net by inclusive calendar days. Gross only as directly disclosed; partial estimates are not complete and no cross-coverage comparison. No currencies are aggregated. Missing is not zero; comparisons require matched coverage, scope, vintage, native period count and equal natural-day span; partial windows not assigned formal daily speed.", "observations":observations}
