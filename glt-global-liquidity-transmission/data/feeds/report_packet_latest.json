@@ -1,31 +1,31 @@
 {
   "schema": "glt-v2.2-report-evidence-v1",
-  "generated_at": "2026-12-23T02:25:28.544440+00:00",
+  "generated_at": "2026-12-23T02:27:48.792343+00:00",
   "note": "Raw evidence only; validate source time, cutoff, observation period, coverage and freshness independently. Not scores or actual ETF flows from pressure.",
   "source_files": {
     "fred": {
       "path": "fred_latest.json",
-      "sha256": "ed870d72680969c28fe356414c933e957a9b31e31157279b84bd12e4c2511161"
+      "sha256": "9c63a74cde1b68e1c53a1ee4162e974ca60187a42e8d4e1a8b6b5491e129dcbe"
     },
     "official": {
       "path": "official_latest.json",
-      "sha256": "d570fa108859901051a8ea75b56172e8d039fd57671caaba72ce758367729708"
+      "sha256": "23f73e3f66c620ac1b2e0807072891f90ccb8a6949719e1a4adac5e50b6fd50c"
     },
     "flows": {
       "path": "l4_scheduled_latest.json",
-      "sha256": "9ca71e5d28296e25b24bf605dec2785b8a150bd4cdfc8eeea3ab7c028e45f4c8"
+      "sha256": "acad270bf8cec1a8aa7be8d611118a4af76ade52d79cfcadbc674796cfd56887"
     },
     "pressure": {
       "path": "pressure_latest.json",
-      "sha256": "6b07144bbef723d389d559da0c87f3872dd276f3d89f40a197ca659cbdf32168"
+      "sha256": "75d44fcf837e9297c852358719bed9f81a5fd180c340b640d3b6a5e8e7dd9297"
     }
   },
   "data": {
     "fred": {
       "schema": "glt-fred-evidence-summary-v1",
-      "data_retrieved_at_utc": "2026-12-23T02:25:09.179226+00:00",
-      "data_retrieved_at_taipei": "2026-12-23T10:25:09.179226+08:00",
-      "generated_at_utc": "2026-12-23T02:25:11.926641+00:00",
+      "data_retrieved_at_utc": "2026-12-23T02:27:30.734022+00:00",
+      "data_retrieved_at_taipei": "2026-12-23T10:27:30.734022+08:00",
+      "generated_at_utc": "2026-12-23T02:27:32.827767+00:00",
       "collection_status": "OK",
       "expected_series": 10,
       "success_count": 10,
@@ -39,7 +39,7 @@
           "unit": "Millions of USD",
           "frequency": "weekly",
           "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=WRESBAL&file_type=json&observation_start=2026-12-02&observation_end=2026-12-23",
-          "retrieved_at_utc": "2026-12-23T02:25:09.417343+00:00",
+          "retrieved_at_utc": "2026-12-23T02:27:30.985018+00:00",
           "release_timestamp_verified": false,
           "historical_vintage_verified": false
         },
@@ -50,7 +50,7 @@
           "unit": "Millions of USD",
           "frequency": "weekly",
           "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=WALCL&file_type=json&observation_start=2026-12-02&observation_end=2026-12-23",
-          "retrieved_at_utc": "2026-12-23T02:25:09.576503+00:00",
+          "retrieved_at_utc": "2026-12-23T02:27:31.165093+00:00",
           "release_timestamp_verified": false,
           "historical_vintage_verified": false
         },
@@ -61,7 +61,7 @@
           "unit": "Billions of USD",
           "frequency": "daily",
           "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=RRPONTSYD&file_type=json&observation_start=2026-12-02&observation_end=2026-12-23",
-          "retrieved_at_utc": "2026-12-23T02:25:10.580842+00:00",
+          "retrieved_at_utc": "2026-12-23T02:27:31.417172+00:00",
           "release_timestamp_verified": false,
           "historical_vintage_verified": false
         },
@@ -72,7 +72,7 @@
           "unit": "Percent",
           "frequency": "daily",
           "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=DFII10&file_type=json&observation_start=2026-12-02&observation_end=2026-12-23",
-          "retrieved_at_utc": "2026-12-23T02:25:10.738609+00:00",
+          "retrieved_at_utc": "2026-12-23T02:27:31.577764+00:00",
           "release_timestamp_verified": false,
           "historical_vintage_verified": false
         },
@@ -83,7 +83,7 @@
           "unit": "Percent",
           "frequency": "daily",
           "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS10&file_type=json&observation_start=2026-12-02&observation_end=2026-12-23",
-          "retrieved_at_utc": "2026-12-23T02:25:10.921857+00:00",
+          "retrieved_at_utc": "2026-12-23T02:27:31.796661+00:00",
           "release_timestamp_verified": false,
           "historical_vintage_verified": false
         },
@@ -94,7 +94,7 @@
           "unit": "Percent",
           "frequency": "daily",
           "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=BAMLH0A0HYM2&file_type=json&observation_start=2026-12-02&observation_end=2026-12-23",
-          "retrieved_at_utc": "2026-12-23T02:25:11.086347+00:00",
+          "retrieved_at_utc": "2026-12-23T02:27:32.014417+00:00",
           "release_timestamp_verified": false,
           "historical_vintage_verified": false
         },
@@ -105,7 +105,7 @@
           "unit": "Percent",
           "frequency": "daily",
           "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=VIXCLS&file_type=json&observation_start=2026-12-02&observation_end=2026-12-23",
-          "retrieved_at_utc": "2026-12-23T02:25:11.235264+00:00",
+          "retrieved_at_utc": "2026-12-23T02:27:32.190057+00:00",
           "release_timestamp_verified": false,
           "historical_vintage_verified": false
         },
@@ -116,7 +116,7 @@
           "unit": "Millions of USD",
           "frequency": "weekly",
           "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=SWPT&file_type=json&observation_start=2026-12-02&observation_end=2026-12-23",
-          "retrieved_at_utc": "2026-12-23T02:25:11.430967+00:00",
+          "retrieved_at_utc": "2026-12-23T02:27:32.365754+00:00",
           "release_timestamp_verified": false,
           "historical_vintage_verified": false
         },
@@ -127,7 +127,7 @@
           "unit": "Percent",
           "frequency": "daily",
           "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=SOFR&file_type=json&observation_start=2026-12-02&observation_end=2026-12-23",
-          "retrieved_at_utc": "2026-12-23T02:25:11.608233+00:00",
+          "retrieved_at_utc": "2026-12-23T02:27:32.547747+00:00",
           "release_timestamp_verified": false,
           "historical_vintage_verified": false
         },
@@ -138,14 +138,14 @@
           "unit": "Percent",
           "frequency": "daily",
           "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=IORB&file_type=json&observation_start=2026-12-02&observation_end=2026-12-23",
-          "retrieved_at_utc": "2026-12-23T02:25:11.854040+00:00",
+          "retrieved_at_utc": "2026-12-23T02:27:32.740106+00:00",
           "release_timestamp_verified": false,
           "historical_vintage_verified": false
         }
       }
     },
     "official": {
-      "started_at": "2026-12-23T10:25:11.985929+08:00",
+      "started_at": "2026-12-23T10:27:32.897308+08:00",
       "errors": {},
       "source_release_timestamps_verified": false,
       "observations": {
@@ -155,7 +155,7 @@
           "unit": "USD millions",
           "scope": "Treasury DTS Table I closing balance",
           "source_url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/operating_cash_balance?filter=record_date%3Agte%3A2026-12-16%2Crecord_date%3Alte%3A2026-12-23&sort=-record_date&page%5Bsize%5D=100",
-          "retrieved_at": "2026-12-23T10:25:12.266365+08:00"
+          "retrieved_at": "2026-12-23T10:27:33.296506+08:00"
         },
         "TWSE_FOREIGN_NET": {
           "observation_date": "2026-12-22",
@@ -163,13 +163,13 @@
           "unit": "TWD",
           "scope": "外資及陸資(不含外資自營商)",
           "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261222&type=day&response=json",
-          "retrieved_at": "2026-12-23T10:25:13.541691+08:00"
+          "retrieved_at": "2026-12-23T10:27:34.723185+08:00"
         }
       }
     },
     "flows": {
       "schema": "glt-l4-scheduled-evidence-v1",
-      "started_at": "2026-12-23T02:25:22.765932+00:00",
+      "started_at": "2026-12-23T02:27:42.941251+00:00",
       "errors": {
         "ici": "https://www.ici.org/research/stats/etf_flows: HTTPError: HTTP Error 403: Forbidden; https://www.iciglobal.org/research/stats/etf_flows: HTTPError: HTTP Error 403: Forbidden; https://www.ici.org/etf_flows_data_2026.xls: HTTPError: HTTP Error 403: Forbidden; https://www.iciglobal.org/etf_flows_data_2026.xls: HTTPError: HTTP Error 403: Forbidden",
         "wgc": "ValueError: WGC reported total failed gross-flow reconciliation"
@@ -198,7 +198,7 @@
           "unit": "USD millions",
           "scope": "US spot bitcoin ETFs covered by Farside",
           "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-          "retrieved_at": "2026-12-23T02:25:23.927800+00:00",
+          "retrieved_at": "2026-12-23T02:27:43.963732+00:00",
           "status": "complete",
           "reported_funds": 12,
           "expected_funds": 12
@@ -212,7 +212,7 @@
           "unit": "USD millions",
           "scope": "US spot bitcoin ETFs covered by Farside",
           "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-          "retrieved_at": "2026-12-23T02:25:23.928309+00:00",
+          "retrieved_at": "2026-12-23T02:27:43.964309+00:00",
           "status": "missing_funds",
           "reported_funds": 10,
           "expected_funds": 12
@@ -227,7 +227,7 @@
           "unit": "JPY",
           "scope": "JPX Tokyo and Nagoya markets aggregate, foreign institutions and individuals",
           "source_url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/q9bvm90000002mrr-att/stock_1_w_20261207_20261211.xlsx",
-          "retrieved_at": "2026-12-23T02:25:25.210254+00:00",
+          "retrieved_at": "2026-12-23T02:27:45.200592+00:00",
           "status": "reported",
           "published_at": null
         }
@@ -235,8 +235,8 @@
     },
     "pressure": {
       "schema": "glt-v2.2-pressure-v1",
-      "started_at": "2026-12-23T02:25:27.929059+00:00",
-      "finished_at": "2026-12-23T02:25:28.478139+00:00",
+      "started_at": "2026-12-23T02:27:48.192009+00:00",
+      "finished_at": "2026-12-23T02:27:48.730352+00:00",
       "complete_count_at_collection": 1,
       "is_actual_fund_flow": false,
       "calendar_source": "https://www.nyse.com/trade/hours-calendars",
@@ -249,8 +249,8 @@
           "unit": "index points",
           "status": "reported",
           "observation_date": "2026-12-22",
-          "value": 106.16899871826172,
-          "retrieved_at": "2026-12-23T02:25:28.070816+00:00"
+          "value": 106.16699981689453,
+          "retrieved_at": "2026-12-23T02:27:48.343064+00:00"
         }
       },
       "observations": [
@@ -265,7 +265,7 @@
           "last_session_close": "2026-12-22T16:00:00-05:00",
           "required_bar_count": 5,
           "source_url": "https://api.nasdaq.com/api/quote/UUP/historical?assetclass=etf&fromdate=2026-12-15&todate=2026-12-22&limit=64",
-          "retrieved_at": "2026-12-23T02:25:28.254051+00:00",
+          "retrieved_at": "2026-12-23T02:27:48.262230+00:00",
           "status": "missing",
           "reason": "missing or invalid required bars",
           "missing_dates": [
@@ -298,7 +298,7 @@
           "last_session_close": "2026-12-22T16:00:00-05:00",
           "required_bar_count": 6,
           "source_url": "https://api.nasdaq.com/api/quote/TLT/historical?assetclass=etf&fromdate=2026-12-14&todate=2026-12-22&limit=64",
-          "retrieved_at": "2026-12-23T02:25:28.082060+00:00",
+          "retrieved_at": "2026-12-23T02:27:48.254058+00:00",
           "status": "missing",
           "reason": "missing or invalid required bars",
           "missing_dates": [
@@ -331,7 +331,7 @@
           "last_session_close": "2026-12-22T16:00:00-05:00",
           "required_bar_count": 5,
           "source_url": "https://api.nasdaq.com/api/quote/SPY/historical?assetclass=etf&fromdate=2026-12-15&todate=2026-12-22&limit=64",
-          "retrieved_at": "2026-12-23T02:25:28.096284+00:00",
+          "retrieved_at": "2026-12-23T02:27:48.256201+00:00",
           "status": "missing",
           "reason": "missing or invalid required bars",
           "missing_dates": [
@@ -364,7 +364,7 @@
           "last_session_close": "2026-12-22T16:00:00-05:00",
           "required_bar_count": 10,
           "source_url": "https://api.nasdaq.com/api/quote/GLD/historical?assetclass=etf&fromdate=2026-12-08&todate=2026-12-22&limit=64",
-          "retrieved_at": "2026-12-23T02:25:28.140306+00:00",
+          "retrieved_at": "2026-12-23T02:27:48.260956+00:00",
           "status": "missing",
           "reason": "missing or invalid required bars",
           "missing_dates": [
@@ -397,7 +397,7 @@
           "last_session_close": "2026-12-22T16:00:00-05:00",
           "required_bar_count": 5,
           "source_url": "https://api.nasdaq.com/api/quote/USO/historical?assetclass=etf&fromdate=2026-12-15&todate=2026-12-22&limit=64",
-          "retrieved_at": "2026-12-23T02:25:28.067692+00:00",
+          "retrieved_at": "2026-12-23T02:27:48.257842+00:00",
           "status": "missing",
           "reason": "missing or invalid required bars",
           "missing_dates": [
@@ -430,7 +430,7 @@
           "last_session_close": "2026-12-23T00:00:00+00:00",
           "required_bar_count": 3,
           "source_url": "https://api.binance.us/api/v3/klines?symbol=BTCUSD&interval=1d&startTime=1797638400000&endTime=1797983999999&limit=10",
-          "retrieved_at": "2026-12-23T02:25:28.477505+00:00",
+          "retrieved_at": "2026-12-23T02:27:48.729616+00:00",
           "status": "complete",
           "buy_pressure_usd": 2526194.0064255875,
           "sell_pressure_usd": 2125508.0477016238,
@@ -448,6 +448,162 @@
     }
   },
   "errors": {},
+  "last_complete_pressure": {
+    "schema": "glt-v2.2-pressure-last-complete-v1",
+    "note": "Historical completed windows only; compare to the selected report cutoff and current expected session; never inflate latest coverage.",
+    "observations": [
+      {
+        "asset": "UUP",
+        "window": "5 trading sessions",
+        "source_scope": "Nasdaq historical ETF OHLC and share volume",
+        "volume_basis": "unadjusted close × whole shares",
+        "source_published_at": null,
+        "window_start": "2026-12-15",
+        "window_end": "2026-12-21",
+        "last_session_close": "2026-12-21T16:00:00-05:00",
+        "required_bar_count": 5,
+        "source_url": "https://api.nasdaq.com/api/quote/UUP/historical?assetclass=etf&fromdate=2026-12-14&todate=2026-12-21&limit=64",
+        "retrieved_at": "2026-12-22T12:26:09.072199+00:00",
+        "status": "complete",
+        "buy_pressure_usd": 135942599.2615996,
+        "sell_pressure_usd": 123641328.32311556,
+        "net_pressure_usd": 12301270.938484035,
+        "turnover_notional_usd": 355733124.15,
+        "second_proxy_usd": -126503584.77,
+        "second_proxy_missing_reason": null,
+        "proxy_sign_conflict": true,
+        "historical_percentile": null,
+        "trend_7": null,
+        "turnover_speed": null,
+        "historical_source_commit": "c9178ba95ab670f4413bc0808a6d0b0479f500d7"
+      },
+      {
+        "asset": "TLT",
+        "window": "8 calendar days",
+        "source_scope": "Nasdaq historical ETF OHLC and share volume",
+        "volume_basis": "unadjusted close × whole shares",
+        "source_published_at": null,
+        "window_start": "2026-12-14",
+        "window_end": "2026-12-21",
+        "last_session_close": "2026-12-21T16:00:00-05:00",
+        "required_bar_count": 6,
+        "source_url": "https://api.nasdaq.com/api/quote/TLT/historical?assetclass=etf&fromdate=2026-12-11&todate=2026-12-21&limit=64",
+        "retrieved_at": "2026-12-22T12:26:09.085694+00:00",
+        "status": "complete",
+        "buy_pressure_usd": 6291849879.643755,
+        "sell_pressure_usd": 3867279239.9428573,
+        "net_pressure_usd": 2424570639.700898,
+        "turnover_notional_usd": 18620691567.7,
+        "second_proxy_usd": -12831194900.5,
+        "second_proxy_missing_reason": null,
+        "proxy_sign_conflict": true,
+        "historical_percentile": null,
+        "trend_7": null,
+        "turnover_speed": null,
+        "historical_source_commit": "c9178ba95ab670f4413bc0808a6d0b0479f500d7"
+      },
+      {
+        "asset": "SPY",
+        "window": "5 trading sessions",
+        "source_scope": "Nasdaq historical ETF OHLC and share volume",
+        "volume_basis": "unadjusted close × whole shares",
+        "source_published_at": null,
+        "window_start": "2026-12-15",
+        "window_end": "2026-12-21",
+        "last_session_close": "2026-12-21T16:00:00-05:00",
+        "required_bar_count": 5,
+        "source_url": "https://api.nasdaq.com/api/quote/SPY/historical?assetclass=etf&fromdate=2026-12-14&todate=2026-12-21&limit=64",
+        "retrieved_at": "2026-12-22T12:26:09.067569+00:00",
+        "status": "complete",
+        "buy_pressure_usd": 149695789662.94836,
+        "sell_pressure_usd": 51289649459.61607,
+        "net_pressure_usd": 98406140203.33228,
+        "turnover_notional_usd": 262821087866.3,
+        "second_proxy_usd": 158376710784.9,
+        "second_proxy_missing_reason": null,
+        "proxy_sign_conflict": false,
+        "historical_percentile": null,
+        "trend_7": null,
+        "turnover_speed": null,
+        "historical_source_commit": "c9178ba95ab670f4413bc0808a6d0b0479f500d7"
+      },
+      {
+        "asset": "GLD",
+        "window": "10 trading sessions",
+        "source_scope": "Nasdaq historical ETF OHLC and share volume",
+        "volume_basis": "unadjusted close × whole shares",
+        "source_published_at": null,
+        "window_start": "2026-12-08",
+        "window_end": "2026-12-21",
+        "last_session_close": "2026-12-21T16:00:00-05:00",
+        "required_bar_count": 10,
+        "source_url": "https://api.nasdaq.com/api/quote/GLD/historical?assetclass=etf&fromdate=2026-12-07&todate=2026-12-21&limit=64",
+        "retrieved_at": "2026-12-22T12:26:09.094643+00:00",
+        "status": "complete",
+        "buy_pressure_usd": 10361275203.563396,
+        "sell_pressure_usd": 8313875663.256403,
+        "net_pressure_usd": 2047399540.3069925,
+        "turnover_notional_usd": 28710943414.44,
+        "second_proxy_usd": -4303177948.12,
+        "second_proxy_missing_reason": null,
+        "proxy_sign_conflict": true,
+        "historical_percentile": null,
+        "trend_7": null,
+        "turnover_speed": null,
+        "historical_source_commit": "c9178ba95ab670f4413bc0808a6d0b0479f500d7"
+      },
+      {
+        "asset": "USO",
+        "window": "5 trading sessions",
+        "source_scope": "Nasdaq historical ETF OHLC and share volume",
+        "volume_basis": "unadjusted close × whole shares",
+        "source_published_at": null,
+        "window_start": "2026-12-15",
+        "window_end": "2026-12-21",
+        "last_session_close": "2026-12-21T16:00:00-05:00",
+        "required_bar_count": 5,
+        "source_url": "https://api.nasdaq.com/api/quote/USO/historical?assetclass=etf&fromdate=2026-12-14&todate=2026-12-21&limit=64",
+        "retrieved_at": "2026-12-22T12:26:09.054653+00:00",
+        "status": "complete",
+        "buy_pressure_usd": 316524705.2182569,
+        "sell_pressure_usd": 313002725.9821911,
+        "net_pressure_usd": 3521979.2360657686,
+        "turnover_notional_usd": 1214654296.05,
+        "second_proxy_usd": 631138031.55,
+        "second_proxy_missing_reason": null,
+        "proxy_sign_conflict": false,
+        "historical_percentile": null,
+        "trend_7": null,
+        "turnover_speed": null,
+        "historical_source_commit": "c9178ba95ab670f4413bc0808a6d0b0479f500d7"
+      },
+      {
+        "asset": "BTC",
+        "window": "3 UTC days",
+        "source_scope": "Binance.US BTC/USD spot only",
+        "volume_basis": "source USD notional",
+        "source_published_at": null,
+        "window_start": "2026-12-20",
+        "window_end": "2026-12-22",
+        "last_session_close": "2026-12-23T00:00:00+00:00",
+        "required_bar_count": 3,
+        "source_url": "https://api.binance.us/api/v3/klines?symbol=BTCUSD&interval=1d&startTime=1797638400000&endTime=1797983999999&limit=10",
+        "retrieved_at": "2026-12-23T02:27:48.729616+00:00",
+        "status": "complete",
+        "buy_pressure_usd": 2526194.0064255875,
+        "sell_pressure_usd": 2125508.0477016238,
+        "net_pressure_usd": 400685.9587239634,
+        "turnover_notional_usd": 14491586.4705403,
+        "second_proxy_usd": 1317211.3610801,
+        "second_proxy_missing_reason": null,
+        "proxy_sign_conflict": false,
+        "historical_percentile": null,
+        "trend_7": null,
+        "turnover_speed": null,
+        "last_close": 47978.84
+      }
+    ]
+  },
   "dated_references": {
     "ici_etf_release_2026-11-17.json": {
       "schema": "glt-ici-release-snapshot-v1",
