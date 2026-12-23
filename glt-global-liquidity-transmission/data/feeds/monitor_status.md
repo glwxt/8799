@@ -1,7 +1,7 @@
 # GLT 运行状态
 
-评分检查截点：2026-12-22T12:26:09+00:00
-采集证据时间：2026-12-22T20:25:50.300198+08:00（台湾时间）
+评分检查截点：2026-12-23T01:46:48+00:00
+采集证据时间：2026-12-23T09:46:28.030153+08:00（台湾时间）
 FRED：10/10 条成功，状态 OK
 评分输入覆盖：0%；可计分覆盖：0%
 正式综合分发布条件：未通过
@@ -19,34 +19,34 @@ FRED：10/10 条成功，状态 OK
 
 | 序列 | 观测日 | 数值 | 单位 |
 | --- | --- | ---: | --- |
-| [BAMLH0A0HYM2](https://api.stlouisfed.org/fred/series/observations?series_id=BAMLH0A0HYM2&file_type=json&observation_start=2026-12-01&observation_end=2026-12-22) | 2026-12-18 | 3.65 | Percent |
-| [DFII10](https://api.stlouisfed.org/fred/series/observations?series_id=DFII10&file_type=json&observation_start=2026-12-01&observation_end=2026-12-22) | 2026-12-18 | 2.84 | Percent |
-| [DGS10](https://api.stlouisfed.org/fred/series/observations?series_id=DGS10&file_type=json&observation_start=2026-12-01&observation_end=2026-12-22) | 2026-12-18 | 4.98 | Percent |
-| [IORB](https://api.stlouisfed.org/fred/series/observations?series_id=IORB&file_type=json&observation_start=2026-12-01&observation_end=2026-12-22) | 2026-12-22 | 4.15 | Percent |
-| [RRPONTSYD](https://api.stlouisfed.org/fred/series/observations?series_id=RRPONTSYD&file_type=json&observation_start=2026-12-01&observation_end=2026-12-22) | 2026-12-21 | 0.296 | Billions of USD |
-| [SOFR](https://api.stlouisfed.org/fred/series/observations?series_id=SOFR&file_type=json&observation_start=2026-12-01&observation_end=2026-12-22) | 2026-12-18 | 4.18 | Percent |
-| [SWPT](https://api.stlouisfed.org/fred/series/observations?series_id=SWPT&file_type=json&observation_start=2026-12-01&observation_end=2026-12-22) | 2026-12-16 | 114.0 | Millions of USD |
-| [VIXCLS](https://api.stlouisfed.org/fred/series/observations?series_id=VIXCLS&file_type=json&observation_start=2026-12-01&observation_end=2026-12-22) | 2026-12-18 | 17.39 | Percent |
-| [WALCL](https://api.stlouisfed.org/fred/series/observations?series_id=WALCL&file_type=json&observation_start=2026-12-01&observation_end=2026-12-22) | 2026-12-16 | 6749679.0 | Millions of USD |
-| [WRESBAL](https://api.stlouisfed.org/fred/series/observations?series_id=WRESBAL&file_type=json&observation_start=2026-12-01&observation_end=2026-12-22) | 2026-12-16 | 2995713.0 | Millions of USD |
+| [BAMLH0A0HYM2](https://api.stlouisfed.org/fred/series/observations?series_id=BAMLH0A0HYM2&file_type=json&observation_start=2026-12-02&observation_end=2026-12-23) | 2026-12-21 | 3.57 | Percent |
+| [DFII10](https://api.stlouisfed.org/fred/series/observations?series_id=DFII10&file_type=json&observation_start=2026-12-02&observation_end=2026-12-23) | 2026-12-21 | 2.87 | Percent |
+| [DGS10](https://api.stlouisfed.org/fred/series/observations?series_id=DGS10&file_type=json&observation_start=2026-12-02&observation_end=2026-12-23) | 2026-12-21 | 5.02 | Percent |
+| [IORB](https://api.stlouisfed.org/fred/series/observations?series_id=IORB&file_type=json&observation_start=2026-12-02&observation_end=2026-12-23) | 2026-12-23 | 4.15 | Percent |
+| [RRPONTSYD](https://api.stlouisfed.org/fred/series/observations?series_id=RRPONTSYD&file_type=json&observation_start=2026-12-02&observation_end=2026-12-23) | 2026-12-22 | 0.262 | Billions of USD |
+| [SOFR](https://api.stlouisfed.org/fred/series/observations?series_id=SOFR&file_type=json&observation_start=2026-12-02&observation_end=2026-12-23) | 2026-12-21 | 4.17 | Percent |
+| [SWPT](https://api.stlouisfed.org/fred/series/observations?series_id=SWPT&file_type=json&observation_start=2026-12-02&observation_end=2026-12-23) | 2026-12-16 | 114.0 | Millions of USD |
+| [VIXCLS](https://api.stlouisfed.org/fred/series/observations?series_id=VIXCLS&file_type=json&observation_start=2026-12-02&observation_end=2026-12-23) | 2026-12-21 | 17.0 | Percent |
+| [WALCL](https://api.stlouisfed.org/fred/series/observations?series_id=WALCL&file_type=json&observation_start=2026-12-02&observation_end=2026-12-23) | 2026-12-16 | 6749679.0 | Millions of USD |
+| [WRESBAL](https://api.stlouisfed.org/fred/series/observations?series_id=WRESBAL&file_type=json&observation_start=2026-12-02&observation_end=2026-12-23) | 2026-12-16 | 2995713.0 | Millions of USD |
 
 ## 财政部与台湾证交所
 
-采集时间：2026-12-22T20:25:53.214720+08:00（台湾时间）
+采集时间：2026-12-23T09:46:30.067279+08:00（台湾时间）
 
 | 指标 | 观测日 | 数值 | 单位 | 口径 |
 | --- | --- | ---: | --- | --- |
-| [TGA](https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/operating_cash_balance?filter=record_date%3Agte%3A2026-12-15%2Crecord_date%3Alte%3A2026-12-22&sort=-record_date&page%5Bsize%5D=100) | 2026-12-18 | 901730 | USD millions | Treasury DTS Table I closing balance |
+| [TGA](https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/operating_cash_balance?filter=record_date%3Agte%3A2026-12-16%2Crecord_date%3Alte%3A2026-12-23&sort=-record_date&page%5Bsize%5D=100) | 2026-12-21 | 916207 | USD millions | Treasury DTS Table I closing balance |
 | [TWSE_FOREIGN_NET](https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261222&type=day&response=json) | 2026-12-22 | -15810879436 | TWD | 外資及陸資(不含外資自營商) |
 
 ## 实际资金流采集证据
 
-采集开始：2026-12-22T12:26:03.770887+00:00（UTC）
+采集开始：2026-12-23T01:46:42.546720+00:00（UTC）
 
 | 指标与来源 | 统计日或周末 | 频率 | 净流 | 单位 | 状态 |
 | --- | --- | --- | ---: | --- | --- |
 | [BTC ETF](https://farside.co.uk/bitcoin-etf-flow-all-data/) | 2026-12-21 | daily | -216.6 | USD millions | 已报齐 12/12 |
-| [BTC ETF](https://farside.co.uk/bitcoin-etf-flow-all-data/) | 2026-12-22 | daily | 缺报 | USD millions | 基金缺报 0/12 |
+| [BTC ETF](https://farside.co.uk/bitcoin-etf-flow-all-data/) | 2026-12-22 | daily | 缺报 | USD millions | 基金缺报 9/12，已报小计 -85.6 USD millions |
 | [亚洲股票](https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/q9bvm90000002mrr-att/stock_1_w_20261207_20261211.xlsx) | 2026-12-11 | weekly | -531312518000 | JPY | 已报告 |
 
 资金流采集异常：ici（https://www.ici.org/research/stats/etf_flows: HTTPError: HTTP Error 403: Forbidden; https://www.iciglobal.org/research/stats/etf_flows: HTTPError: HTTP Error 403: Forbidden; https://www.ici.org/etf_flows_data_2026.xls: HTTPError: HTTP Error 403: Forbidden; https://www.iciglobal.org/etf_flows_data_2026.xls: HTTPError: HTTP Error 403: Forbidden）、wgc（ValueError: WGC reported total failed gross-flow reconciliation）。
