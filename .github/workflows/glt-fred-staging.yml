@@ -10,6 +10,7 @@ on:
       - '.github/workflows/glt-fred-staging.yml'
       - 'glt-global-liquidity-transmission/engineering/v0.2.0/src/batch_stage.py'
       - 'glt-global-liquidity-transmission/engineering/v0.2.0/src/fund_flows.py'
+      - 'glt-global-liquidity-transmission/engineering/v0.2.0/src/asia_flows.py'
       - 'glt-global-liquidity-transmission/engineering/v0.2.0/src/pressure_evidence.py'
       - 'glt-global-liquidity-transmission/engineering/v0.2.0/src/report_packet.py'
       - 'glt-global-liquidity-transmission/engineering/v0.2.0/src/flow_windows.py'
@@ -69,11 +70,16 @@ jobs:
                   stamps = [captured, *(datetime.fromisoformat(row["started_at"]) for row in (official, flows)), datetime.fromisoformat(pressure["finished_at"])]
                   if any(stamp.utcoffset() is None for stamp in stamps):
                       raise ValueError("Missing timestamp offset")
+                  expected_asia = now.date() - timedelta(days=1)
+                  while expected_asia.weekday() >= 5:
+                      expected_asia -= timedelta(days=1)
+                  asia_latest = {row.get("market") for row in flows["observations"] if row.get("indicator") == "asia_equity_flow" and row.get("observation_date") == expected_asia.isoformat() and row.get("value") is not None and row.get("status") in ("reported","estimated")}
                   collect = not (
                       f["local_calendar_date"] == now.date().isoformat()
                       and all(floor <= stamp <= now for stamp in stamps)
                       and {"TGA", "TWSE_FOREIGN_NET"}.issubset(official["observations"])
                       and any(row.get("indicator") == "btc_flow" for row in flows["observations"])
+                      and {"Hong Kong","South Korea","Mainland China"}.issubset(asia_latest)
                       and f["collection_status"] == "OK"
                       and f["expected_series"] == f["success_count"] == 10
                       and f["failure_count"] == 0
@@ -119,7 +125,7 @@ jobs:
         run: |
           python src/official_sources.py --output ../../data/feeds/official_latest.json \
             --raw-dir staging/official
-      - name: Collect BTC, ICI, JPX and WGC research flow evidence
+      - name: Collect BTC, ICI, JPX, WGC and Asian equity flow evidence
         if: steps.backup.outputs.collect == 'true'
         run: |
           if ! command -v tesseract >/dev/null || ! command -v pdftoppm >/dev/null || ! command -v pdftotext >/dev/null; then
@@ -191,4 +197,16 @@ jobs:
           if test "$(cat /tmp/glt-publish-exit)" -ne 0; then
             echo "::warning::FRED evidence DEGRADED; see committed fred_latest.json and workflow artifacts"
           fi
+          python - <<'PYCODE'
+          import json
+          from pathlib import Path
+          flows=json.loads(Path("../../data/feeds/l4_scheduled_latest.json").read_text())
+          expected={"Hong Kong","South Korea","Mainland China"}
+          found={r.get("market") for r in flows.get("observations",[]) if r.get("value") is not None}
+          for market in sorted(expected-found):
+              print("::warning::Missing Asian equity flow: "+market)
+          for source,error in flows.get("errors",{}).items():
+              if source.startswith("asia_"):
+                  print("::warning::"+source+": "+str(error)[:400])
+          PYCODE
           exit 0
