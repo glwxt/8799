@@ -67,12 +67,12 @@ class WgcVintageTest(unittest.TestCase):
             dest = Path(temp) / "latest.json"
             dest.write_text(json.dumps({"wgc_recent_verified_versions": [VERSION]}), encoding="utf-8")
             args = ["fund_flows.py", "--output", str(dest), "--raw-dir", temp]
-            with patch.object(sys, "argv", args), patch.object(fund_flows, "download", side_effect=ValueError("outage")):
+            with patch.object(sys, "argv", args), patch.object(fund_flows, "collect_asia", return_value=([], [], {})), patch.object(fund_flows, "download", side_effect=ValueError("outage")):
                 fund_flows.main()
             miss = json.loads(dest.read_text(encoding="utf-8"))
             self.assertEqual(miss["wgc_recent_verified_versions"], [VERSION])
             self.assertEqual(miss["observations"], [])
-            with patch.object(sys, "argv", args), patch.object(fund_flows, "download", side_effect=ValueError("outage")), patch.object(fund_flows, "collect_wgc", return_value=("https://www.gold.org/sample.pdf", RAW, OBS)):
+            with patch.object(sys, "argv", args), patch.object(fund_flows, "collect_asia", return_value=([], [], {})), patch.object(fund_flows, "download", side_effect=ValueError("outage")), patch.object(fund_flows, "collect_wgc", return_value=("https://www.gold.org/sample.pdf", RAW, OBS)):
                 fund_flows.main()
             recovered = json.loads(dest.read_text(encoding="utf-8"))
             self.assertEqual(recovered["observations"][0]["pdf_first_verified_at"], FIRST)
