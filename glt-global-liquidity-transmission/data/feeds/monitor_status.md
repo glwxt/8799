@@ -1,7 +1,7 @@
 # GLT 运行状态
 
-评分检查截点：2026-12-23T01:46:48+00:00
-采集证据时间：2026-12-23T09:46:28.030153+08:00（台湾时间）
+评分检查截点：2026-12-23T02:25:28+00:00
+采集证据时间：2026-12-23T10:25:09.179226+08:00（台湾时间）
 FRED：10/10 条成功，状态 OK
 评分输入覆盖：0%；可计分覆盖：0%
 正式综合分发布条件：未通过
@@ -32,7 +32,7 @@ FRED：10/10 条成功，状态 OK
 
 ## 财政部与台湾证交所
 
-采集时间：2026-12-23T09:46:30.067279+08:00（台湾时间）
+采集时间：2026-12-23T10:25:11.985929+08:00（台湾时间）
 
 | 指标 | 观测日 | 数值 | 单位 | 口径 |
 | --- | --- | ---: | --- | --- |
@@ -41,12 +41,12 @@ FRED：10/10 条成功，状态 OK
 
 ## 实际资金流采集证据
 
-采集开始：2026-12-23T01:46:42.546720+00:00（UTC）
+采集开始：2026-12-23T02:25:22.765932+00:00（UTC）
 
 | 指标与来源 | 统计日或周末 | 频率 | 净流 | 单位 | 状态 |
 | --- | --- | --- | ---: | --- | --- |
 | [BTC ETF](https://farside.co.uk/bitcoin-etf-flow-all-data/) | 2026-12-21 | daily | -216.6 | USD millions | 已报齐 12/12 |
-| [BTC ETF](https://farside.co.uk/bitcoin-etf-flow-all-data/) | 2026-12-22 | daily | 缺报 | USD millions | 基金缺报 9/12，已报小计 -85.6 USD millions |
+| [BTC ETF](https://farside.co.uk/bitcoin-etf-flow-all-data/) | 2026-12-22 | daily | 缺报 | USD millions | 基金缺报 10/12，已报小计 -85.6 USD millions |
 | [亚洲股票](https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/q9bvm90000002mrr-att/stock_1_w_20261207_20261211.xlsx) | 2026-12-11 | weekly | -531312518000 | JPY | 已报告 |
 
 资金流采集异常：ici（https://www.ici.org/research/stats/etf_flows: HTTPError: HTTP Error 403: Forbidden; https://www.iciglobal.org/research/stats/etf_flows: HTTPError: HTTP Error 403: Forbidden; https://www.ici.org/etf_flows_data_2026.xls: HTTPError: HTTP Error 403: Forbidden; https://www.iciglobal.org/etf_flows_data_2026.xls: HTTPError: HTTP Error 403: Forbidden）、wgc（ValueError: WGC reported total failed gross-flow reconciliation）。

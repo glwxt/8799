@@ -1,11 +1,24 @@
 {
   "schema": "glt-v2.2-pressure-v1",
-  "started_at": "2026-12-23T01:46:48.018747+00:00",
-  "finished_at": "2026-12-23T01:46:48.406216+00:00",
+  "started_at": "2026-12-23T02:25:27.929059+00:00",
+  "finished_at": "2026-12-23T02:25:28.478139+00:00",
   "calendar_source": "https://www.nyse.com/trade/hours-calendars",
   "is_actual_fund_flow": false,
   "complete_count_at_collection": 1,
   "auxiliary_note": "Historical percentile, seven-window trend and AUM/market-cap turnover speed not yet verified.",
+  "market_references": {
+    "DXY": {
+      "indicator": "dxy",
+      "symbol": "DX-Y.NYB",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?period1=1797051600&period2=1798002000&interval=1d&includePrePost=false&events=div%2Csplits",
+      "scope": "Yahoo Finance US Dollar Index historical quote (not UUP)",
+      "unit": "index points",
+      "status": "reported",
+      "observation_date": "2026-12-22",
+      "value": 106.16899871826172,
+      "retrieved_at": "2026-12-23T02:25:28.070816+00:00"
+    }
+  },
   "observations": [
     {
       "asset": "UUP",
@@ -18,12 +31,27 @@
       "last_session_close": "2026-12-22T16:00:00-05:00",
       "required_bar_count": 5,
       "source_url": "https://api.nasdaq.com/api/quote/UUP/historical?assetclass=etf&fromdate=2026-12-15&todate=2026-12-22&limit=64",
-      "retrieved_at": "2026-12-23T01:46:48.395348+00:00",
+      "retrieved_at": "2026-12-23T02:25:28.254051+00:00",
       "status": "missing",
       "reason": "missing or invalid required bars",
       "missing_dates": [
         "2026-12-22"
-      ]
+      ],
+      "primary_failure": {
+        "source_url": "https://api.nasdaq.com/api/quote/UUP/historical?assetclass=etf&fromdate=2026-12-15&todate=2026-12-22&limit=64",
+        "reason": "missing or invalid required bars",
+        "missing_dates": [
+          "2026-12-22"
+        ]
+      },
+      "fallback_source_url": "https://query1.finance.yahoo.com/v8/finance/chart/UUP?period1=1797310800&period2=1798002000&interval=1d&includePrePost=false&events=div%2Csplits",
+      "fallback_failure": {
+        "status": "missing",
+        "reason": "missing or invalid required bars",
+        "missing_dates": [
+          "2026-12-22"
+        ]
+      }
     },
     {
       "asset": "TLT",
@@ -36,12 +64,27 @@
       "last_session_close": "2026-12-22T16:00:00-05:00",
       "required_bar_count": 6,
       "source_url": "https://api.nasdaq.com/api/quote/TLT/historical?assetclass=etf&fromdate=2026-12-14&todate=2026-12-22&limit=64",
-      "retrieved_at": "2026-12-23T01:46:48.361039+00:00",
+      "retrieved_at": "2026-12-23T02:25:28.082060+00:00",
       "status": "missing",
       "reason": "missing or invalid required bars",
       "missing_dates": [
         "2026-12-22"
-      ]
+      ],
+      "primary_failure": {
+        "source_url": "https://api.nasdaq.com/api/quote/TLT/historical?assetclass=etf&fromdate=2026-12-14&todate=2026-12-22&limit=64",
+        "reason": "missing or invalid required bars",
+        "missing_dates": [
+          "2026-12-22"
+        ]
+      },
+      "fallback_source_url": "https://query1.finance.yahoo.com/v8/finance/chart/TLT?period1=1797224400&period2=1798002000&interval=1d&includePrePost=false&events=div%2Csplits",
+      "fallback_failure": {
+        "status": "missing",
+        "reason": "missing or invalid required bars",
+        "missing_dates": [
+          "2026-12-22"
+        ]
+      }
     },
     {
       "asset": "SPY",
@@ -54,12 +97,27 @@
       "last_session_close": "2026-12-22T16:00:00-05:00",
       "required_bar_count": 5,
       "source_url": "https://api.nasdaq.com/api/quote/SPY/historical?assetclass=etf&fromdate=2026-12-15&todate=2026-12-22&limit=64",
-      "retrieved_at": "2026-12-23T01:46:48.305049+00:00",
+      "retrieved_at": "2026-12-23T02:25:28.096284+00:00",
       "status": "missing",
       "reason": "missing or invalid required bars",
       "missing_dates": [
         "2026-12-22"
-      ]
+      ],
+      "primary_failure": {
+        "source_url": "https://api.nasdaq.com/api/quote/SPY/historical?assetclass=etf&fromdate=2026-12-15&todate=2026-12-22&limit=64",
+        "reason": "missing or invalid required bars",
+        "missing_dates": [
+          "2026-12-22"
+        ]
+      },
+      "fallback_source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?period1=1797310800&period2=1798002000&interval=1d&includePrePost=false&events=div%2Csplits",
+      "fallback_failure": {
+        "status": "missing",
+        "reason": "missing or invalid required bars",
+        "missing_dates": [
+          "2026-12-22"
+        ]
+      }
     },
     {
       "asset": "GLD",
@@ -72,12 +130,27 @@
       "last_session_close": "2026-12-22T16:00:00-05:00",
       "required_bar_count": 10,
       "source_url": "https://api.nasdaq.com/api/quote/GLD/historical?assetclass=etf&fromdate=2026-12-08&todate=2026-12-22&limit=64",
-      "retrieved_at": "2026-12-23T01:46:48.348243+00:00",
+      "retrieved_at": "2026-12-23T02:25:28.140306+00:00",
       "status": "missing",
       "reason": "missing or invalid required bars",
       "missing_dates": [
         "2026-12-22"
-      ]
+      ],
+      "primary_failure": {
+        "source_url": "https://api.nasdaq.com/api/quote/GLD/historical?assetclass=etf&fromdate=2026-12-08&todate=2026-12-22&limit=64",
+        "reason": "missing or invalid required bars",
+        "missing_dates": [
+          "2026-12-22"
+        ]
+      },
+      "fallback_source_url": "https://query1.finance.yahoo.com/v8/finance/chart/GLD?period1=1796706000&period2=1798002000&interval=1d&includePrePost=false&events=div%2Csplits",
+      "fallback_failure": {
+        "status": "missing",
+        "reason": "missing or invalid required bars",
+        "missing_dates": [
+          "2026-12-22"
+        ]
+      }
     },
     {
       "asset": "USO",
@@ -90,12 +163,27 @@
       "last_session_close": "2026-12-22T16:00:00-05:00",
       "required_bar_count": 5,
       "source_url": "https://api.nasdaq.com/api/quote/USO/historical?assetclass=etf&fromdate=2026-12-15&todate=2026-12-22&limit=64",
-      "retrieved_at": "2026-12-23T01:46:48.275157+00:00",
+      "retrieved_at": "2026-12-23T02:25:28.067692+00:00",
       "status": "missing",
       "reason": "missing or invalid required bars",
       "missing_dates": [
         "2026-12-22"
-      ]
+      ],
+      "primary_failure": {
+        "source_url": "https://api.nasdaq.com/api/quote/USO/historical?assetclass=etf&fromdate=2026-12-15&todate=2026-12-22&limit=64",
+        "reason": "missing or invalid required bars",
+        "missing_dates": [
+          "2026-12-22"
+        ]
+      },
+      "fallback_source_url": "https://query1.finance.yahoo.com/v8/finance/chart/USO?period1=1797310800&period2=1798002000&interval=1d&includePrePost=false&events=div%2Csplits",
+      "fallback_failure": {
+        "status": "missing",
+        "reason": "missing or invalid required bars",
+        "missing_dates": [
+          "2026-12-22"
+        ]
+      }
     },
     {
       "asset": "BTC",
@@ -108,7 +196,7 @@
       "last_session_close": "2026-12-23T00:00:00+00:00",
       "required_bar_count": 3,
       "source_url": "https://api.binance.us/api/v3/klines?symbol=BTCUSD&interval=1d&startTime=1797638400000&endTime=1797983999999&limit=10",
-      "retrieved_at": "2026-12-23T01:46:48.405704+00:00",
+      "retrieved_at": "2026-12-23T02:25:28.477505+00:00",
       "status": "complete",
       "buy_pressure_usd": 2526194.0064255875,
       "sell_pressure_usd": 2125508.0477016238,
@@ -118,6 +206,7 @@
       "second_proxy_missing_reason": null,
       "proxy_sign_conflict": false,
       "flat_range_dates": [],
+      "last_close": 47978.84,
       "historical_percentile": null,
       "trend_7": null,
       "turnover_speed": null
