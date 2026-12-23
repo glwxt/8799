@@ -5,7 +5,7 @@ from datetime import date, datetime, time, timedelta, timezone
 from decimal import Decimal, InvalidOperation
 import json
 from pathlib import Path
-from urllib.parse import urlencode
+from urllib.parse import quote, urlencode
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 
@@ -115,6 +115,41 @@ def parse_rows(symbol, payload, required):
     return rows
 
 
+def yahoo_url(symbol, start, end):
+    return "https://query1.finance.yahoo.com/v8/finance/chart/" + quote(symbol, safe="") + "?" + urlencode({
+        "period1": int(datetime.combine(start, time(), NY).timestamp()),
+        "period2": int(datetime.combine(end + timedelta(days=1), time(), NY).timestamp()),
+        "interval": "1d", "includePrePost": "false", "events": "div,splits"})
+
+
+def parse_yahoo_etf(symbol, payload, required):
+    record = payload["chart"]["result"][0]
+    meta = record["meta"]
+    if (meta.get("symbol") != symbol or meta.get("currency") != "USD" or
+            meta.get("instrumentType") != "ETF" or meta.get("exchangeTimezoneName") != "America/New_York"):
+        raise ValueError("Yahoo symbol/currency/instrument/timezone mismatch")
+    if record.get("events", {}).get("splits"):
+        raise ValueError("split in Yahoo window; do not merge or compare")
+    timestamps = record["timestamp"]
+    q = record["indicators"]["quote"][0]
+    rows = {}
+    seen = set()
+    for i, t in enumerate(timestamps):
+        day = datetime.fromtimestamp(t, NY).date()
+        if day not in required:
+            continue
+        if day in seen:
+            raise ValueError("duplicate Yahoo date")
+        seen.add(day)
+        try:
+            values = bar(*(q[k][i] for k in ("open", "high", "low", "close", "volume")))
+            if values[4] == values[4].to_integral_value():
+                rows[day] = values
+        except (ValueError, KeyError, TypeError, IndexError, InvalidOperation):
+            continue
+    return rows
+
+
 def pressure(symbol, days, prior, rows):
     missing = [d.isoformat() for d in days if d not in rows]
     if missing:
@@ -142,7 +177,7 @@ def pressure(symbol, days, prior, rows):
             "second_proxy_usd": float(alt) if have_previous else None,
             "second_proxy_missing_reason": None if have_previous else "no prior close",
             "proxy_sign_conflict": have_previous and net * alt < 0, "flat_range_dates": flat,
-            "historical_percentile": None, "trend_7": None, "turnover_speed": None}
+            "last_close": float(rows[days[-1]][3]), "historical_percentile": None, "trend_7": None, "turnover_speed": None}
 
 
 def collect(symbol, started):
@@ -166,24 +201,81 @@ def collect(symbol, started):
         result.update({"window_start": start.isoformat(), "window_end": end.isoformat(),
                        "last_session_close": end_time.isoformat(), "required_bar_count": len(days),
                        "source_url": url})
-        data = get_json(url)
-        retrieved = datetime.now(UTC)
-        result["retrieved_at"] = retrieved.isoformat()
-        rows = parse_rows(symbol, data, set(days + [prior]))
-        result.update(pressure(symbol, days, prior, rows))
+        required = set(days + [prior])
+        try:
+            data = get_json(url)
+            result["retrieved_at"] = datetime.now(UTC).isoformat()
+            rows = parse_rows(symbol, data, required)
+            result.update(pressure(symbol, days, prior, rows))
+        except (OSError, ValueError, KeyError, TypeError, IndexError, InvalidOperation) as exc:
+            result.update({"status": "missing", "reason": f"{type(exc).__name__}: {exc}"[:250]})
+        if symbol != "BTC" and result["status"] != "complete":
+            # Never splice providers; the entire required window must be present in one source.
+            result["primary_failure"] = {"source_url": url, "reason": result.get("reason"),
+                                         "missing_dates": result.get("missing_dates")}
+            fallback = yahoo_url(symbol, prior, end)
+            result["fallback_source_url"] = fallback
+            try:
+                payload = get_json(fallback)
+                candidate = parse_yahoo_etf(symbol, payload, required)
+                computed = pressure(symbol, days, prior, candidate)
+                if computed["status"] == "complete":
+                    result.pop("reason", None)
+                    result.pop("missing_dates", None)
+                    result.update(computed, source_url=fallback,
+                                  source_scope="Yahoo Finance historical ETF quote OHLC and share volume; no reported split in window",
+                                  volume_basis="provider quote close × whole shares; no adjusted-close series",
+                                  retrieved_at=datetime.now(UTC).isoformat())
+                else:
+                    result["fallback_failure"] = computed
+            except (OSError, ValueError, KeyError, TypeError, IndexError, InvalidOperation) as exc:
+                result["fallback_failure"] = {"reason": f"{type(exc).__name__}: {exc}"[:250]}
     except (OSError, ValueError, KeyError, TypeError, IndexError, InvalidOperation) as exc:
         result.update({"status": "missing", "reason": f"{type(exc).__name__}: {exc}"[:250]})
     return result
 
 
+def collect_dxy(started):
+    symbol = "DX-Y.NYB"
+    local = started.astimezone(NY)
+    end = local.date() if local.hour >= 18 else local.date() - timedelta(days=1)
+    url = yahoo_url(symbol, end - timedelta(days=10), end)
+    out = {"indicator": "dxy", "symbol": symbol, "source_url": url,
+           "scope": "Yahoo Finance US Dollar Index historical quote (not UUP)", "unit": "index points"}
+    try:
+        record = get_json(url)["chart"]["result"][0]
+        meta = record["meta"]
+        if meta.get("symbol") != symbol or meta.get("exchangeTimezoneName") != "America/New_York":
+            raise ValueError("DXY symbol/timezone mismatch")
+        pairs = zip(record["timestamp"], record["indicators"]["quote"][0]["close"])
+        valid = []
+        for t, c in pairs:
+            day = datetime.fromtimestamp(t, NY).date()
+            if day > end or c is None:
+                continue
+            value = number(c)
+            if value > 0:
+                valid.append((day, value))
+        if not valid:
+            raise ValueError("no completed DXY session")
+        day, value = max(valid)
+        out.update(status="reported", observation_date=day.isoformat(), value=float(value),
+                   retrieved_at=datetime.now(UTC).isoformat())
+    except (OSError, ValueError, KeyError, TypeError, IndexError, InvalidOperation) as exc:
+        out.update(status="missing", reason=f"{type(exc).__name__}: {exc}"[:250])
+    return out
+
+
 def batch(started):
     with ThreadPoolExecutor(max_workers=6) as pool:
+        dxy_future = pool.submit(collect_dxy, started)
         rows = list(pool.map(lambda symbol: collect(symbol, started), (*ETF, "BTC")))
+        dxy = dxy_future.result()
     return {"schema": "glt-v2.2-pressure-v1", "started_at": started.isoformat(),
             "finished_at": datetime.now(UTC).isoformat(), "calendar_source": CALENDAR,
             "is_actual_fund_flow": False, "complete_count_at_collection": sum(r["status"] == "complete" for r in rows),
             "auxiliary_note": "Historical percentile, seven-window trend and AUM/market-cap turnover speed not yet verified.",
-            "observations": rows}
+            "market_references": {"DXY": dxy}, "observations": rows}
 
 
 def main():

@@ -12,6 +12,7 @@ on:
       - 'glt-global-liquidity-transmission/engineering/v0.2.0/src/fund_flows.py'
       - 'glt-global-liquidity-transmission/engineering/v0.2.0/src/pressure_evidence.py'
       - 'glt-global-liquidity-transmission/engineering/v0.2.0/src/report_packet.py'
+      - 'glt-global-liquidity-transmission/engineering/v0.2.0/src/packet_receipt.py'
 
 permissions:
   contents: write
@@ -155,6 +156,19 @@ jobs:
             git commit -m "data(GLT): refresh FRED evidence only [skip ci]"
             git pull --rebase origin main
             git push origin HEAD:main
+            # Verify the exact remote ref before recording an availability bound.
+            sha="$(git rev-parse HEAD)"
+            remote="$(git ls-remote origin refs/heads/main | cut -f1)"
+            if test "$remote" = "$sha"; then
+              base=glt-global-liquidity-transmission
+              python "$base/engineering/v0.2.0/src/packet_receipt.py" --receipt "$base/data/feeds/report_packet_receipts.json" --packet "$base/data/feeds/report_packet_latest.json" --sha "$sha" --run-id "$GITHUB_RUN_ID"
+              git add "$base/data/feeds/report_packet_receipts.json"
+              git commit -m "data(GLT): verify published evidence packet [skip ci]"
+              git pull --rebase origin main
+              git push origin HEAD:main
+            else
+              echo "::warning::Remote ref changed; no new publication receipt claimed"
+            fi
           fi
       - name: Upload raw evidence for audit
         if: always() && steps.backup.outputs.collect == 'true'

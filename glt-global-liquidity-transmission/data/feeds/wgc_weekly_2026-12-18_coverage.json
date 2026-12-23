@@ -1,0 +1,17 @@
+{
+  "schema": "glt-wgc-verified-coverage-v1",
+  "publisher": "World Gold Council",
+  "release_date": "2026-12-21",
+  "observation_date": "2026-12-18",
+  "source_url": "https://www.gold.org/download/file/21490/WMM_21_Dec_2026_Twice_the_fun.pdf#page=16",
+  "source_page": 16,
+  "published_pdf_first_available_at": null,
+  "verified_at_taipei": "2026-12-22T12:08:00+08:00",
+  "scope": "WGC global physically backed gold ETF weekly flow estimate, partial coverage; verified in existing GLT operations ledger",
+  "net_flow_usd_millions": 535.9,
+  "complete_funds": 82,
+  "total_funds": 204,
+  "complete_funds_pct_as_reported": 40,
+  "complete_aum_pct_as_reported": 74.3,
+  "verification_method": "Prior independent visual verification recorded in existing operations ledger; source release first-available time unknown. Not full sample, no cross-sample acceleration."
+}

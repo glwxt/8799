@@ -38,13 +38,13 @@ def build(folder, generated_at=None):
             else:
                 if d.get("schema") != "glt-v2.2-pressure-v1":
                     raise ValueError("unrecognized pressure schema")
-                rows = [pick(v, "asset window source_scope volume_basis source_published_at window_start window_end last_session_close required_bar_count source_url retrieved_at status buy_pressure_usd sell_pressure_usd net_pressure_usd turnover_notional_usd second_proxy_usd second_proxy_missing_reason proxy_sign_conflict historical_percentile trend_7 turnover_speed missing_reason error") for v in d["observations"]]
-                result["data"][key] = dict(pick(d, "schema started_at finished_at complete_count_at_collection is_actual_fund_flow calendar_source"), observations=rows)
+                rows = [pick(v, "asset window source_scope volume_basis source_published_at window_start window_end last_session_close required_bar_count source_url retrieved_at status buy_pressure_usd sell_pressure_usd net_pressure_usd turnover_notional_usd second_proxy_usd second_proxy_missing_reason proxy_sign_conflict historical_percentile trend_7 turnover_speed missing_reason reason missing_dates error primary_failure fallback_source_url fallback_failure last_close") for v in d["observations"]]
+                result["data"][key] = dict(pick(d, "schema started_at finished_at complete_count_at_collection is_actual_fund_flow calendar_source market_references"), observations=rows)
         except (OSError, ValueError, TypeError, KeyError, AttributeError) as e:
             result["errors"][key] = f"{type(e).__name__}: {e}"
     # These are dated, previously verified public reference extracts, not current data.
     result["dated_references"] = {}
-    for filename in ("ici_etf_release_2026-12-15.json", "wgc_weekly_2026-12-11_coverage.json"):
+    for filename in sorted({p.name for p in folder.glob("ici_etf_release_*.json")} | {p.name for p in folder.glob("wgc_weekly_*_coverage.json")}):
         try:
             result["dated_references"][filename] = json.loads((folder / filename).read_text(encoding="utf-8"))
         except (OSError, ValueError) as e:
