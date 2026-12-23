@@ -64,3 +64,27 @@ class PressureEvidenceTest(unittest.TestCase):
         out=p.pressure("USO",[day],date(2026,12,17),{day:p.bar(5,5,5,5,2)})
         self.assertEqual(out["net_pressure_usd"],0)
         self.assertEqual(out["flat_range_dates"],["2026-12-18"])
+
+    def test_dxy_does_not_regress_or_replace_with_missing(self):
+        now=datetime.fromisoformat("2026-12-23T17:15:00+00:00")
+        good={"indicator":"dxy","symbol":"DX-Y.NYB","status":"reported","unit":"index points",
+              "source_url":"https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB",
+              "observation_date":"2026-12-22","value":106.169,"retrieved_at":"2026-12-23T02:40:42+00:00"}
+        old=dict(good,observation_date="2026-12-21",value=106.16,retrieved_at="2026-12-23T17:13:16+00:00")
+        result=p.select_dxy(old,[good],now)
+        self.assertEqual(result["observation_date"],"2026-12-22")
+        self.assertEqual(result["retrieved_at"],good["retrieved_at"])
+        self.assertEqual(result["selection_status"],"carried_forward")
+        self.assertEqual(p.select_dxy({"status":"missing"},[good],now)["value"],106.169)
+        self.assertEqual(p.select_dxy(good,[old],now)["selection_status"],"newly_retrieved")
+
+    def test_dxy_rejects_future_wrong_symbol_zero_and_naive_time(self):
+        now=datetime.fromisoformat("2026-12-23T17:15:00+00:00")
+        good={"indicator":"dxy","symbol":"DX-Y.NYB","status":"reported","unit":"index points",
+              "source_url":"https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB",
+              "observation_date":"2026-12-22","value":106.169,"retrieved_at":"2026-12-23T02:40:42+00:00"}
+        for bad in (dict(good,observation_date="2026-12-23"),dict(good,symbol="UUP"),
+                    dict(good,value=0),dict(good,retrieved_at="2026-12-23T17:16:00+00:00"),
+                    dict(good,retrieved_at="2026-12-23T02:40:42")):
+            self.assertEqual(p.select_dxy(bad,[good],now)["value"],good["value"])
+            self.assertEqual(p.select_dxy(bad,[],now)["selection_status"],"missing")

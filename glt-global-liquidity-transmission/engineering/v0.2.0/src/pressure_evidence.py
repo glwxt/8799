@@ -266,6 +266,63 @@ def collect_dxy(started):
     return out
 
 
+def select_dxy(current, candidates, now):
+    """Retain the newest verified observation, not the newest retrieval attempt."""
+    end = now.astimezone(NY)
+    end = end.date() if end.hour >= 18 else end.date() - timedelta(days=1)
+
+    def key(row):
+        try:
+            if (row.get("indicator") != "dxy" or row.get("symbol") != "DX-Y.NYB"
+                    or row.get("status") != "reported" or row.get("unit") != "index points"
+                    or not row.get("source_url") or number(row["value"]) <= 0):
+                return None
+            day = date.fromisoformat(row["observation_date"])
+            retrieved = datetime.fromisoformat(row["retrieved_at"])
+            if retrieved.utcoffset() is None or retrieved > now or day > end:
+                return None
+            if row.get("evidence_available_by_utc"):
+                available = datetime.fromisoformat(row["evidence_available_by_utc"])
+                if available.utcoffset() is None or available > now or available < retrieved:
+                    return None
+            return day, retrieved
+        except (ValueError, KeyError, TypeError, AttributeError, InvalidOperation):
+            return None
+
+    valid = [(key(r), i, r) for i,r in enumerate([*candidates, current]) if isinstance(r,dict)]
+    valid = [(k,i,r) for k,i,r in valid if k is not None]
+    if not valid:
+        return {**{k:current.get(k) for k in ("indicator","symbol","source_url","scope","unit")},
+                "status":"missing", "selection_status":"missing",
+                "selection_reason":"No dated, valid DXY quote"}
+    _, _, best = max(valid, key=lambda item: (item[0],item[1]))
+    if best is current:
+        return dict(best, selection_status="newly_retrieved")
+    retained = {k:v for k,v in best.items() if k not in {"selection_status","selection_reason"}}
+    retained.update(selection_status="carried_forward",
+                    selection_reason="Latest retrieval missing or returned an older observation; retain original date and retrieval time")
+    return retained
+
+
+def dxy_history(output):
+    """Use previous raw file and independently pinned dated fallback evidence."""
+    candidates = []
+    try:
+        previous = json.loads(output.read_text(encoding="utf-8"))
+        candidates.append(previous.get("market_references", {}).get("DXY"))
+    except (OSError, ValueError, TypeError, AttributeError):
+        pass
+    for path in sorted(output.parent.glob("dxy_verified_*.json")):
+        try:
+            seed = json.loads(path.read_text(encoding="utf-8"))
+            if seed.get("schema") == "glt-dxy-verified-observation-v1" and seed.get("packet_commit_sha") and seed.get("available_by_utc"):
+                candidates.append(dict(seed["observation"], evidence_packet_sha=seed["packet_commit_sha"],
+                                       evidence_available_by_utc=seed["available_by_utc"]))
+        except (OSError, ValueError, TypeError, KeyError, AttributeError):
+            continue
+    return candidates
+
+
 def batch(started):
     with ThreadPoolExecutor(max_workers=6) as pool:
         dxy_future = pool.submit(collect_dxy, started)
@@ -282,7 +339,11 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--output", required=True, type=Path)
     args = p.parse_args()
+    candidates = dxy_history(args.output)
     result = batch(datetime.now(UTC))
+    attempt = result["market_references"]["DXY"]
+    result["market_references"]["DXY_latest_attempt"] = attempt
+    result["market_references"]["DXY"] = select_dxy(attempt, candidates, datetime.now(UTC))
     target = args.output.with_suffix(".json.tmp")
     target.write_text(json.dumps(result, ensure_ascii=False, allow_nan=False, indent=2) + "\n", encoding="utf-8")
     target.replace(args.output)

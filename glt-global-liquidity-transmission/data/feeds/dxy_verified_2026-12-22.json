@@ -1,0 +1,17 @@
+{
+  "schema": "glt-dxy-verified-observation-v1",
+  "observation": {
+    "indicator": "dxy",
+    "symbol": "DX-Y.NYB",
+    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?period1=1797051600&period2=1798002000&interval=1d&includePrePost=false&events=div%2Csplits",
+    "scope": "Yahoo Finance US Dollar Index historical quote (not UUP)",
+    "unit": "index points",
+    "status": "reported",
+    "observation_date": "2026-12-22",
+    "value": 106.16899871826172,
+    "retrieved_at": "2026-12-23T02:40:42.900434+00:00"
+  },
+  "packet_commit_sha": "1ecd6070f2064b451db430f93250ec0a9d2c99d0",
+  "available_by_utc": "2026-12-23T02:40:45.180578+00:00",
+  "note": "Historical verified observation of the Yahoo Finance DX-Y.NYB series; not an independently verified ICE official settlement, not a current value."
+}
