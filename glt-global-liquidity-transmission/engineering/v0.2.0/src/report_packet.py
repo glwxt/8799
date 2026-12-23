@@ -5,6 +5,7 @@ import json
 from datetime import datetime, timezone
 from pathlib import Path
 from flow_windows import build_windows
+from market_benchmarks import select_benchmarks
 
 SCHEMA = "glt-v2.2-report-evidence-v1"
 SOURCES = {
@@ -12,6 +13,7 @@ SOURCES = {
     "official": "official_latest.json",
     "flows": "l4_scheduled_latest.json",
     "pressure": "pressure_latest.json",
+    "benchmarks": "market_benchmarks_latest.json",
 }
 def pick(row, fields):
     return {k: row[k] for k in fields.split() if k in row}
@@ -60,6 +62,10 @@ def build(folder, generated_at=None):
                 rows = [pick(v, "indicator market observation_date period_start frequency value reported_subtotal unit scope source_url retrieved_at status reported_funds expected_funds published_at source_page complete_funds total_funds complete_funds_pct_as_reported complete_aum_pct_as_reported pdf_first_verified_at reported_complete_funds_pct gross_inflow gross_outflow purchases sales fund_ids sha256 coverage_key channel_count channels query_date request_bld proxy_method previous_observation_date current_shares previous_shares net_share_change nav nav_date nav_source_url nav_sha256 previous_share_source_url previous_share_sha256") for v in d["observations"]]
                 result["data"][key] = dict(pick(d, "schema started_at errors wgc_recent_verified_versions"), observations=rows)
                 flow_history = d.get("history_observations", [])
+            elif key == "benchmarks":
+                if d.get("schema") != "glt-asia-index-benchmarks-v1":
+                    raise ValueError("unrecognized market benchmark schema")
+                result["data"][key] = d
             else:
                 if d.get("schema") != "glt-v2.2-pressure-v1":
                     raise ValueError("unrecognized pressure schema")
@@ -70,7 +76,7 @@ def build(folder, generated_at=None):
     result["last_complete_pressure"] = complete_history(folder, result["data"].get("pressure", {}).get("observations", []))
     # These are dated, previously verified public reference extracts, not current data.
     result["dated_references"] = {}
-    for filename in sorted({p.name for p in folder.glob("ici_etf_release_*.json")} | {p.name for p in folder.glob("wgc_weekly_*_coverage.json")}):
+    for filename in sorted({p.name for p in folder.glob("ici_etf_release_*.json")} | {p.name for p in folder.glob("wgc_weekly_*_coverage.json")} | {p.name for p in folder.glob("asia_index_closes_*.json")}):
         try:
             result["dated_references"][filename] = json.loads((folder / filename).read_text(encoding="utf-8"))
         except (OSError, ValueError) as e:
@@ -80,6 +86,10 @@ def build(folder, generated_at=None):
     except (ValueError, KeyError, TypeError, AttributeError, ArithmeticError) as error:
         # A derived auxiliary module must not block the original data packet.
         result["errors"]["flow_windows"] = f"{type(error).__name__}: {error}"
+    try:
+        result["selected_market_benchmarks"] = select_benchmarks(result["data"].get("benchmarks", {}), result["dated_references"], result["generated_at"])
+    except (ValueError, KeyError, TypeError, AttributeError, ArithmeticError) as error:
+        result["errors"]["benchmark_selection"] = f"{type(error).__name__}: {error}"
     return result
 
 def main():
