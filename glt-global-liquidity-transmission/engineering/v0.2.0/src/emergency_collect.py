@@ -66,12 +66,22 @@ def collect(source_root,base_sha,output,limit=180,started=None):
         packed=run(["src/report_packet.py","--feeds",str(feeds),"--output",str(packet_out)],eng,45,env)
         if packed.get("exit_code")!=0 or not packet_out.is_file():raise RuntimeError(f"Could not build packet: {packed}")
         packet=json.loads(packet_out.read_text())
+        # Collector exit code measures execution, not individual data availability.
+        # Preserve both process and source-level failures in the sidecar.
+        source_errors={k: v for k,v in results.items() if not v.get("new_output") or v.get("exit_code",0)!=0 or v.get("publish",{}).get("exit_code",0)!=0}
+        for category, group in packet.get("data",{}).items():
+            if isinstance(group,dict) and group.get("errors"):
+                source_errors[category+"_data"]=group["errors"]
+            if category in {"pressure","benchmarks"} and isinstance(group,dict):
+                missing=[{"asset":row.get("asset"),"market":row.get("market"),"status":row.get("status"),"reason":row.get("reason") or row.get("missing_reason") or row.get("error")} for row in group.get("observations",[]) if row.get("status") not in {"complete","reported"}]
+                if missing:source_errors[category+"_observations"]=missing
+        if packet.get("errors"):source_errors["packet"]=packet["errors"]
         complete=now()
         evidence={"schema":"glt-v2.3-emergency-packet-v1","local_date":local.isoformat(),
                   "started_at_utc":started.isoformat(),"completed_at_utc":complete.isoformat(),
                   "cutoff_utc":cutoff.isoformat(),"base_commit_sha":base_sha,
                   "late_candidate":complete>cutoff,"source_results":results,
-                  "source_errors":{k: v for k,v in results.items() if not v.get("new_output") or v.get("exit_code",0)!=0 or v.get("publish",{}).get("exit_code",0)!=0},
+                  "source_errors":source_errors,
                   "packet":packet}
         output.parent.mkdir(parents=True,exist_ok=True)
         with output.open("x",encoding="utf-8") as f:json.dump(evidence,f,ensure_ascii=False,indent=2,allow_nan=False);f.write("\n")
