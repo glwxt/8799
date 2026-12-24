@@ -2,6 +2,7 @@
 from datetime import date, datetime, timedelta
 from decimal import Decimal, InvalidOperation
 from pressure_evidence import session_close, NY
+from asia_flows import sessions_before as asia_sessions, CALENDAR_SOURCES, CLOSED, TAIPEI, COVERAGE
 
 SCHEMA = "glt-v2.3-actual-flow-windows-v1"
 
@@ -231,11 +232,11 @@ def ici_windows(rows, references, history):
     return out
 
 
-def asian_daily_windows(latest_rows, history):
-    """Use only contiguous observed weekdays. A holiday needs independent calendar proof;
-    otherwise do not manufacture a complete 5/20-session window across a missing weekday."""
+def asian_daily_windows(latest_rows, history, generated_at=None):
+    """Only contiguous candidate sessions, excluding explicitly verified full-day closures.
+    An unlisted missing weekday is still missing, never zero or an assumed holiday."""
     out=[]
-    for market in ("Hong Kong","South Korea","Mainland China"):
+    for market in ("Hong Kong","South Korea","Mainland China","Taiwan"):
         current=[r for r in latest_rows if r.get("market")==market and complete(r) and r.get("coverage_key")]
         if not current:
             continue
@@ -251,35 +252,113 @@ def asian_daily_windows(latest_rows, history):
                 and r.get("scope")==row.get("scope") and r.get("unit")==row.get("unit")
                 and r.get("sha256") and r.get("retrieved_at")):
                 accepted[d]=r
-        def workdays(n):
-            days=[]; d=end
-            while len(days)<n:
-                if d.weekday()<5: days.append(d)
-                d-=timedelta(days=1)
-            return list(reversed(days))
+        def workdays(n, last=end):
+            return asia_sessions(market,last,n)
+        expected=end
+        if generated_at:
+            try:
+                now=datetime.fromisoformat(generated_at.replace("Z","+00:00"))
+                if now.utcoffset() is not None:
+                    expected=asia_sessions(market,now.astimezone(TAIPEI).date()-timedelta(days=1),1)[0]
+            except (ValueError,TypeError,AttributeError):
+                pass
         def window(days):
             records=[accepted.get(d) for d in days]
             ok=all(records)
             base=dict(row)
             for name in ("purchases","sales","gross_inflow","gross_outflow","reported_subtotal"):
                 base.pop(name,None)
-            base["value"]=float(sum((decimal(r["value"]) for r in records),Decimal(0))) if ok else None
+            base["value"]=sum((decimal(r["value"]) for r in records),Decimal(0)) if ok else None
             base["status"]=("estimated" if market=="Mainland China" else "reported") if ok else "missing"
             if ok and all(decimal(r.get("purchases")) is not None and decimal(r.get("sales")) is not None for r in records):
-                base["purchases"]=float(sum(decimal(r["purchases"]) for r in records))
-                base["sales"]=float(sum(decimal(r["sales"]) for r in records))
-            item=single(base,f"{len(days)} weekday sessions (gaps not filled)",days[0],days[-1])
+                base["purchases"]=sum(decimal(r["purchases"]) for r in records)
+                base["sales"]=sum(decimal(r["sales"]) for r in records)
+            item=single(base,f"{len(days)} dated trading sessions (gaps not filled)",days[0],days[-1])
             item.update(period_count=len(days),reported_periods=sum(r is not None for r in records),
                         source_vintage=row["coverage_key"], window_role="latest_observed",
-                        missing_dates=[d.isoformat() for d,r in zip(days,records) if r is None])
+                        missing_dates=[d.isoformat() for d,r in zip(days,records) if r is None],
+                        calendar_source=CALENDAR_SOURCES[market],
+                        calendar_note="Known exchange closures excluded; unverified missing weekdays remain missing",
+                        excluded_confirmed_closures=sorted(d for d in CLOSED[market] if days[0].isoformat()<=d<=days[-1].isoformat()),
+                        expected_latest_session=expected.isoformat(),
+                        evidence=[{"date":d.isoformat(),"sha256":r["sha256"],"retrieved_at":r["retrieved_at"],
+                                   "source_url":r.get("source_url")} for d,r in zip(days,records) if r])
+            if market=="Taiwan":
+                dealers=[r for r in records if r and r.get("foreign_dealer_status")=="reported"
+                         and decimal(r.get("foreign_dealer_net")) is not None]
+                item["foreign_dealer_reported_periods"]=len(dealers)
+                item["foreign_dealer_net"]=float(sum(decimal(r["foreign_dealer_net"]) for r in dealers)) if ok and len(dealers)==len(days) else None
+                item["foreign_including_dealers_net"]=item["net_flow"]+item["foreign_dealer_net"] if item["foreign_dealer_net"] is not None else None
             if market=="Mainland China":
                 item["is_estimated_proxy"]=True
                 item["proxy_method"]=row.get("proxy_method")
             if not ok: item["reason"]="Missing weekday observation; holiday/disclosure not independently established"
             return item
         for n in (1,5,20):
-            dates=workdays(2*n)
-            item=window(dates[n:]); speed_pair(item,window(dates[:n])); out.append(item)
+            dates=workdays(2*n,expected)
+            item=window(dates[n:]); speed_pair(item,window(dates[:n]))
+            item["window_role"]="latest_expected"
+            out.append(item)
+            if expected>end:
+                dates=workdays(2*n,end)
+                older=window(dates[n:])
+                if older["status"]=="complete":
+                    older["window_role"]="historical_complete"
+                    speed_pair(older,window(dates[:n]))
+                    out.append(older)
+    return out
+
+def japan_windows(current,history):
+    if not current:
+        return []
+    row=max(current,key=lambda r:r.get("observation_date",""))
+    end=iso(row.get("observation_date"))
+    start=iso(row.get("period_start"))
+    if start is None or end is None or start>end:
+        return []
+    indexed={}
+    for r in [*history,*current]:
+        a,b=iso(r.get("period_start")),iso(r.get("observation_date"))
+        if (r.get("market")=="Japan" and a and b and a<=b<=end and (b-a).days<=6
+                and a.isocalendar()[:2]==b.isocalendar()[:2] and complete(r)
+                and r.get("unit")==row.get("unit") and r.get("scope")==row.get("scope")
+                and r.get("sha256") and r.get("retrieved_at")):
+            indexed[b-timedelta(days=b.weekday())]=r
+    this_week=end-timedelta(days=end.weekday())
+    native=single(row,"1 JPX disclosed reporting week",start,end)
+    native["source_vintage"]="JPX_TOKYO_NAGOYA_FOREIGN_V1"
+    previous=indexed.get(this_week-timedelta(days=7))
+    if previous:
+        prev=single(previous,"1 prior JPX disclosed reporting week",iso(previous["period_start"]),iso(previous["observation_date"]))
+        prev["source_vintage"]=native["source_vintage"]
+        speed_pair(native,prev)
+    out=[native]
+    def aggregate(weeks):
+        records=[indexed.get(d) for d in weeks]
+        ok=all(records)
+        base=dict(row)
+        for key in ("purchases","sales","gross_inflow","gross_outflow","reported_subtotal"):
+            base.pop(key,None)
+        if ok:
+            base["value"]=sum(decimal(r["value"]) for r in records)
+            base["status"]="reported"
+            if all(decimal(r.get("purchases")) is not None and decimal(r.get("sales")) is not None for r in records):
+                base["purchases"]=sum(decimal(r["purchases"]) for r in records)
+                base["sales"]=sum(decimal(r["sales"]) for r in records)
+            a,b=iso(records[0]["period_start"]),iso(records[-1]["observation_date"])
+        else:
+            base["value"]=None
+            base["status"]="missing"
+            a,b=weeks[0],weeks[-1]+timedelta(days=4)
+        r=single(base,"4 JPX disclosed reporting weeks",a,b)
+        r.update(source_vintage="JPX_TOKYO_NAGOYA_FOREIGN_V1",period_count=4,
+            reported_periods=sum(x is not None for x in records),missing_dates=[d.isoformat() for d,x in zip(weeks,records) if x is None],
+            evidence=[{"start":x["period_start"],"end":x["observation_date"],"sha256":x["sha256"],
+                       "retrieved_at":x["retrieved_at"],"source_url":x.get("source_url")} for x in records if x])
+        if not ok: r["reason"]="One or more official reporting weeks missing; gaps are not zero"
+        return r
+    weeks=[this_week-timedelta(days=7*i) for i in reversed(range(8))]
+    four=aggregate(weeks[4:]); speed_pair(four,aggregate(weeks[:4])); out.append(four)
     return out
 
 def build_windows(data, references, generated_at, history=None):
@@ -294,11 +373,8 @@ def build_windows(data, references, generated_at, history=None):
     if tw and (end:=iso(tw.get("observation_date"))):
         observations.append(single(dict(tw,indicator="asia_equity_flow",market="Taiwan",status="reported"),"1 TWSE trading day",end,end))
     japan=[r for r in rows if r.get("indicator")=="asia_equity_flow" and r.get("market")=="Japan"]
-    for row in japan:
-        start,end=iso(row.get("period_start")),iso(row.get("observation_date"))
-        if start is not None and end is not None and start<=end:
-            observations.append(single(row,"JPX dated reporting period",start,end))
-    observations.extend(asian_daily_windows(rows, history))
+    observations.extend(japan_windows(japan,history))
+    observations.extend(asian_daily_windows(rows, history,generated_at))
     gold=[r for r in rows if r.get("indicator")=="gold_flow"]
     for ref in references.values():
         if ref.get("schema")=="glt-wgc-verified-coverage-v1":

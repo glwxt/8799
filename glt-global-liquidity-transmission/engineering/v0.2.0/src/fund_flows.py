@@ -6,14 +6,14 @@ import json
 import re
 import subprocess
 from io import BytesIO
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 from decimal import Decimal
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urljoin
 from urllib.request import Request, urlopen
-from asia_flows import collect_asia
+from asia_flows import collect_asia, COVERAGE, SCOPES, HISTORY_DAYS, valid_history
 
 BTC = "https://farside.co.uk/bitcoin-etf-flow-all-data/"
 ICI = "https://www.ici.org/research/stats/etf_flows"
@@ -267,7 +267,7 @@ def jpx_workbook(raw, start, end):
     raise ValueError("JPX Tokyo and Nagoya value row not found")
 
 
-def collect_jpx(started_at, raw_dir):
+def collect_jpx(started_at, raw_dir, prior_history=(), history_out=None, errors_out=None):
     from zipfile import BadZipFile
 
     index = download(JPX)
@@ -284,14 +284,52 @@ def collect_jpx(started_at, raw_dir):
                 candidates.append((end, start, href))
     if not candidates:
         raise ValueError("No dated JPX weekly workbook link")
-    end, start, href = max(candidates)
-    url = urljoin(JPX, href)
-    raw = download(url)
-    (raw_dir / "jpx.xlsx").write_bytes(raw)
+    def collect(candidate):
+        end,start,href=candidate
+        url=urljoin(JPX,href)
+        raw=download(url)
+        (raw_dir / ("jpx_"+end.isoformat()+".xlsx")).write_bytes(raw)
+        return url,raw,jpx_workbook(raw,start,end)
+    if history_out is None:
+        try:
+            return collect(max(candidates))
+        except BadZipFile as error:
+            raise ValueError("Invalid JPX workbook") from error
+    # Each workbook is a distinct weekly official vintage. Keep exact period and per-file hash.
+    previous={r.get("observation_date"):r for r in prior_history if valid_jpx_history(r,today)}
+    latest=max(candidates)
+    # Always re-read latest listed period; recover missing visible weekly reports with a bounded effort.
+    wanted=[latest]+[c for c in sorted(set(candidates),reverse=True) if c!=latest and c[0].isoformat() not in previous][:7]
+    newest=None
+    for candidate in wanted:
+        try:
+            url, raw, row = collect(candidate)
+            if row["status"]!="reported":
+                raise ValueError("foreign investor categories incomplete")
+            row=dict(row,source_url=url,sha256=hashlib.sha256(raw).hexdigest(),retrieved_at=datetime.now(timezone.utc).isoformat(),
+                     coverage_key="JPX_TOKYO_NAGOYA_FOREIGN_V1")
+            previous[row["observation_date"]]=row
+            if candidate==latest: newest=(url,raw,row)
+        except (OSError,ValueError,KeyError,TypeError,StopIteration,BadZipFile,ImportError) as exc:
+            if errors_out is not None: errors_out.append(f"{candidate[0]}: {type(exc).__name__}: {exc}")
+    history_out.extend(sorted(previous.values(),key=lambda r:r["observation_date"]))
+    if newest is None:
+        raise ValueError("latest listed JPX workbook did not yield a complete observation")
+    return newest
+
+def valid_jpx_history(row,today):
     try:
-        return url, raw, jpx_workbook(raw, start, end)
-    except BadZipFile as error:
-        raise ValueError("Invalid JPX workbook") from error
+        start=date.fromisoformat(row["period_start"])
+        end=date.fromisoformat(row["observation_date"])
+        t=datetime.fromisoformat(row["retrieved_at"].replace("Z","+00:00"))
+        return (row.get("indicator")=="asia_equity_flow" and row.get("market")=="Japan"
+            and row.get("status")=="reported" and row.get("unit")=="JPY"
+            and row.get("scope")=="JPX Tokyo and Nagoya markets aggregate, foreign institutions and individuals"
+            and today-timedelta(days=HISTORY_DAYS)<=start<=end<=today and (end-start).days<=6
+            and t.utcoffset() is not None and re.fullmatch(r"[0-9a-f]{64}",row.get("sha256",""))
+            and bool(row.get("source_url")) and all(type(row[k]) is int for k in ("value","sales","purchases"))
+            and min(row["sales"],row["purchases"])>=0 and row["purchases"]-row["sales"]==row["value"])
+    except (ValueError,KeyError,TypeError,AttributeError): return False
 
 
 def gold_pdf_observation(pdf, started_at, published_at):
@@ -474,6 +512,13 @@ def main():
     observations, errors = [], {}
     history, bitcoin_history = [], []
     previous = previous_wgc_rows(args.output)
+    try:
+        old=json.loads(args.output.read_text(encoding="utf-8"))
+        prior_history=[*old.get("history_observations",[]),*old.get("observations",[])]
+    except (OSError,ValueError,TypeError,AttributeError):
+        prior_history=[]
+    jpx_history=[]
+    jpx_errors=[]
     attempts = {}
     if not args.ici_only:
         try:
@@ -506,7 +551,10 @@ def main():
         errors["ici"] = "; ".join(f"{url}: {why}" for url, why in attempts.items())
     for name, collect in (() if args.ici_only else (("jpx", collect_jpx), ("wgc", collect_wgc))):
         try:
-            url, raw, observation = collect(start, args.raw_dir)
+            if name=="jpx":
+                url,raw,observation=collect(start,args.raw_dir,prior_history,jpx_history,jpx_errors)
+            else:
+                url,raw,observation=collect(start,args.raw_dir)
             verified_at = datetime.now(timezone.utc)
             metadata = wgc_vintage_metadata(observation, raw, verified_at, previous) if name == "wgc" else {}
             row = dict(observation, source_url=url, sha256=hashlib.sha256(raw).hexdigest(),
@@ -522,10 +570,29 @@ def main():
                 subprocess.SubprocessError) as error:
             errors[name] = f"{type(error).__name__}: {error}"
     if not args.ici_only:
+        # JPX early failure (e.g. index unavailable) must not erase the prior verified weekly library.
+        local_date=start.astimezone(ZoneInfo("Asia/Tokyo")).date()
+        jpx_by_day={r["observation_date"]:dict(r,coverage_key="JPX_TOKYO_NAGOYA_FOREIGN_V1")
+                    for r in prior_history if valid_jpx_history(r,local_date)}
+        for r in jpx_history:
+            jpx_by_day[r["observation_date"]]=dict(r,coverage_key="JPX_TOKYO_NAGOYA_FOREIGN_V1")
+        if jpx_by_day:
+            latest=max(jpx_by_day.values(),key=lambda r:r["observation_date"])
+            live=next((r for r in observations if r.get("market")=="Japan"),None)
+            if live is None or live.get("observation_date","")<latest["observation_date"]:
+                observations=[r for r in observations if r.get("market")!="Japan"]
+                observations.append(dict(latest,selection_status="carried_forward"))
+            history.extend(sorted(jpx_by_day.values(),key=lambda r:r["observation_date"]))
+        if jpx_errors:
+            errors["jpx_history"]="; ".join(jpx_errors)
+        # Seed Taiwan using the independently fetched same-scope official record already written in
+        # this workflow, saving a redundant request for previous sessions.
         try:
-            prior_history = json.loads(args.output.read_text(encoding="utf-8")).get("history_observations", [])
-        except (OSError, ValueError, TypeError, AttributeError):
-            prior_history = []
+            tw=json.loads((args.output.parent/"official_latest.json").read_text(encoding="utf-8"))["observations"]["TWSE_FOREIGN_NET"]
+            prior_history.append(dict(tw,indicator="asia_equity_flow",market="Taiwan",frequency="daily",
+                           status="reported",coverage_key=COVERAGE["Taiwan"]))
+        except (OSError,ValueError,TypeError,KeyError,AttributeError):
+            pass
         asia, asia_history, asia_errors = collect_asia(start, args.raw_dir, prior_history)
         observations.extend(asia)
         history.extend(asia_history)
