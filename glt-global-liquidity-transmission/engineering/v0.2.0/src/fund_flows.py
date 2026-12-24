@@ -337,7 +337,7 @@ def parse_wgc_ocr(ocr, started_at, published_at, page):
     # sign contradicts the label and is rejected; unsigned magnitude is permitted
     # only with the same net/gross reconciliation below.
     if outflow[1].startswith("+"):
-        raise ValueError("WGC Negative Demand has contradictory positive sign")
+        raise ValueError("WGC reported total failed gross-flow reconciliation: Negative Demand has contradictory positive sign")
     gross_out = -abs(amount(re.sub(r"^[−–~]", "-", outflow[1])))
     reconciled = gross_in + gross_out
     if (gross_in < 0 or gross_out > 0 or abs(abs(reconciled) - abs(net)) > Decimal("0.2")
