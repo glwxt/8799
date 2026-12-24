@@ -88,3 +88,86 @@ class PressureEvidenceTest(unittest.TestCase):
                     dict(good,retrieved_at="2026-12-23T02:40:42")):
             self.assertEqual(p.select_dxy(bad,[good],now)["value"],good["value"])
             self.assertEqual(p.select_dxy(bad,[],now)["selection_status"],"missing")
+
+
+class HistoricalFallbackTest(unittest.TestCase):
+    def setUp(self):
+        self.now = datetime.fromisoformat("2026-12-24T02:00:00+00:00")
+        self.days = set(map(date.fromisoformat, ("2026-12-21","2026-12-22","2026-12-23")))
+        self.rows = [(d, "10", "11", "9", "10.2", "1,000") for d in sorted(self.days)]
+
+    def page(self, source="ChartExchange", rows=None, marker=None, event=""):
+        rows = self.rows if rows is None else rows
+        if source == "ChartExchange":
+            head = '<h2>UUP Historical Prices</h2><span>NYSE ETF</span><p>USD</p>'
+            marker = "At Close Dec 23, 2026 3:59:59 PM EST" if marker is None else marker
+            headers = ("Date ( EST )", "Open","High","Low","Close","Change","Volume","Change Since","Events")
+            values = [(str(d),o,h,l,c,"0.2%",v,"0%",event) for d,o,h,l,c,v in rows]
+        else:
+            head = '<h1>UUP Stock Price History</h1><span>NYSEARCA: UUP · Real-Time Price · USD</span><p>S&P Global Market Intelligence</p>'
+            marker = "Dec 23, 2026, 4:00 PM EST - Market closed" if marker is None else marker
+            headers = ("Date","Open","High","Low","Close","Adj. Close","Change","Volume")
+            values = [(d.strftime("%b %d, %Y"),o,h,l,c,"9.5","0.2%",v) for d,o,h,l,c,v in rows]
+        return head+"<p>"+marker+"</p><table><tr>"+"".join(f"<th>{h}</th>" for h in headers)+"</tr>"+"".join("<tr>"+"".join(f"<td>{v}</td>" for v in row)+"</tr>" for row in values)+"</table>"
+
+    def test_complete_chart_and_stockanalysis(self):
+        for source in p.HTML_SOURCES:
+            rows = p.parse_html_etf("UUP",source,self.page(source),self.days,self.now)
+            self.assertEqual(rows[max(self.days)][3], Decimal("10.2"))
+            self.assertEqual(rows[max(self.days)][4], Decimal("1000"))
+            self.assertEqual(len(p.check_html_overlap(rows,[rows],self.days)),2)
+
+    def test_no_intraday_or_stale_duplicate_or_missing(self):
+        for bad in (self.page(marker="Market Open Dec 23, 2026 2:00 PM EST"),
+                    self.page(marker="At Close Dec 22, 2026 3:59:59 PM EST"),
+                    self.page(rows=self.rows[:-1]), self.page(rows=self.rows+[self.rows[-1]]),
+                    self.page(event="Split 2:1"), self.page().replace("NYSE ETF","NASDAQ stock"),
+                    self.page().replace("Date ( EST )","Date ( UTC )")):
+            with self.assertRaises(ValueError):
+                p.parse_html_etf("UUP","ChartExchange",bad,self.days,self.now)
+        with self.assertRaises(ValueError):
+            p.parse_html_etf("UUP","StockAnalysis",self.page("StockAnalysis",marker="Dec 23, 2026, 1:00 PM EST - Market open"),self.days,self.now)
+        with self.assertRaises(ValueError):
+            p.parse_html_etf("UUP","ChartExchange",self.page(),self.days,datetime.fromisoformat("2026-12-23T20:00:00+00:00"))
+
+    def test_fractional_volume_and_split_adjusted_overlap_rejected(self):
+        bad = self.rows[:-1] + [(*self.rows[-1][:-1],"0.5")]
+        with self.assertRaises(ValueError):
+            p.parse_html_etf("UUP","ChartExchange",self.page(rows=bad),self.days,self.now)
+        rows = p.parse_html_etf("UUP","StockAnalysis",self.page("StockAnalysis"),self.days,self.now)
+        badrefs={day:p.bar(20,22,18,20.4,500) for day in self.days}
+        with self.assertRaises(ValueError):
+            p.check_html_overlap(rows,[badrefs],self.days)
+        with self.assertRaises(ValueError):
+            p.check_html_overlap(rows,[{max(self.days):rows[max(self.days)]}],self.days)
+
+    def test_whole_window_fallback_not_spliced(self):
+        days, prior, _ = p.etf_days("UUP",self.now)
+        required=set(days+[prior])
+        self.rows=[(d,"10","11","9","10.2","1000") for d in sorted(required)]
+        previous = {"data":{"tradesTable":{"rows":[{"date":d.strftime("%m/%d/%Y"),"open":o,"high":h,"low":l,"close":c,"volume":v} for d,o,h,l,c,v in self.rows[:-1]]}}}
+        with patch.object(p,"get_json",side_effect=[previous,ValueError("lagged")]), patch.object(p,"get_html",return_value=(self.page(),"digest")):
+            out=p.collect("UUP",self.now)
+        self.assertEqual(out["status"],"complete")
+        self.assertEqual(out["window_end"],"2026-12-23")
+        self.assertIn("ChartExchange",out["source_scope"])
+        self.assertEqual(len(out["fallback_bars"]),len(required))
+        with patch.object(p,"get_json",side_effect=[previous,ValueError("lagged")]), patch.object(p,"get_html",return_value=(self.page(rows=self.rows[:-1]),"digest")):
+            out=p.collect("UUP",self.now)
+        self.assertEqual(out["status"],"missing")
+        self.assertEqual(len(out["html_fallback_attempts"]),2)
+
+
+    def test_two_alternate_sources_when_both_primary_unavailable(self):
+        days, prior, _ = p.etf_days("UUP",self.now)
+        required=set(days+[prior])
+        self.rows=[(d,"10","11","9","10.2","1000") for d in sorted(required)]
+        with patch.object(p,"get_json",side_effect=OSError("403")), patch.object(p,"get_html",side_effect=[(self.page(),"a"),(self.page("StockAnalysis"),"b")]):
+            out=p.collect("UUP",self.now)
+        self.assertEqual(out["status"],"complete")
+        self.assertEqual(out["fallback_verification_method"],"two complete HTML providers, including latest session")
+        self.assertEqual(out["fallback_page_sha256"],"a")
+        wrong=self.rows[:-1]+[(*self.rows[-1][:4],"11","1000")]
+        with patch.object(p,"get_json",side_effect=OSError("403")), patch.object(p,"get_html",side_effect=[(self.page(),"a"),(self.page("StockAnalysis",rows=wrong),"b")]):
+            out=p.collect("UUP",self.now)
+        self.assertEqual(out["status"],"missing")

@@ -4,8 +4,11 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, time, timedelta, timezone
 from decimal import Decimal, InvalidOperation
 import json
+import hashlib
+import re
+from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import quote, urlencode
+from urllib.parse import quote, urlencode, urlparse
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 
@@ -150,6 +153,196 @@ def parse_yahoo_etf(symbol, payload, required):
     return rows
 
 
+# Additional same-instrument, whole-window historical HTML sources.
+# A verified after-close label, exact identity, closing date, integer share volumes,
+# and overlap with an existing raw source are mandatory. Never stitch bars.
+HTML_SOURCES = ("ChartExchange", "StockAnalysis")
+HTML_EXCHANGE = {"TLT": "nasdaq", "UUP": "nyse", "SPY": "nyse", "GLD": "nyse", "USO": "nyse"}
+
+
+def html_url(symbol, source):
+    if source == "ChartExchange":
+        return f"https://chartexchange.com/symbol/{HTML_EXCHANGE[symbol]}-{symbol.lower()}/historical"
+    if source == "StockAnalysis":
+        return f"https://stockanalysis.com/etf/{symbol.lower()}/history/"
+    raise ValueError("unknown HTML source")
+
+
+def get_html(url):
+    with urlopen(Request(url, headers={"Accept": "text/html",
+                                        "User-Agent": "GLT-Lite-research/2.3"}), timeout=9) as res:
+        raw = res.read(3_000_001)
+        if len(raw) > 3_000_000:
+            raise ValueError("HTML exceeds bounded response")
+        if urlparse(res.geturl()).hostname != urlparse(url).hostname:
+            raise ValueError("HTML source redirected outside the provider")
+        return raw.decode("utf-8", errors="replace"), hashlib.sha256(raw).hexdigest()
+
+
+class HistoricalHTML(HTMLParser):
+    """Collect visible table cells and metadata; never execute scripts."""
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.text = []
+        self.tables = []
+        self.table = None
+        self.row = None
+        self.cell = None
+        self.hidden = 0
+        self.depth = 0
+
+    def handle_starttag(self, tag, attrs):
+        if tag in ("script", "style"):
+            self.hidden += 1
+        if self.hidden:
+            return
+        if tag == "img":
+            alt = dict(attrs).get("alt", "")
+            if alt:
+                self.text.append(alt)
+        if tag == "table":
+            self.depth += 1
+            if self.depth == 1:
+                self.table = []
+        if self.depth != 1:
+            return
+        if tag == "tr":
+            self.row = []
+        elif tag in ("th", "td"):
+            self.cell = []
+
+    def handle_endtag(self, tag):
+        if tag in ("script", "style"):
+            self.hidden = max(0, self.hidden-1)
+            return
+        if self.hidden:
+            return
+        if self.depth == 1:
+            if tag in ("th", "td") and self.cell is not None and self.row is not None:
+                self.row.append(" ".join(" ".join(self.cell).split()))
+                self.cell = None
+            if tag == "tr" and self.row is not None and self.table is not None:
+                if self.row:
+                    self.table.append(self.row)
+                self.row = None
+            if tag == "table" and self.table is not None:
+                self.tables.append(self.table)
+                self.table = None
+        if tag == "table":
+            self.depth = max(0, self.depth-1)
+
+    def handle_data(self, data):
+        if self.hidden:
+            return
+        if data.strip():
+            self.text.append(data.strip())
+            if self.cell is not None and self.depth == 1:
+                self.cell.append(data.strip())
+
+
+def _parse_visible_day(text):
+    return datetime.strptime(text, "%b %d, %Y").date()
+
+
+def parse_html_etf(symbol, source, html, required, started):
+    page = HistoricalHTML()
+    page.feed(html)
+    visible = " ".join(" ".join(page.text).split())
+    end = max(required)
+    if session_close(end) + timedelta(minutes=30) > started:
+        raise ValueError("session not yet eligible")
+    # Layout headings and identity are checked on the HTML itself, not just its URL.
+    date_pat = r"([A-Z][a-z]{2} \d{1,2}, \d{4})"
+    if source == "ChartExchange":
+        stock = f"{HTML_EXCHANGE[symbol].upper()} ETF"
+        if not re.search(r"\b" + re.escape(symbol) + r" Historical Prices\b", visible, re.I):
+            raise ValueError("ChartExchange wrong history ticker")
+        if stock not in visible.upper() or not re.search(r"\bUSD\b", visible):
+            raise ValueError("ChartExchange ETF/exchange/currency not proven")
+        dates = re.findall(r"At Close\s*:?\s*" + date_pat, visible, re.I)
+    else:
+        exchange = "NASDAQ" if symbol == "TLT" else "NYSEARCA"
+        if not re.search(r"\b" + symbol + r" Stock Price History\b", visible, re.I):
+            raise ValueError("StockAnalysis wrong history ticker")
+        if not re.search(r"\b" + exchange + r"\s*:\s*" + symbol + r"\b", visible, re.I) or not re.search(r"\bUSD\b",visible):
+            raise ValueError("StockAnalysis ETF/exchange/currency not proven")
+        if "S&P Global Market Intelligence" not in visible:
+            raise ValueError("StockAnalysis historical source not identified")
+        dates = re.findall(r"At close\s*:?\s*" + date_pat, visible, re.I)
+        dates += re.findall(date_pat + r"\s*,?\s*\d{1,2}:\d{2}\s*[AP]M\s*E[DS]T\s*[-–]\s*Market closed", visible, re.I)
+    close_dates = [_parse_visible_day(d) for d in dates]
+    if not any(end <= d <= started.astimezone(NY).date() for d in close_dates):
+        raise ValueError("no dated regular-session close proof for latest required date")
+    tables = []
+    for table in page.tables:
+        for i, row in enumerate(table):
+            header = [" ".join(x.lower().split()) for x in row]
+            if len(header) != len(set(header)):
+                continue
+            basic = {"open", "high", "low", "close", "volume"}
+            if not basic.issubset(header):
+                continue
+            if source == "ChartExchange":
+                date_columns = [j for j,x in enumerate(header) if re.fullmatch(r"date\s*\(\s*e[ds]t\s*\)", x)]
+            else:
+                date_columns = [j for j,x in enumerate(header) if x == "date"]
+                if "adj. close" not in header and "adj close" not in header:
+                    continue
+            if len(date_columns) == 1:
+                tables.append((table[i+1:], header, date_columns[0]))
+    if len(tables) != 1:
+        raise ValueError("ambiguous/missing historical OHLCV table")
+    raw, header, date_idx = tables[0]
+    indices = [header.index(x) for x in ("open","high","low","close","volume")]
+    rows, seen = {}, set()
+    for row in raw:
+        if len(row) != len(header):
+            continue
+        try:
+            day = date.fromisoformat(row[date_idx]) if source == "ChartExchange" else _parse_visible_day(row[date_idx])
+        except ValueError:
+            continue
+        if day not in required:
+            continue
+        if day in seen:
+            raise ValueError("duplicate HTML candle date")
+        seen.add(day)
+        if "events" in header and re.search(r"split|reverse|\d\s*[:/]\s*\d", row[header.index("events")], re.I):
+            raise ValueError("split in HTML window")
+        try:
+            values = bar(*(row[j] for j in indices))
+            if values[4] == values[4].to_integral_value():
+                rows[day] = values
+        except (ValueError, InvalidOperation, TypeError):
+            continue
+    if set(rows) != required:
+        raise ValueError("missing or invalid complete HTML dates: " + ",".join(str(d) for d in sorted(required-set(rows))))
+    return rows
+
+
+def check_html_overlap(rows, references, required, include_latest=False):
+    """Whole HTML window only; existing quotes corroborate, never supply its bars."""
+    end, prior = max(required), min(required)
+    for reference in references:
+        overlap = sorted((required if include_latest else required - {end}) & reference.keys())
+        if prior not in overlap or len(overlap) < 2 or (include_latest and set(overlap) != required):
+            continue
+        ok = True
+        for day in overlap:
+            a, b = rows[day], reference[day]
+            # Reject adjusted/split-like price series and material volume differences.
+            if any(abs(x-y) > max(Decimal("0.02"), abs(y)*Decimal("0.005")) for x,y in zip(a[:4],b[:4])):
+                ok = False
+            if abs(a[4]-b[4]) > b[4]*Decimal("0.15"):
+                ok = False
+        if ok:
+            dates = sorted(required)
+            if any(abs(rows[b][3]/rows[a][3]-1) > Decimal("0.25") for a,b in zip(dates,dates[1:])):
+                raise ValueError("large price discontinuity; independently verify splits")
+            return [str(d) for d in overlap]
+    raise ValueError("no sufficient same-instrument price/volume overlap with Nasdaq or Yahoo")
+
+
 def pressure(symbol, days, prior, rows):
     missing = [d.isoformat() for d in days if d not in rows]
     if missing:
@@ -202,10 +395,12 @@ def collect(symbol, started):
                        "last_session_close": end_time.isoformat(), "required_bar_count": len(days),
                        "source_url": url})
         required = set(days + [prior])
+        reference_rows = []
         try:
             data = get_json(url)
             result["retrieved_at"] = datetime.now(UTC).isoformat()
             rows = parse_rows(symbol, data, required)
+            reference_rows.append(rows)
             result.update(pressure(symbol, days, prior, rows))
         except (OSError, ValueError, KeyError, TypeError, IndexError, InvalidOperation) as exc:
             result.update({"status": "missing", "reason": f"{type(exc).__name__}: {exc}"[:250]})
@@ -218,6 +413,7 @@ def collect(symbol, started):
             try:
                 payload = get_json(fallback)
                 candidate = parse_yahoo_etf(symbol, payload, required)
+                reference_rows.append(candidate)
                 computed = pressure(symbol, days, prior, candidate)
                 if computed["status"] == "complete":
                     result.pop("reason", None)
@@ -230,6 +426,55 @@ def collect(symbol, started):
                     result["fallback_failure"] = computed
             except (OSError, ValueError, KeyError, TypeError, IndexError, InvalidOperation) as exc:
                 result["fallback_failure"] = {"reason": f"{type(exc).__name__}: {exc}"[:250]}
+
+        if symbol != "BTC" and result["status"] != "complete":
+            result["html_fallback_attempts"] = []
+            parsed_html = []
+            for source in HTML_SOURCES:
+                candidate_url = html_url(symbol, source)
+                audit = {"source": source, "source_url": candidate_url}
+                result["html_fallback_attempts"].append(audit)
+                try:
+                    html, digest = get_html(candidate_url)
+                    audit.update(retrieved_at=datetime.now(UTC).isoformat(), sha256=digest)
+                    candidate = parse_html_etf(symbol, source, html, required, started)
+                    audit.update(status="complete_unconfirmed")
+                    parsed_html.append((source, candidate_url, candidate, audit))
+                    try:
+                        overlap = check_html_overlap(candidate, reference_rows, required)
+                        chosen = (source, candidate_url, candidate, audit)
+                        method = "Nasdaq/Yahoo historical overlap"
+                    except ValueError:
+                        if len(parsed_html) != 2:
+                            raise
+                        # If two original interfaces are entirely unavailable, use
+                        # two independent, complete alternative windows. Select only
+                        # one provider and ensure even the latest bar corroborates.
+                        first = parsed_html[0]
+                        overlap = check_html_overlap(first[2], [candidate], required, include_latest=True)
+                        chosen = first
+                        method = "two complete HTML providers, including latest session"
+                        audit.update(status="corroborating_complete", overlap_dates=overlap)
+                    source, candidate_url, candidate, selected_audit = chosen
+                    computed = pressure(symbol, days, prior, candidate)
+                    if computed["status"] != "complete":
+                        raise ValueError("incomplete computed window")
+                    selected_audit.update(status="complete", overlap_dates=overlap, verification_method=method)
+                    selected_audit.pop("reason", None)
+                    result.pop("reason", None)
+                    result.pop("missing_dates", None)
+                    result.update(computed, source_url=candidate_url,
+                                  source_scope=f"{source} historical ETF OHLC and share volume; entire provider window, split/overlap checked",
+                                  volume_basis="provider close (not dividend-adjusted series) × whole shares",
+                                  retrieved_at=selected_audit["retrieved_at"],
+                                  fallback_verified_overlap_dates=overlap,
+                                  fallback_verification_method=method,
+                                  fallback_page_sha256=selected_audit["sha256"],
+                                  fallback_bars=[{"date":str(d),"open":str(v[0]),"high":str(v[1]),"low":str(v[2]),"close":str(v[3]),"volume":str(v[4])}
+                                                 for d,v in sorted(candidate.items())])
+                    break
+                except (OSError, ValueError, KeyError, TypeError, IndexError, InvalidOperation) as exc:
+                    audit.update(status="missing", reason=f"{type(exc).__name__}: {exc}"[:250])
     except (OSError, ValueError, KeyError, TypeError, IndexError, InvalidOperation) as exc:
         result.update({"status": "missing", "reason": f"{type(exc).__name__}: {exc}"[:250]})
     return result
