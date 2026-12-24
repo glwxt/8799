@@ -1,7 +1,7 @@
 # GLT 运行状态
 
-评分检查截点：2026-12-24T02:33:22+00:00
-采集证据时间：2026-12-24T10:32:56.134031+08:00（台湾时间）
+评分检查截点：2026-12-24T05:59:14+00:00
+采集证据时间：2026-12-24T13:58:37.670893+08:00（台湾时间）
 FRED：10/10 条成功，状态 OK
 评分输入覆盖：0%；可计分覆盖：0%
 正式综合分发布条件：未通过
@@ -32,7 +32,7 @@ FRED：10/10 条成功，状态 OK
 
 ## 财政部与台湾证交所
 
-采集时间：2026-12-24T10:32:59.057337+08:00（台湾时间）
+采集时间：2026-12-24T13:58:40.741150+08:00（台湾时间）
 
 | 指标 | 观测日 | 数值 | 单位 | 口径 |
 | --- | --- | ---: | --- | --- |
@@ -41,12 +41,11 @@ FRED：10/10 条成功，状态 OK
 
 ## 实际资金流采集证据
 
-采集开始：2026-12-24T02:33:10.681946+00:00（UTC）
+采集开始：2026-12-24T05:58:57.183389+00:00（UTC）
 
 | 指标与来源 | 统计日或周末 | 频率 | 净流 | 单位 | 状态 |
 | --- | --- | --- | ---: | --- | --- |
-| [BTC ETF](https://farside.co.uk/bitcoin-etf-flow-all-data/) | 2026-12-22 | daily | -77.3 | USD millions | 已报齐 12/12 |
-| [BTC ETF](https://farside.co.uk/bitcoin-etf-flow-all-data/) | 2026-12-23 | daily | 缺报 | USD millions | 基金缺报 10/12，已报小计 -38.9 USD millions |
+| [BTC ETF](https://farside.co.uk/bitcoin-etf-flow-all-data/) | 2026-12-23 | daily | 19.8 | USD millions | 已报齐 12/12 |
 | [亚洲股票](https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/q9bvm90000002mrr-att/stock_1_w_20261207_20261211.xlsx) | 2026-12-11 | weekly | -531312518000 | JPY | 已报告 |
 | [黄金 ETF](https://www.gold.org/download/file/21490/WMM_21_Dec_2026_Twice_the_fun.pdf) | 2026-12-18 | weekly | 535.9 | USD millions | 来源估计 |
 | [亚洲股票](https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261223e.js) | 2026-12-23 | daily | -1922.97 | HKD millions | 已报告 |
