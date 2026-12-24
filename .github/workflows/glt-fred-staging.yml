@@ -39,62 +39,13 @@ jobs:
           # Serialized runs start from the latest evidence commit on main.
           ref: main
           persist-credentials: true
-      - name: Decide whether backup collection is needed
+      - name: Require collection at both existing scheduled opportunities
         id: backup
-        env:
-          EVENT_NAME: ${{ github.event_name }}
-          CRON: ${{ github.event.schedule }}
         run: |
-          python3 - <<'PY'
-          import json, os
-          from datetime import datetime, timedelta, timezone
-          from pathlib import Path
-          from zoneinfo import ZoneInfo
-
-          collect = True
-          if os.environ["EVENT_NAME"] == "schedule" and os.environ["CRON"] == "15 0 * * *":
-              try:
-                  f = json.loads(Path("../../data/feeds/fred_latest.json").read_text(encoding="utf-8"))
-                  tz = ZoneInfo("Asia/Taipei")
-                  now = datetime.now(tz)
-                  captured = datetime.fromisoformat(f["data_retrieved_at_taipei"])
-                  if captured.utcoffset() is None:
-                      raise ValueError("Missing timestamp offset")
-                  captured = captured.astimezone(tz)
-                  # A morning FRED download alone cannot suppress an L4/official retry.
-                  official = json.loads(Path("../../data/feeds/official_latest.json").read_text(encoding="utf-8"))
-                  flows = json.loads(Path("../../data/feeds/l4_scheduled_latest.json").read_text(encoding="utf-8"))
-                  pressure = json.loads(Path("../../data/feeds/pressure_latest.json").read_text(encoding="utf-8"))
-                  benchmarks = json.loads(Path("../../data/feeds/market_benchmarks_latest.json").read_text(encoding="utf-8"))
-                  latest_btc_day = (now.astimezone(timezone.utc).date() - timedelta(days=1)).isoformat()
-                  complete_pressure = pressure.get("schema") == "glt-v2.2-pressure-v1" and {row.get("asset") for row in pressure["observations"] if row.get("status") == "complete"} == {"UUP", "TLT", "SPY", "BTC", "GLD", "USO"} and any(row.get("asset") == "BTC" and row.get("window_end") == latest_btc_day for row in pressure["observations"])
-                  floor = now.replace(hour=8, minute=15, second=0, microsecond=0)
-                  stamps = [captured, *(datetime.fromisoformat(row["started_at"]) for row in (official, flows)), datetime.fromisoformat(pressure["finished_at"]), datetime.fromisoformat(benchmarks["finished_at"])]
-                  if any(stamp.utcoffset() is None for stamp in stamps):
-                      raise ValueError("Missing timestamp offset")
-                  expected_asia = now.date() - timedelta(days=1)
-                  while expected_asia.weekday() >= 5:
-                      expected_asia -= timedelta(days=1)
-                  asia_latest = {row.get("market") for row in flows["observations"] if row.get("indicator") == "asia_equity_flow" and row.get("observation_date") == expected_asia.isoformat() and row.get("value") is not None and row.get("status") in ("reported","estimated")}
-                  collect = not (
-                      f["local_calendar_date"] == now.date().isoformat()
-                      and all(floor <= stamp <= now for stamp in stamps)
-                      and {"TGA", "TWSE_FOREIGN_NET"}.issubset(official["observations"])
-                      and any(row.get("indicator") == "btc_flow" for row in flows["observations"])
-                      and {"Hong Kong","South Korea","Mainland China"}.issubset(asia_latest)
-                      and f["collection_status"] == "OK"
-                      and f["expected_series"] == f["success_count"] == 10
-                      and f["failure_count"] == 0
-                      and {"Hong Kong","Mainland China","South Korea","Taiwan","Japan"} == {r.get("market") for r in benchmarks["observations"] if r.get("status")=="reported" and r.get("calendar_screen")=="date_matches_expected_weekday"}
-                      and complete_pressure
-                  )
-              except (OSError, ValueError, TypeError, KeyError, AttributeError):
-                  pass
-          with open(os.environ["GITHUB_OUTPUT"], "a") as output:
-              print(f"collect={str(collect).lower()}", file=output)
-          if not collect:
-              print("Backup skipped: all four feeds were refreshed and pressure coverage checked after the backup window opened.")
-          PY
+          # Do not skip the 08:15 retry based on an older or partially fresh packet.
+          # Both opportunities are serialized; each records its own actual availability.
+          echo 'collect=true' >> "$GITHUB_OUTPUT"
+          printf 'Event=%s; scheduled=%s; started=%s\n' '${{ github.event_name }}' '${{ github.event.schedule }}' "$(date -u -Iseconds)"
       - name: Python
         if: steps.backup.outputs.collect == 'true'
         uses: actions/setup-python@v5
