@@ -1,7 +1,7 @@
 # GLT 运行状态
 
-评分检查截点：2026-12-24T01:20:33+00:00
-采集证据时间：2026-12-24T09:20:05.392292+08:00（台湾时间）
+评分检查截点：2026-12-24T01:56:50+00:00
+采集证据时间：2026-12-24T09:56:17.941965+08:00（台湾时间）
 FRED：10/10 条成功，状态 OK
 评分输入覆盖：0%；可计分覆盖：0%
 正式综合分发布条件：未通过
@@ -32,7 +32,7 @@ FRED：10/10 条成功，状态 OK
 
 ## 财政部与台湾证交所
 
-采集时间：2026-12-24T09:20:08.923420+08:00（台湾时间）
+采集时间：2026-12-24T09:56:21.579530+08:00（台湾时间）
 
 | 指标 | 观测日 | 数值 | 单位 | 口径 |
 | --- | --- | ---: | --- | --- |
@@ -41,17 +41,18 @@ FRED：10/10 条成功，状态 OK
 
 ## 实际资金流采集证据
 
-采集开始：2026-12-24T01:20:23.877255+00:00（UTC）
+采集开始：2026-12-24T01:56:36.737863+00:00（UTC）
 
 | 指标与来源 | 统计日或周末 | 频率 | 净流 | 单位 | 状态 |
 | --- | --- | --- | ---: | --- | --- |
 | [BTC ETF](https://farside.co.uk/bitcoin-etf-flow-all-data/) | 2026-12-22 | daily | -77.3 | USD millions | 已报齐 12/12 |
-| [BTC ETF](https://farside.co.uk/bitcoin-etf-flow-all-data/) | 2026-12-23 | daily | 缺报 | USD millions | 基金缺报 8/12，已报小计 -44.0 USD millions |
+| [BTC ETF](https://farside.co.uk/bitcoin-etf-flow-all-data/) | 2026-12-23 | daily | 缺报 | USD millions | 基金缺报 10/12，已报小计 -38.9 USD millions |
 | [亚洲股票](https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/q9bvm90000002mrr-att/stock_1_w_20261207_20261211.xlsx) | 2026-12-11 | weekly | -531312518000 | JPY | 已报告 |
 | [亚洲股票](https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261223e.js) | 2026-12-23 | daily | -1922.97 | HKD millions | 已报告 |
 | [亚洲股票](https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd) | 2026-12-23 | daily | 20617385624 | KRW | 已报告 |
+| [亚洲股票](https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-23) | 2026-12-23 | daily | -1060305120 | CNY | 来源估计 1/1 |
 
-资金流采集异常：asia_Mainland_China（no new verified observation; HTTPError: HTTP Error 403: Forbidden）、ici（https://www.ici.org/research/stats/etf_flows: HTTPError: HTTP Error 403: Forbidden; https://www.iciglobal.org/research/stats/etf_flows: HTTPError: HTTP Error 403: Forbidden; https://www.ici.org/etf_flows_data_2026.xls: HTTPError: HTTP Error 403: Forbidden; https://www.iciglobal.org/etf_flows_data_2026.xls: HTTPError: HTTP Error 403: Forbidden）、wgc（ValueError: WGC reported total failed gross-flow reconciliation）。
+资金流采集异常：ici（https://www.ici.org/research/stats/etf_flows: HTTPError: HTTP Error 403: Forbidden; https://www.iciglobal.org/research/stats/etf_flows: HTTPError: HTTP Error 403: Forbidden; https://www.ici.org/etf_flows_data_2026.xls: HTTPError: HTTP Error 403: Forbidden; https://www.iciglobal.org/etf_flows_data_2026.xls: HTTPError: HTTP Error 403: Forbidden）、wgc（ValueError: WGC reported total failed gross-flow reconciliation）。
 
 [采集原始记录与披露时点](l4_scheduled_latest.json)
 

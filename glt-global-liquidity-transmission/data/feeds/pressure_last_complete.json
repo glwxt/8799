@@ -138,7 +138,7 @@
       "last_session_close": "2026-12-24T00:00:00+00:00",
       "required_bar_count": 3,
       "source_url": "https://api.binance.us/api/v3/klines?symbol=BTCUSD&interval=1d&startTime=1797724800000&endTime=1798070399999&limit=10",
-      "retrieved_at": "2026-12-24T01:20:33.154577+00:00",
+      "retrieved_at": "2026-12-24T01:56:50.319070+00:00",
       "status": "complete",
       "buy_pressure_usd": 2526194.0064255875,
       "sell_pressure_usd": 2059035.6651608443,

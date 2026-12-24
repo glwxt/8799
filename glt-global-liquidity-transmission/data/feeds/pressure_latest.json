@@ -1,7 +1,7 @@
 {
   "schema": "glt-v2.2-pressure-v1",
-  "started_at": "2026-12-24T01:20:32.387334+00:00",
-  "finished_at": "2026-12-24T01:20:33.155163+00:00",
+  "started_at": "2026-12-24T01:56:49.758666+00:00",
+  "finished_at": "2026-12-24T01:56:50.382173+00:00",
   "calendar_source": "https://www.nyse.com/trade/hours-calendars",
   "is_actual_fund_flow": false,
   "complete_count_at_collection": 1,
@@ -15,8 +15,8 @@
       "unit": "index points",
       "status": "reported",
       "observation_date": "2026-12-23",
-      "value": 106.3219985961914,
-      "retrieved_at": "2026-12-24T01:20:32.569267+00:00",
+      "value": 106.27100372314453,
+      "retrieved_at": "2026-12-24T01:56:49.852166+00:00",
       "selection_status": "newly_retrieved"
     },
     "DXY_latest_attempt": {
@@ -27,8 +27,8 @@
       "unit": "index points",
       "status": "reported",
       "observation_date": "2026-12-23",
-      "value": 106.3219985961914,
-      "retrieved_at": "2026-12-24T01:20:32.569267+00:00"
+      "value": 106.27100372314453,
+      "retrieved_at": "2026-12-24T01:56:49.852166+00:00"
     }
   },
   "observations": [
@@ -43,7 +43,7 @@
       "last_session_close": "2026-12-23T16:00:00-05:00",
       "required_bar_count": 5,
       "source_url": "https://api.nasdaq.com/api/quote/UUP/historical?assetclass=etf&fromdate=2026-12-16&todate=2026-12-23&limit=64",
-      "retrieved_at": "2026-12-24T01:20:32.749433+00:00",
+      "retrieved_at": "2026-12-24T01:56:49.892770+00:00",
       "status": "missing",
       "reason": "missing or invalid required bars",
       "missing_dates": [
@@ -76,7 +76,7 @@
       "last_session_close": "2026-12-23T16:00:00-05:00",
       "required_bar_count": 6,
       "source_url": "https://api.nasdaq.com/api/quote/TLT/historical?assetclass=etf&fromdate=2026-12-15&todate=2026-12-23&limit=64",
-      "retrieved_at": "2026-12-24T01:20:32.745515+00:00",
+      "retrieved_at": "2026-12-24T01:56:50.302899+00:00",
       "status": "missing",
       "reason": "missing or invalid required bars",
       "missing_dates": [
@@ -109,7 +109,7 @@
       "last_session_close": "2026-12-23T16:00:00-05:00",
       "required_bar_count": 5,
       "source_url": "https://api.nasdaq.com/api/quote/SPY/historical?assetclass=etf&fromdate=2026-12-16&todate=2026-12-23&limit=64",
-      "retrieved_at": "2026-12-24T01:20:32.760878+00:00",
+      "retrieved_at": "2026-12-24T01:56:50.304082+00:00",
       "status": "missing",
       "reason": "missing or invalid required bars",
       "missing_dates": [
@@ -142,7 +142,7 @@
       "last_session_close": "2026-12-23T16:00:00-05:00",
       "required_bar_count": 10,
       "source_url": "https://api.nasdaq.com/api/quote/GLD/historical?assetclass=etf&fromdate=2026-12-09&todate=2026-12-23&limit=64",
-      "retrieved_at": "2026-12-24T01:20:32.734303+00:00",
+      "retrieved_at": "2026-12-24T01:56:49.934389+00:00",
       "status": "missing",
       "reason": "missing or invalid required bars",
       "missing_dates": [
@@ -175,7 +175,7 @@
       "last_session_close": "2026-12-23T16:00:00-05:00",
       "required_bar_count": 5,
       "source_url": "https://api.nasdaq.com/api/quote/USO/historical?assetclass=etf&fromdate=2026-12-16&todate=2026-12-23&limit=64",
-      "retrieved_at": "2026-12-24T01:20:32.682742+00:00",
+      "retrieved_at": "2026-12-24T01:56:49.862660+00:00",
       "status": "missing",
       "reason": "missing or invalid required bars",
       "missing_dates": [
@@ -208,7 +208,7 @@
       "last_session_close": "2026-12-24T00:00:00+00:00",
       "required_bar_count": 3,
       "source_url": "https://api.binance.us/api/v3/klines?symbol=BTCUSD&interval=1d&startTime=1797724800000&endTime=1798070399999&limit=10",
-      "retrieved_at": "2026-12-24T01:20:33.154577+00:00",
+      "retrieved_at": "2026-12-24T01:56:50.319070+00:00",
       "status": "complete",
       "buy_pressure_usd": 2526194.0064255875,
       "sell_pressure_usd": 2059035.6651608443,
