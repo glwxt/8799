@@ -4,7 +4,8 @@ This only produces a new candidate packet in an isolated temporary directory.
 The publisher must independently verify the remote GitHub receipt before the 09:00 cutoff.
 """
 from __future__ import annotations
-import argparse, concurrent.futures, datetime as dt, hashlib, json, os
+import argparse, concurrent.futures, csv, datetime as dt, hashlib, io, json, math, os
+import urllib.request, xml.etree.ElementTree as ET
 from pathlib import Path
 import re, shutil, subprocess, sys, tempfile
 from zoneinfo import ZoneInfo
@@ -26,6 +27,45 @@ def run(cmd,cwd,timeout,env):
         return {"exit_code":p.returncode,"stdout":p.stdout[-1600:],"stderr":p.stderr[-1600:]}
     except subprocess.TimeoutExpired:
         return {"exit_code":124,"error":f"collector exceeded {timeout}s"}
+
+def direct_official(started, fetch=None):
+    """Three exact-scope published observations independent of FRED; no proxy substitution."""
+    local=started.astimezone(ZoneInfo("America/New_York"))
+    last=local.date() if local.hour>=17 else local.date()-dt.timedelta(days=1)
+    month=last.strftime("%Y%m")
+    root="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml"
+    specs={
+        "DFII10": (f"{root}?data=daily_treasury_real_yield_curve&field_tdr_date_value_month={month}","TC_10YEAR","Treasury 10-year real par constant-maturity yield","Percent"),
+        "DGS10": (f"{root}?data=daily_treasury_yield_curve&field_tdr_date_value_month={month}","BC_10YEAR","Treasury 10-year nominal par constant-maturity yield","Percent"),
+        "VIXCLS": ("https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv","CLOSE","Cboe VIX official daily closing index","Index points"),
+    }
+    if fetch is None:
+        def fetch(url):
+            with urllib.request.urlopen(urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0"}),timeout=15) as r:return r.read()
+    def collect_one(item):
+        key,(url,field,scope,unit)=item
+        try:
+            raw=fetch(url);seen=now()
+            if key=="VIXCLS":
+                rows=[(dt.datetime.strptime(x["DATE"],"%m/%d/%Y").date(),x[field]) for x in csv.DictReader(io.StringIO(raw.decode("utf-8-sig"))) if x.get(field)]
+            else:
+                xml=ET.fromstring(raw)
+                properties=[{c.tag.split("}")[-1]:c.text for c in p} for p in xml.iter() if p.tag.endswith("}properties")]
+                rows=[(dt.date.fromisoformat(x["NEW_DATE"][:10]),x[field]) for x in properties if x.get(field) is not None]
+            valid={}
+            for date,value in rows:
+                if date>last:continue
+                number=float(value)
+                if not math.isfinite(number) or (key=="VIXCLS" and number<=0):raise ValueError("nonfinite or invalid close")
+                if date in valid and valid[date]!=number:raise ValueError("conflicting duplicate date")
+                valid[date]=number
+            if not valid:raise ValueError("no eligible completed dated observations")
+            dates=sorted(valid)[-6:]
+            return key,{"status":"reported","observation_date":dates[-1].isoformat(),"value":valid[dates[-1]],"unit":unit,"source_url":url,"scope":scope,
+                        "sha256":hashlib.sha256(raw).hexdigest(),"retrieved_at":seen.isoformat(),"source_release_timestamp_verified":False,
+                        "history":[{"observation_date":d.isoformat(),"value":valid[d]} for d in dates]}
+        except (OSError,ValueError,KeyError,TypeError,ET.ParseError) as e:return key,{"status":"missing","source_url":url,"error":f"{type(e).__name__}: {e}"}
+    with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:return dict(pool.map(collect_one,specs.items()))
 
 def collect(source_root,base_sha,output,limit=180,started=None):
     started=started or now()
@@ -58,10 +98,12 @@ def collect(source_root,base_sha,output,limit=180,started=None):
             after=sha(out); fresh=bool(after and after!=before)
             if not fresh:out.unlink(missing_ok=True)
             return {"stage":r,"publish":p,"new_output":fresh,"output_sha256":after if fresh else None}
-        with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
             fs={name:pool.submit(source,name) for name in COLLECTORS}
             fs["fred"]=pool.submit(fred)
+            direct_future=pool.submit(direct_official,started)
             results={k:v.result() for k,v in fs.items()}
+            direct=direct_future.result()
         packet_out=feeds/"report_packet_latest.json"
         packed=run(["src/report_packet.py","--feeds",str(feeds),"--output",str(packet_out)],eng,45,env)
         if packed.get("exit_code")!=0 or not packet_out.is_file():raise RuntimeError(f"Could not build packet: {packed}")
@@ -76,13 +118,15 @@ def collect(source_root,base_sha,output,limit=180,started=None):
                 missing=[{"asset":row.get("asset"),"market":row.get("market"),"status":row.get("status"),"reason":row.get("reason") or row.get("missing_reason") or row.get("error")} for row in group.get("observations",[]) if row.get("status") not in {"complete","reported"}]
                 if missing:source_errors[category+"_observations"]=missing
         if packet.get("errors"):source_errors["packet"]=packet["errors"]
+        direct_errors={k:r for k,r in direct.items() if r.get("status")!="reported"}
+        if direct_errors:source_errors["direct_official"]=direct_errors
         complete=now()
         evidence={"schema":"glt-v2.3-emergency-packet-v1","local_date":local.isoformat(),
                   "started_at_utc":started.isoformat(),"completed_at_utc":complete.isoformat(),
                   "cutoff_utc":cutoff.isoformat(),"base_commit_sha":base_sha,
                   "late_candidate":complete>cutoff,"source_results":results,
                   "source_errors":source_errors,
-                  "packet":packet}
+                  "direct_official":direct,"packet":packet}
         output.parent.mkdir(parents=True,exist_ok=True)
         with output.open("x",encoding="utf-8") as f:json.dump(evidence,f,ensure_ascii=False,indent=2,allow_nan=False);f.write("\n")
         return evidence
