@@ -5,127 +5,202 @@
     {
       "asset": "UUP",
       "window": "5 trading sessions",
-      "source_scope": "Nasdaq historical ETF OHLC and share volume",
-      "volume_basis": "unadjusted close × whole shares",
+      "source_scope": "ChartExchange historical ETF OHLC and share volume; entire provider window, split/overlap checked",
+      "volume_basis": "provider close (not dividend-adjusted series) × whole shares",
       "source_published_at": null,
-      "window_start": "2026-12-16",
-      "window_end": "2026-12-22",
-      "last_session_close": "2026-12-22T16:00:00-05:00",
+      "window_start": "2026-12-17",
+      "window_end": "2026-12-23",
+      "last_session_close": "2026-12-23T16:00:00-05:00",
       "required_bar_count": 5,
-      "source_url": "https://api.nasdaq.com/api/quote/UUP/historical?assetclass=etf&fromdate=2026-12-15&todate=2026-12-22&limit=64",
-      "retrieved_at": "2026-12-23T17:27:20.776077+00:00",
+      "source_url": "https://chartexchange.com/symbol/nyse-uup/historical",
+      "retrieved_at": "2026-12-24T02:28:39.450612+00:00",
       "status": "complete",
-      "buy_pressure_usd": 151346667.66159958,
-      "sell_pressure_usd": 91046365.85644889,
-      "net_pressure_usd": 60300301.8051507,
-      "turnover_notional_usd": 343274396.91,
-      "second_proxy_usd": -114044857.53,
+      "buy_pressure_usd": 118384085.82666667,
+      "sell_pressure_usd": 108023671.21192308,
+      "net_pressure_usd": 10360414.61474359,
+      "turnover_notional_usd": 315711560.67,
+      "second_proxy_usd": -141607813.81,
       "second_proxy_missing_reason": null,
       "proxy_sign_conflict": true,
       "historical_percentile": null,
       "trend_7": null,
       "turnover_speed": null,
-      "last_close": 29.68
+      "primary_failure": {
+        "source_url": "https://api.nasdaq.com/api/quote/UUP/historical?assetclass=etf&fromdate=2026-12-16&todate=2026-12-23&limit=64",
+        "reason": "missing or invalid required bars",
+        "missing_dates": [
+          "2026-12-23"
+        ]
+      },
+      "fallback_source_url": "https://query1.finance.yahoo.com/v8/finance/chart/UUP?period1=1797397200&period2=1798088400&interval=1d&includePrePost=false&events=div%2Csplits",
+      "fallback_failure": {
+        "status": "missing",
+        "reason": "missing or invalid required bars",
+        "missing_dates": [
+          "2026-12-23"
+        ]
+      },
+      "last_close": 29.75
     },
     {
       "asset": "TLT",
       "window": "8 calendar days",
-      "source_scope": "Nasdaq historical ETF OHLC and share volume",
-      "volume_basis": "unadjusted close × whole shares",
+      "source_scope": "ChartExchange historical ETF OHLC and share volume; entire provider window, split/overlap checked",
+      "volume_basis": "provider close (not dividend-adjusted series) × whole shares",
       "source_published_at": null,
-      "window_start": "2026-12-15",
-      "window_end": "2026-12-22",
-      "last_session_close": "2026-12-22T16:00:00-05:00",
+      "window_start": "2026-12-16",
+      "window_end": "2026-12-23",
+      "last_session_close": "2026-12-23T16:00:00-05:00",
       "required_bar_count": 6,
-      "source_url": "https://api.nasdaq.com/api/quote/TLT/historical?assetclass=etf&fromdate=2026-12-14&todate=2026-12-22&limit=64",
-      "retrieved_at": "2026-12-23T17:27:20.856564+00:00",
+      "source_url": "https://chartexchange.com/symbol/nasdaq-tlt/historical",
+      "retrieved_at": "2026-12-24T02:28:39.332162+00:00",
       "status": "complete",
-      "buy_pressure_usd": 4060021011.753679,
-      "sell_pressure_usd": 4610954696.136406,
-      "net_pressure_usd": -550933684.3827266,
-      "turnover_notional_usd": 17499323168.1,
-      "second_proxy_usd": -17499323168.1,
+      "buy_pressure_usd": 2115441901.3515065,
+      "sell_pressure_usd": 4610954589.732627,
+      "net_pressure_usd": -2495512688.38112,
+      "turnover_notional_usd": 16710562145.66,
+      "second_proxy_usd": -14834097311.3,
       "second_proxy_missing_reason": null,
       "proxy_sign_conflict": false,
       "historical_percentile": null,
       "trend_7": null,
       "turnover_speed": null,
+      "primary_failure": {
+        "source_url": "https://api.nasdaq.com/api/quote/TLT/historical?assetclass=etf&fromdate=2026-12-15&todate=2026-12-23&limit=64",
+        "reason": "missing or invalid required bars",
+        "missing_dates": [
+          "2026-12-23"
+        ]
+      },
+      "fallback_source_url": "https://query1.finance.yahoo.com/v8/finance/chart/TLT?period1=1797310800&period2=1798088400&interval=1d&includePrePost=false&events=div%2Csplits",
+      "fallback_failure": {
+        "status": "missing",
+        "reason": "missing or invalid required bars",
+        "missing_dates": [
+          "2026-12-23"
+        ]
+      },
       "last_close": 79.88
     },
     {
       "asset": "SPY",
       "window": "5 trading sessions",
-      "source_scope": "Nasdaq historical ETF OHLC and share volume",
-      "volume_basis": "unadjusted close × whole shares",
+      "source_scope": "ChartExchange historical ETF OHLC and share volume; entire provider window, split/overlap checked",
+      "volume_basis": "provider close (not dividend-adjusted series) × whole shares",
       "source_published_at": null,
-      "window_start": "2026-12-16",
-      "window_end": "2026-12-22",
-      "last_session_close": "2026-12-22T16:00:00-05:00",
+      "window_start": "2026-12-17",
+      "window_end": "2026-12-23",
+      "last_session_close": "2026-12-23T16:00:00-05:00",
       "required_bar_count": 5,
-      "source_url": "https://api.nasdaq.com/api/quote/SPY/historical?assetclass=etf&fromdate=2026-12-15&todate=2026-12-22&limit=64",
-      "retrieved_at": "2026-12-23T17:27:20.893951+00:00",
+      "source_url": "https://chartexchange.com/symbol/nyse-spy/historical",
+      "retrieved_at": "2026-12-24T02:28:39.371348+00:00",
       "status": "complete",
-      "buy_pressure_usd": 175829492270.17896,
+      "buy_pressure_usd": 177393146381.13766,
       "sell_pressure_usd": 0.0,
-      "net_pressure_usd": 175829492270.17896,
-      "turnover_notional_usd": 241697315884.6,
-      "second_proxy_usd": 179500482766.6,
+      "net_pressure_usd": 177393146381.13766,
+      "turnover_notional_usd": 224967360302.09,
+      "second_proxy_usd": 162770530098.89,
       "second_proxy_missing_reason": null,
       "proxy_sign_conflict": false,
       "historical_percentile": null,
       "trend_7": null,
       "turnover_speed": null,
-      "last_close": 728.7
+      "primary_failure": {
+        "source_url": "https://api.nasdaq.com/api/quote/SPY/historical?assetclass=etf&fromdate=2026-12-16&todate=2026-12-23&limit=64",
+        "reason": "missing or invalid required bars",
+        "missing_dates": [
+          "2026-12-23"
+        ]
+      },
+      "fallback_source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?period1=1797397200&period2=1798088400&interval=1d&includePrePost=false&events=div%2Csplits",
+      "fallback_failure": {
+        "status": "missing",
+        "reason": "missing or invalid required bars",
+        "missing_dates": [
+          "2026-12-23"
+        ]
+      },
+      "last_close": 734.53
     },
     {
       "asset": "GLD",
       "window": "10 trading sessions",
-      "source_scope": "Nasdaq historical ETF OHLC and share volume",
-      "volume_basis": "unadjusted close × whole shares",
+      "source_scope": "ChartExchange historical ETF OHLC and share volume; entire provider window, split/overlap checked",
+      "volume_basis": "provider close (not dividend-adjusted series) × whole shares",
       "source_published_at": null,
-      "window_start": "2026-12-09",
-      "window_end": "2026-12-22",
-      "last_session_close": "2026-12-22T16:00:00-05:00",
+      "window_start": "2026-12-10",
+      "window_end": "2026-12-23",
+      "last_session_close": "2026-12-23T16:00:00-05:00",
       "required_bar_count": 10,
-      "source_url": "https://api.nasdaq.com/api/quote/GLD/historical?assetclass=etf&fromdate=2026-12-08&todate=2026-12-22&limit=64",
-      "retrieved_at": "2026-12-23T17:27:20.921192+00:00",
+      "source_url": "https://chartexchange.com/symbol/nyse-gld/historical",
+      "retrieved_at": "2026-12-24T02:28:39.445313+00:00",
       "status": "complete",
-      "buy_pressure_usd": 10361275203.563396,
-      "sell_pressure_usd": 6890767071.315588,
-      "net_pressure_usd": 3470508132.2478075,
-      "turnover_notional_usd": 28692213600.7,
-      "second_proxy_usd": -4284448134.38,
+      "buy_pressure_usd": 7251106099.130348,
+      "sell_pressure_usd": 6883303759.4865885,
+      "net_pressure_usd": 367802339.6437601,
+      "turnover_notional_usd": 25612698614.31,
+      "second_proxy_usd": -7428094565.83,
       "second_proxy_missing_reason": null,
       "proxy_sign_conflict": true,
       "historical_percentile": null,
       "trend_7": null,
       "turnover_speed": null,
-      "last_close": 329.68
+      "primary_failure": {
+        "source_url": "https://api.nasdaq.com/api/quote/GLD/historical?assetclass=etf&fromdate=2026-12-09&todate=2026-12-23&limit=64",
+        "reason": "missing or invalid required bars",
+        "missing_dates": [
+          "2026-12-23"
+        ]
+      },
+      "fallback_source_url": "https://query1.finance.yahoo.com/v8/finance/chart/GLD?period1=1796792400&period2=1798088400&interval=1d&includePrePost=false&events=div%2Csplits",
+      "fallback_failure": {
+        "status": "missing",
+        "reason": "missing or invalid required bars",
+        "missing_dates": [
+          "2026-12-23"
+        ]
+      },
+      "last_close": 331.31
     },
     {
       "asset": "USO",
       "window": "5 trading sessions",
-      "source_scope": "Nasdaq historical ETF OHLC and share volume",
-      "volume_basis": "unadjusted close × whole shares",
+      "source_scope": "ChartExchange historical ETF OHLC and share volume; entire provider window, split/overlap checked",
+      "volume_basis": "provider close (not dividend-adjusted series) × whole shares",
       "source_published_at": null,
-      "window_start": "2026-12-16",
-      "window_end": "2026-12-22",
-      "last_session_close": "2026-12-22T16:00:00-05:00",
+      "window_start": "2026-12-17",
+      "window_end": "2026-12-23",
+      "last_session_close": "2026-12-23T16:00:00-05:00",
       "required_bar_count": 5,
-      "source_url": "https://api.nasdaq.com/api/quote/USO/historical?assetclass=etf&fromdate=2026-12-15&todate=2026-12-22&limit=64",
-      "retrieved_at": "2026-12-23T17:27:20.850325+00:00",
+      "source_url": "https://chartexchange.com/symbol/nyse-uso/historical",
+      "retrieved_at": "2026-12-24T02:28:39.376480+00:00",
       "status": "complete",
-      "buy_pressure_usd": 462101024.269996,
-      "sell_pressure_usd": 151197997.61647058,
-      "net_pressure_usd": 310903026.6535254,
-      "turnover_notional_usd": 1253005845.03,
-      "second_proxy_usd": 1253005845.03,
+      "buy_pressure_usd": 440407548.22807455,
+      "sell_pressure_usd": 151198045.6235294,
+      "net_pressure_usd": 289209502.6045451,
+      "turnover_notional_usd": 1372585569.69,
+      "second_proxy_usd": 639565274.01,
       "second_proxy_missing_reason": null,
       "proxy_sign_conflict": false,
       "historical_percentile": null,
       "trend_7": null,
       "turnover_speed": null,
-      "last_close": 142.59
+      "primary_failure": {
+        "source_url": "https://api.nasdaq.com/api/quote/USO/historical?assetclass=etf&fromdate=2026-12-16&todate=2026-12-23&limit=64",
+        "reason": "missing or invalid required bars",
+        "missing_dates": [
+          "2026-12-23"
+        ]
+      },
+      "fallback_source_url": "https://query1.finance.yahoo.com/v8/finance/chart/USO?period1=1797397200&period2=1798088400&interval=1d&includePrePost=false&events=div%2Csplits",
+      "fallback_failure": {
+        "status": "missing",
+        "reason": "missing or invalid required bars",
+        "missing_dates": [
+          "2026-12-23"
+        ]
+      },
+      "last_close": 137.46
     },
     {
       "asset": "BTC",
@@ -138,7 +213,7 @@
       "last_session_close": "2026-12-24T00:00:00+00:00",
       "required_bar_count": 3,
       "source_url": "https://api.binance.us/api/v3/klines?symbol=BTCUSD&interval=1d&startTime=1797724800000&endTime=1798070399999&limit=10",
-      "retrieved_at": "2026-12-24T01:56:50.319070+00:00",
+      "retrieved_at": "2026-12-24T02:28:39.186449+00:00",
       "status": "complete",
       "buy_pressure_usd": 2526194.0064255875,
       "sell_pressure_usd": 2059035.6651608443,
