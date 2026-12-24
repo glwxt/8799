@@ -1,0 +1,25 @@
+{
+  "schema": "glt-verified-ici-etf-weekly-extract-v1",
+  "publisher": "Investment Company Institute",
+  "source_url": "https://www.ici.org/research/stats/etf_flows",
+  "release_date": "2026-12-22",
+  "exact_first_publication_time": null,
+  "checked_date_taipei": "2026-12-24",
+  "verified_at_taipei": "2026-12-24T10:31:00+08:00",
+  "scope": "U.S. ETF estimated net issuance: domestic equity and bond only, minimal selected official values, not mutual funds or daily flow",
+  "unit": "USD millions",
+  "observations": [
+    {
+      "week_ended": "2026-12-16",
+      "domestic_equity_etf": 28191,
+      "bond_etf": 12988
+    },
+    {
+      "week_ended": "2026-12-09",
+      "domestic_equity_etf": 40955,
+      "bond_etf": 8819,
+      "vintage": "as revised in December 22 release"
+    }
+  ],
+  "usage": "Manual official fallback, not automated fetch success. Previously verified in independent GLT ledger 12/23; this exact repository reference created 12/24 after morning cutoff. Reuse only for eligible future reports, not backfill earlier publications."
+}

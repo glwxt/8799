@@ -13,5 +13,10 @@
   "total_funds": 204,
   "complete_funds_pct_as_reported": 40,
   "complete_aum_pct_as_reported": 74.3,
-  "verification_method": "Prior independent visual verification recorded in existing operations ledger; source release first-available time unknown. Not full sample, no cross-sample acceleration."
+  "verification_method": "Prior independent visual verification recorded in existing operations ledger; source release first-available time unknown. Not full sample, no cross-sample acceleration.",
+  "pdf_sha256_current_verification": "6138c806a3d401187f9a2deca99de4bdcf6cacef2b906b3cafde5f25cb34dc33",
+  "gross_flow_verified_at_taipei": "2026-12-24T10:29:00+08:00",
+  "gross_inflow": 2292.4,
+  "gross_outflow": 1756.6,
+  "gross_flow_note": "Verified displayed positive and negative demand USD million rows in exact PDF p16. Gross outflow recorded as positive magnitude; gross in minus out = 535.8, disclosed net 535.9 (0.1 rounding). Partial coverage 82/204, 74.3% AUM unchanged; never compute formal full-sample speed."
 }

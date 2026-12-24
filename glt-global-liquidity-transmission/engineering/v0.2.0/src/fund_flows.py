@@ -313,6 +313,10 @@ def gold_pdf_observation(pdf, started_at, published_at):
     finally:
         prefix.with_suffix(".png").unlink(missing_ok=True)
     (pdf.parent / "wgc_weekly_ocr.txt").write_text(ocr, encoding="utf-8")
+    return parse_wgc_ocr(ocr, started_at, published_at, int(page))
+
+
+def parse_wgc_ocr(ocr, started_at, published_at, page):
     if not re.search(r"Fund\s+Flows", ocr, re.IGNORECASE):
         raise ValueError("WGC weekly flow column not found")
     number = r"([+-]?\d[\d,]*\.\d)"
@@ -320,7 +324,7 @@ def gold_pdf_observation(pdf, started_at, published_at):
     total = re.search(pattern, ocr, re.MULTILINE)
     inflow = re.search(rf"^Global inflows\s*/\s*Positive Demand\s+{number}", ocr, re.MULTILINE)
     # A light unary minus in this row is sometimes read as '~' by Tesseract.
-    # Normalize only a marked sign on the Negative Demand row; reconciliation still gates publication.
+    # The semantic Negative Demand label and reconciliation below guard OCR sign loss.
     outflow = re.search(r"^Global outflows\s*/\s*Negative Demand\s+([+\-−–~]?\d[\d,]*\.\d)(?=\s)",
                         ocr, re.MULTILINE)
     period = re.search(r"Week ending\s+(\d{1,2} [A-Za-z]+,\s*\d{4})", ocr)
@@ -328,10 +332,16 @@ def gold_pdf_observation(pdf, started_at, published_at):
         raise ValueError("WGC weekly total, gross flows or period not readable")
     net = amount(total[2])
     gross_in = amount(inflow[1])
-    gross_out = amount(re.sub(r"^[−–~]", "-", outflow[1]))
+    # Negative Demand is semantically an outflow magnitude. A faint printed minus
+    # may be lost by OCR (confirmed on the 2026-12-18 report). A visibly positive
+    # sign contradicts the label and is rejected; unsigned magnitude is permitted
+    # only with the same net/gross reconciliation below.
+    if outflow[1].startswith("+"):
+        raise ValueError("WGC Negative Demand has contradictory positive sign")
+    gross_out = -abs(amount(re.sub(r"^[−–~]", "-", outflow[1])))
     reconciled = gross_in + gross_out
     if (gross_in < 0 or gross_out > 0 or abs(abs(reconciled) - abs(net)) > Decimal("0.2")
-            or (net < 0 and reconciled >= 0)):
+            or (net < 0 and reconciled >= 0) or (total[2].startswith("+") and reconciled < 0)):
         raise ValueError("WGC reported total failed gross-flow reconciliation")
     # OCR can drop a leading minus; the independently reported gross flows restore it.
     net = abs(net).copy_sign(reconciled)
@@ -346,7 +356,8 @@ def gold_pdf_observation(pdf, started_at, published_at):
         "status": "reported_estimate", "scope": "WGC global physically backed gold ETF flow estimate",
         "published_at": published_at.isoformat(), "source_page": int(page),
         "reported_complete_funds_pct": pct, "gross_inflow": float(gross_in), "gross_outflow": float(-gross_out),
-        "extraction": "OCR checked against gross flows",
+        "extraction": "OCR checked against gross flows; Negative Demand magnitude sign normalized only under reconciliation",
+        "outflow_sign_in_ocr": "unsigned" if outflow[1][0].isdigit() else "negative",
     }
 
 
