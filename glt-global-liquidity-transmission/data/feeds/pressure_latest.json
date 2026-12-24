@@ -1,7 +1,7 @@
 {
   "schema": "glt-v2.2-pressure-v1",
-  "started_at": "2026-12-24T05:59:12.926549+00:00",
-  "finished_at": "2026-12-24T05:59:13.711057+00:00",
+  "started_at": "2026-12-24T08:04:06.807588+00:00",
+  "finished_at": "2026-12-24T08:04:07.292710+00:00",
   "calendar_source": "https://www.nyse.com/trade/hours-calendars",
   "is_actual_fund_flow": false,
   "complete_count_at_collection": 6,
@@ -16,7 +16,7 @@
       "status": "reported",
       "observation_date": "2026-12-23",
       "value": 106.37000274658203,
-      "retrieved_at": "2026-12-24T05:59:13.157983+00:00",
+      "retrieved_at": "2026-12-24T08:04:06.872465+00:00",
       "selection_status": "newly_retrieved"
     },
     "DXY_latest_attempt": {
@@ -28,7 +28,7 @@
       "status": "reported",
       "observation_date": "2026-12-23",
       "value": 106.37000274658203,
-      "retrieved_at": "2026-12-24T05:59:13.157983+00:00"
+      "retrieved_at": "2026-12-24T08:04:06.872465+00:00"
     }
   },
   "observations": [
@@ -43,7 +43,7 @@
       "last_session_close": "2026-12-23T16:00:00-05:00",
       "required_bar_count": 5,
       "source_url": "https://api.nasdaq.com/api/quote/UUP/historical?assetclass=etf&fromdate=2026-12-16&todate=2026-12-23&limit=64",
-      "retrieved_at": "2026-12-24T05:59:13.214072+00:00",
+      "retrieved_at": "2026-12-24T08:04:07.077602+00:00",
       "status": "complete",
       "buy_pressure_usd": 118384045.44333333,
       "sell_pressure_usd": 102373192.43978222,
@@ -69,7 +69,7 @@
       "last_session_close": "2026-12-23T16:00:00-05:00",
       "required_bar_count": 6,
       "source_url": "https://api.nasdaq.com/api/quote/TLT/historical?assetclass=etf&fromdate=2026-12-15&todate=2026-12-23&limit=64",
-      "retrieved_at": "2026-12-24T05:59:13.178664+00:00",
+      "retrieved_at": "2026-12-24T08:04:07.060086+00:00",
       "status": "complete",
       "buy_pressure_usd": 2263975504.439664,
       "sell_pressure_usd": 4610954696.136406,
@@ -95,7 +95,7 @@
       "last_session_close": "2026-12-23T16:00:00-05:00",
       "required_bar_count": 5,
       "source_url": "https://api.nasdaq.com/api/quote/SPY/historical?assetclass=etf&fromdate=2026-12-16&todate=2026-12-23&limit=64",
-      "retrieved_at": "2026-12-24T05:59:13.206847+00:00",
+      "retrieved_at": "2026-12-24T08:04:07.068022+00:00",
       "status": "complete",
       "buy_pressure_usd": 173874716275.31708,
       "sell_pressure_usd": 0.0,
@@ -121,7 +121,7 @@
       "last_session_close": "2026-12-23T16:00:00-05:00",
       "required_bar_count": 10,
       "source_url": "https://api.nasdaq.com/api/quote/GLD/historical?assetclass=etf&fromdate=2026-12-09&todate=2026-12-23&limit=64",
-      "retrieved_at": "2026-12-24T05:59:13.215388+00:00",
+      "retrieved_at": "2026-12-24T08:04:07.150538+00:00",
       "status": "complete",
       "buy_pressure_usd": 7238706674.887476,
       "sell_pressure_usd": 6890767071.315588,
@@ -147,7 +147,7 @@
       "last_session_close": "2026-12-23T16:00:00-05:00",
       "required_bar_count": 5,
       "source_url": "https://api.nasdaq.com/api/quote/USO/historical?assetclass=etf&fromdate=2026-12-16&todate=2026-12-23&limit=64",
-      "retrieved_at": "2026-12-24T05:59:13.170122+00:00",
+      "retrieved_at": "2026-12-24T08:04:07.027714+00:00",
       "status": "complete",
       "buy_pressure_usd": 393520887.6730435,
       "sell_pressure_usd": 151197997.61647058,
@@ -173,7 +173,7 @@
       "last_session_close": "2026-12-24T00:00:00+00:00",
       "required_bar_count": 3,
       "source_url": "https://api.binance.us/api/v3/klines?symbol=BTCUSD&interval=1d&startTime=1797724800000&endTime=1798070399999&limit=10",
-      "retrieved_at": "2026-12-24T05:59:13.710569+00:00",
+      "retrieved_at": "2026-12-24T08:04:07.292212+00:00",
       "status": "complete",
       "buy_pressure_usd": 2526194.0064255875,
       "sell_pressure_usd": 2059035.6651608443,

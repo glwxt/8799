@@ -1,6 +1,6 @@
 {
   "schema": "glt-l4-scheduled-evidence-v1",
-  "started_at": "2026-12-24T05:58:57.183389+00:00",
+  "started_at": "2026-12-24T08:03:22.546812+00:00",
   "eligible_for_official_score": false,
   "observations": [
     {
@@ -29,38 +29,39 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "asia_equity_flow",
-      "observation_date": "2026-12-11",
-      "period_start": "2026-12-07",
+      "observation_date": "2026-12-18",
+      "period_start": "2026-12-14",
       "frequency": "weekly",
       "unit": "JPY",
-      "value": -531312518000,
+      "value": -33693467000,
       "status": "reported",
       "scope": "JPX Tokyo and Nagoya markets aggregate, foreign institutions and individuals",
-      "sales": 27091573956000,
-      "purchases": 26560261438000,
+      "sales": 28024535955000,
+      "purchases": 27990842488000,
       "foreign_investor_breakdown_jpy": {
         "institutions": {
-          "sales": 27011011286000,
-          "purchases": 26474783328000,
-          "net": -536227958000
+          "sales": 27935614053000,
+          "purchases": 27905697163000,
+          "net": -29916890000
         },
         "individuals": {
-          "sales": 80562670000,
-          "purchases": 85478110000,
-          "net": 4915440000
+          "sales": 88921902000,
+          "purchases": 85145325000,
+          "net": -3776577000
         }
       },
       "market": "Japan",
       "published_at": null,
       "index_url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/",
-      "source_url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/q9bvm90000002mrr-att/stock_1_w_20261207_20261211.xlsx",
-      "sha256": "94713d82237fbb62ea389f4bb290c35d3a53cddc8f062660b4cf9d54c93087b2",
-      "retrieved_at": "2026-12-24T05:58:59.357845+00:00"
+      "source_url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/q9bvm90000002zve-att/stock_1_w_20261214_20261218.xlsx",
+      "sha256": "68dc49e6bb3f1f3185a67e7b1848f92bbae2f0fe8a0b054d9a323a2f820aee6f",
+      "retrieved_at": "2026-12-24T08:03:29.020679+00:00",
+      "coverage_key": "JPX_TOKYO_NAGOYA_FOREIGN_V1"
     },
     {
       "indicator": "gold_flow",
@@ -80,7 +81,7 @@
       "release_url": "https://www.gold.org/goldhub/gold-focus/2026/12/weekly-markets-monitor-twice-fun",
       "source_url": "https://www.gold.org/download/file/21490/WMM_21_Dec_2026_Twice_the_fun.pdf",
       "sha256": "6138c806a3d401187f9a2deca99de4bdcf6cacef2b906b3cafde5f25cb34dc33",
-      "retrieved_at": "2026-12-24T05:59:01.339128+00:00",
+      "retrieved_at": "2026-12-24T08:03:31.458029+00:00",
       "article_published_at": "2026-12-21T12:00:00+00:00",
       "pdf_first_available_at": null,
       "pdf_first_verified_at": "2026-12-24T02:33:15.910304+00:00",
@@ -97,7 +98,7 @@
       "scope": "HKEX Shanghai and Shenzhen Southbound Stock Connect only",
       "source_url": "https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261223e.js",
       "sha256": "c2e26835fe1097a21a317ed63b6552f95b16ebe1e1e7e54c7e59412b26280a9a",
-      "retrieved_at": "2026-12-24T05:59:01.601691+00:00",
+      "retrieved_at": "2026-12-24T08:03:31.927410+00:00",
       "published_at": null,
       "purchases": 45946.88,
       "sales": 47869.85,
@@ -115,7 +116,8 @@
         }
       },
       "source_page": "https://www.hkex.com.hk/Mutual-Market/Stock-Connect/Statistics/Daily-Statistics?sc_lang=en",
-      "coverage_key": "HKEX_SSE_SZSE_SOUTHBOUND_V1"
+      "coverage_key": "HKEX_SSE_SZSE_SOUTHBOUND_V1",
+      "selection_status": "newly_retrieved"
     },
     {
       "indicator": "asia_equity_flow",
@@ -127,15 +129,16 @@
       "status": "reported",
       "scope": "KRX KOSPI (STK) stocks; foreign investors plus other foreigners",
       "source_url": "https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd",
-      "sha256": "6d80420be091a840b3af4a857144e7958bda74f7025c51f2229d0831e0ed66b3",
-      "retrieved_at": "2026-12-24T05:59:01.817694+00:00",
+      "sha256": "8a5d78c38850c2c8b39b0feac81a108764a98db9687172a41d2771f700061f07",
+      "retrieved_at": "2026-12-24T08:03:31.907372+00:00",
       "published_at": null,
       "purchases": 4191414624739,
       "sales": 4170797239115,
       "source_page": "https://data.krx.co.kr/contents/MDC/MDI/outerLoader/index.cmd?screenId=MDCSTAT022",
       "query_date": "20261223",
       "request_bld": "dbms/MDC_OUT/STAT/standard/MDCSTAT02201_OUT",
-      "coverage_key": "KRX_STK_FOREIGN_V1"
+      "coverage_key": "KRX_STK_FOREIGN_V1",
+      "selection_status": "newly_retrieved"
     },
     {
       "indicator": "asia_equity_flow",
@@ -148,7 +151,7 @@
       "scope": "Fixed 510300 Huatai-PineBridge CSI 300 ETF only: estimated net creation/redemption using same-day NAV; not mainland foreign or all A-share flows",
       "source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-23",
       "sha256": "42f77f9cb004b87ec50e93b5643b3a01eccda6862189182fc555b0b12e01eb14",
-      "retrieved_at": "2026-12-24T05:59:12.848648+00:00",
+      "retrieved_at": "2026-12-24T08:03:39.661407+00:00",
       "published_at": null,
       "source_page": "https://www.sse.com.cn/assortment/fund/etf/list/scale/",
       "coverage_key": "SSE_510300_SHARE_DELTA_NAV_V1",
@@ -167,7 +170,31 @@
       "nav_source_url": "https://stock.finance.sina.com.cn/fundInfo/view/FundInfo_LSJZ.php?symbol=510300",
       "nav_sha256": "3cb038fb0d34a1fe432bce2900f9ce99a881b6b6482838edab377d571252ae31",
       "previous_share_source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-22",
-      "previous_share_sha256": "ed6e9b1641ad97153c21aa9077fe976073d5d61e7fd2b1f7ce6828ddd8cb55cd"
+      "previous_share_sha256": "ed6e9b1641ad97153c21aa9077fe976073d5d61e7fd2b1f7ce6828ddd8cb55cd",
+      "selection_status": "newly_retrieved"
+    },
+    {
+      "indicator": "asia_equity_flow",
+      "market": "Taiwan",
+      "observation_date": "2026-12-23",
+      "frequency": "daily",
+      "unit": "TWD",
+      "value": 10437493070,
+      "status": "reported",
+      "scope": "外資及陸資(不含外資自營商)",
+      "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261223&type=day&response=json",
+      "sha256": "8ca789cc3459b652c0832824a89d1ed1acad9f0623e78c651fdd8888a0b23b69",
+      "retrieved_at": "2026-12-24T08:03:32.019689+00:00",
+      "published_at": null,
+      "purchases": 265642324574,
+      "sales": 255204831504,
+      "coverage_key": "TWSE_FOREIGN_EX_DEALER_V1",
+      "foreign_dealer_status": "reported",
+      "foreign_dealer_purchases": 0,
+      "foreign_dealer_sales": 0,
+      "foreign_dealer_net": 0,
+      "foreign_including_dealers_net": 10437493070,
+      "selection_status": "newly_retrieved"
     }
   ],
   "history_observations": [
@@ -197,8 +224,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -226,8 +253,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -255,8 +282,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -284,8 +311,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -313,8 +340,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -342,8 +369,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -371,8 +398,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -400,8 +427,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -429,8 +456,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -458,8 +485,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -487,8 +514,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -516,8 +543,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -545,8 +572,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -574,8 +601,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -603,8 +630,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -632,8 +659,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -661,8 +688,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -690,8 +717,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -719,8 +746,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -748,8 +775,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -777,8 +804,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -806,8 +833,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -835,8 +862,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -864,8 +891,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -893,8 +920,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -922,8 +949,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -951,8 +978,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -980,8 +1007,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1009,8 +1036,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1038,8 +1065,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1067,8 +1094,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1096,8 +1123,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1125,8 +1152,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1154,8 +1181,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1183,8 +1210,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1212,8 +1239,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1241,8 +1268,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1270,8 +1297,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1299,8 +1326,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1328,8 +1355,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1357,8 +1384,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1386,8 +1413,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1415,8 +1442,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1444,8 +1471,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1473,8 +1500,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1502,8 +1529,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1531,8 +1558,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1560,8 +1587,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1589,8 +1616,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1618,8 +1645,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1647,8 +1674,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1676,8 +1703,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1705,8 +1732,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1734,8 +1761,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1763,8 +1790,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1792,8 +1819,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1821,8 +1848,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1850,8 +1877,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1879,8 +1906,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1908,8 +1935,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1937,8 +1964,349 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "a1f7cd5b076ed9d725fc4fec067475f2aec00c476fd27bac0f5e07717ebe0379",
-      "retrieved_at": "2026-12-24T05:58:58.116601+00:00"
+      "sha256": "1bba87c6e6c605acfb7bf541edea7a0f81976de989145a3f7647d41da20b3bb9",
+      "retrieved_at": "2026-12-24T08:03:23.703639+00:00"
+    },
+    {
+      "indicator": "asia_equity_flow",
+      "observation_date": "2026-11-20",
+      "period_start": "2026-11-16",
+      "frequency": "weekly",
+      "unit": "JPY",
+      "value": -918843730000,
+      "status": "reported",
+      "scope": "JPX Tokyo and Nagoya markets aggregate, foreign institutions and individuals",
+      "sales": 30892425162000,
+      "purchases": 29973581432000,
+      "foreign_investor_breakdown_jpy": {
+        "institutions": {
+          "sales": 30814944424000,
+          "purchases": 29891885746000,
+          "net": -923058678000
+        },
+        "individuals": {
+          "sales": 77480738000,
+          "purchases": 81695686000,
+          "net": 4214948000
+        }
+      },
+      "market": "Japan",
+      "published_at": null,
+      "index_url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/",
+      "source_url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/vk0khi000002x65f-att/stock_1_w_20261116_20261120.xlsx",
+      "sha256": "c2d3eaebeb79949877255e7c8ca5146a4083cb9e66bf6118b12f8b87ddb4c8c5",
+      "retrieved_at": "2026-12-24T08:03:29.020561+00:00",
+      "coverage_key": "JPX_TOKYO_NAGOYA_FOREIGN_V1"
+    },
+    {
+      "indicator": "asia_equity_flow",
+      "observation_date": "2026-11-27",
+      "period_start": "2026-11-24",
+      "frequency": "weekly",
+      "unit": "JPY",
+      "value": -394807791000,
+      "status": "reported",
+      "scope": "JPX Tokyo and Nagoya markets aggregate, foreign institutions and individuals",
+      "sales": 22956668110000,
+      "purchases": 22561860319000,
+      "foreign_investor_breakdown_jpy": {
+        "institutions": {
+          "sales": 22896052639000,
+          "purchases": 22507636396000,
+          "net": -388416243000
+        },
+        "individuals": {
+          "sales": 60615471000,
+          "purchases": 54223923000,
+          "net": -6391548000
+        }
+      },
+      "market": "Japan",
+      "published_at": null,
+      "index_url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/",
+      "source_url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/vk0khi000002xhdc-att/stock_1_w_20261124_20261127.xlsx",
+      "sha256": "c9c242e0c4e53decb5e8f21450cb0f247ef9d57c6537cca23ddf5580438f848e",
+      "retrieved_at": "2026-12-24T08:03:28.743659+00:00",
+      "coverage_key": "JPX_TOKYO_NAGOYA_FOREIGN_V1"
+    },
+    {
+      "indicator": "asia_equity_flow",
+      "observation_date": "2026-12-04",
+      "period_start": "2026-11-30",
+      "frequency": "weekly",
+      "unit": "JPY",
+      "value": -595736810000,
+      "status": "reported",
+      "scope": "JPX Tokyo and Nagoya markets aggregate, foreign institutions and individuals",
+      "sales": 35055941593000,
+      "purchases": 34460204783000,
+      "foreign_investor_breakdown_jpy": {
+        "institutions": {
+          "sales": 34952443340000,
+          "purchases": 34359916603000,
+          "net": -592526737000
+        },
+        "individuals": {
+          "sales": 103498253000,
+          "purchases": 100288180000,
+          "net": -3210073000
+        }
+      },
+      "market": "Japan",
+      "published_at": null,
+      "index_url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/",
+      "source_url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/vk0khi000002xsoo-att/stock_1_w_20261130_20261204.xlsx",
+      "sha256": "eaf4ee964fd92c3232bde669ea8278195fcc7f31a1e2055fc2ab96e90f45be79",
+      "retrieved_at": "2026-12-24T08:03:28.542567+00:00",
+      "coverage_key": "JPX_TOKYO_NAGOYA_FOREIGN_V1"
+    },
+    {
+      "indicator": "asia_equity_flow",
+      "observation_date": "2026-12-11",
+      "period_start": "2026-12-07",
+      "frequency": "weekly",
+      "unit": "JPY",
+      "value": -531312518000,
+      "status": "reported",
+      "scope": "JPX Tokyo and Nagoya markets aggregate, foreign institutions and individuals",
+      "sales": 27091573956000,
+      "purchases": 26560261438000,
+      "foreign_investor_breakdown_jpy": {
+        "institutions": {
+          "sales": 27011011286000,
+          "purchases": 26474783328000,
+          "net": -536227958000
+        },
+        "individuals": {
+          "sales": 80562670000,
+          "purchases": 85478110000,
+          "net": 4915440000
+        }
+      },
+      "market": "Japan",
+      "published_at": null,
+      "index_url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/",
+      "source_url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/q9bvm90000002mrr-att/stock_1_w_20261207_20261211.xlsx",
+      "sha256": "94713d82237fbb62ea389f4bb290c35d3a53cddc8f062660b4cf9d54c93087b2",
+      "retrieved_at": "2026-12-24T05:58:59.357845+00:00",
+      "coverage_key": "JPX_TOKYO_NAGOYA_FOREIGN_V1"
+    },
+    {
+      "indicator": "asia_equity_flow",
+      "observation_date": "2026-12-18",
+      "period_start": "2026-12-14",
+      "frequency": "weekly",
+      "unit": "JPY",
+      "value": -33693467000,
+      "status": "reported",
+      "scope": "JPX Tokyo and Nagoya markets aggregate, foreign institutions and individuals",
+      "sales": 28024535955000,
+      "purchases": 27990842488000,
+      "foreign_investor_breakdown_jpy": {
+        "institutions": {
+          "sales": 27935614053000,
+          "purchases": 27905697163000,
+          "net": -29916890000
+        },
+        "individuals": {
+          "sales": 88921902000,
+          "purchases": 85145325000,
+          "net": -3776577000
+        }
+      },
+      "market": "Japan",
+      "published_at": null,
+      "index_url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/",
+      "source_url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/q9bvm90000002zve-att/stock_1_w_20261214_20261218.xlsx",
+      "sha256": "68dc49e6bb3f1f3185a67e7b1848f92bbae2f0fe8a0b054d9a323a2f820aee6f",
+      "retrieved_at": "2026-12-24T08:03:28.299433+00:00",
+      "coverage_key": "JPX_TOKYO_NAGOYA_FOREIGN_V1"
+    },
+    {
+      "indicator": "asia_equity_flow",
+      "market": "Hong Kong",
+      "observation_date": "2026-12-10",
+      "frequency": "daily",
+      "unit": "HKD millions",
+      "value": -7636.25,
+      "status": "reported",
+      "scope": "HKEX Shanghai and Shenzhen Southbound Stock Connect only",
+      "source_url": "https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261210e.js",
+      "sha256": "365d9edce1182de9776df97e111548a3d79a8ccb88efb0817c8007ac0861c4ee",
+      "retrieved_at": "2026-12-24T08:03:33.738303+00:00",
+      "published_at": null,
+      "purchases": 36074.36,
+      "sales": 43710.61,
+      "channel_count": 2,
+      "channels": {
+        "SSE Southbound": {
+          "buy": 23389.37,
+          "sell": 25720.52,
+          "gross": 49109.89
+        },
+        "SZSE Southbound": {
+          "buy": 12684.99,
+          "sell": 17990.09,
+          "gross": 30675.08
+        }
+      },
+      "source_page": "https://www.hkex.com.hk/Mutual-Market/Stock-Connect/Statistics/Daily-Statistics?sc_lang=en",
+      "coverage_key": "HKEX_SSE_SZSE_SOUTHBOUND_V1"
+    },
+    {
+      "indicator": "asia_equity_flow",
+      "market": "Hong Kong",
+      "observation_date": "2026-12-11",
+      "frequency": "daily",
+      "unit": "HKD millions",
+      "value": 8818.53,
+      "status": "reported",
+      "scope": "HKEX Shanghai and Shenzhen Southbound Stock Connect only",
+      "source_url": "https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261211e.js",
+      "sha256": "d2d756fc192c5e0b6bd059b20a8d4ef3bf468729a2a6b8f24ad691af2054f6a6",
+      "retrieved_at": "2026-12-24T08:03:33.536701+00:00",
+      "published_at": null,
+      "purchases": 53394.26,
+      "sales": 44575.73,
+      "channel_count": 2,
+      "channels": {
+        "SSE Southbound": {
+          "buy": 29656.72,
+          "sell": 23158.35,
+          "gross": 52815.07
+        },
+        "SZSE Southbound": {
+          "buy": 23737.54,
+          "sell": 21417.38,
+          "gross": 45154.92
+        }
+      },
+      "source_page": "https://www.hkex.com.hk/Mutual-Market/Stock-Connect/Statistics/Daily-Statistics?sc_lang=en",
+      "coverage_key": "HKEX_SSE_SZSE_SOUTHBOUND_V1"
+    },
+    {
+      "indicator": "asia_equity_flow",
+      "market": "Hong Kong",
+      "observation_date": "2026-12-14",
+      "frequency": "daily",
+      "unit": "HKD millions",
+      "value": 5068.68,
+      "status": "reported",
+      "scope": "HKEX Shanghai and Shenzhen Southbound Stock Connect only",
+      "source_url": "https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261214e.js",
+      "sha256": "2136ba3456ebf14b8c3bd8f78aca1c6b2232cbead29e19679a0c416fd148a561",
+      "retrieved_at": "2026-12-24T08:03:33.309514+00:00",
+      "published_at": null,
+      "purchases": 40614.13,
+      "sales": 35545.45,
+      "channel_count": 2,
+      "channels": {
+        "SSE Southbound": {
+          "buy": 24839.74,
+          "sell": 21868.26,
+          "gross": 46708
+        },
+        "SZSE Southbound": {
+          "buy": 15774.39,
+          "sell": 13677.19,
+          "gross": 29451.58
+        }
+      },
+      "source_page": "https://www.hkex.com.hk/Mutual-Market/Stock-Connect/Statistics/Daily-Statistics?sc_lang=en",
+      "coverage_key": "HKEX_SSE_SZSE_SOUTHBOUND_V1"
+    },
+    {
+      "indicator": "asia_equity_flow",
+      "market": "Hong Kong",
+      "observation_date": "2026-12-15",
+      "frequency": "daily",
+      "unit": "HKD millions",
+      "value": 10277.2,
+      "status": "reported",
+      "scope": "HKEX Shanghai and Shenzhen Southbound Stock Connect only",
+      "source_url": "https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261215e.js",
+      "sha256": "fef79d0952aa2321e894f32688145c56d9e1c6ad76ec5866b1a4ca2e28361107",
+      "retrieved_at": "2026-12-24T08:03:33.115544+00:00",
+      "published_at": null,
+      "purchases": 40300.23,
+      "sales": 30023.03,
+      "channel_count": 2,
+      "channels": {
+        "SSE Southbound": {
+          "buy": 27015.09,
+          "sell": 19701.86,
+          "gross": 46716.95
+        },
+        "SZSE Southbound": {
+          "buy": 13285.14,
+          "sell": 10321.17,
+          "gross": 23606.31
+        }
+      },
+      "source_page": "https://www.hkex.com.hk/Mutual-Market/Stock-Connect/Statistics/Daily-Statistics?sc_lang=en",
+      "coverage_key": "HKEX_SSE_SZSE_SOUTHBOUND_V1"
+    },
+    {
+      "indicator": "asia_equity_flow",
+      "market": "Hong Kong",
+      "observation_date": "2026-12-17",
+      "frequency": "daily",
+      "unit": "HKD millions",
+      "value": 2235.31,
+      "status": "reported",
+      "scope": "HKEX Shanghai and Shenzhen Southbound Stock Connect only",
+      "source_url": "https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261217e.js",
+      "sha256": "e66fd27da10d3204e3e05e824196eda36249093c42ff94cea49eea25fba9f43d",
+      "retrieved_at": "2026-12-24T08:03:32.691118+00:00",
+      "published_at": null,
+      "purchases": 33423.61,
+      "sales": 31188.3,
+      "channel_count": 2,
+      "channels": {
+        "SSE Southbound": {
+          "buy": 23091.63,
+          "sell": 19847.27,
+          "gross": 42938.9
+        },
+        "SZSE Southbound": {
+          "buy": 10331.98,
+          "sell": 11341.03,
+          "gross": 21673.01
+        }
+      },
+      "source_page": "https://www.hkex.com.hk/Mutual-Market/Stock-Connect/Statistics/Daily-Statistics?sc_lang=en",
+      "coverage_key": "HKEX_SSE_SZSE_SOUTHBOUND_V1"
+    },
+    {
+      "indicator": "asia_equity_flow",
+      "market": "Hong Kong",
+      "observation_date": "2026-12-18",
+      "frequency": "daily",
+      "unit": "HKD millions",
+      "value": -12648.67,
+      "status": "reported",
+      "scope": "HKEX Shanghai and Shenzhen Southbound Stock Connect only",
+      "source_url": "https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261218e.js",
+      "sha256": "5cf74e2dec958352a72553d3e3314002ec66e7d10e466c8d509bd07c3370e6e8",
+      "retrieved_at": "2026-12-24T08:03:32.183584+00:00",
+      "published_at": null,
+      "purchases": 34864.21,
+      "sales": 47512.88,
+      "channel_count": 2,
+      "channels": {
+        "SSE Southbound": {
+          "buy": 24140.17,
+          "sell": 30447.82,
+          "gross": 54587.99
+        },
+        "SZSE Southbound": {
+          "buy": 10724.04,
+          "sell": 17065.06,
+          "gross": 27789.1
+        }
+      },
+      "source_page": "https://www.hkex.com.hk/Mutual-Market/Stock-Connect/Statistics/Daily-Statistics?sc_lang=en",
+      "coverage_key": "HKEX_SSE_SZSE_SOUTHBOUND_V1"
     },
     {
       "indicator": "asia_equity_flow",
@@ -2013,7 +2381,7 @@
       "scope": "HKEX Shanghai and Shenzhen Southbound Stock Connect only",
       "source_url": "https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261223e.js",
       "sha256": "c2e26835fe1097a21a317ed63b6552f95b16ebe1e1e7e54c7e59412b26280a9a",
-      "retrieved_at": "2026-12-24T05:59:01.601691+00:00",
+      "retrieved_at": "2026-12-24T08:03:31.927410+00:00",
       "published_at": null,
       "purchases": 45946.88,
       "sales": 47869.85,
@@ -2036,6 +2404,230 @@
     {
       "indicator": "asia_equity_flow",
       "market": "Mainland China",
+      "observation_date": "2026-12-14",
+      "frequency": "daily",
+      "unit": "CNY",
+      "value": 142983360,
+      "status": "estimated",
+      "scope": "Fixed 510300 Huatai-PineBridge CSI 300 ETF only: estimated net creation/redemption using same-day NAV; not mainland foreign or all A-share flows",
+      "source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-14",
+      "sha256": "e5adc5647843d9190792e57273913cad6a27578eda740ce202f0cc90051bb0c2",
+      "retrieved_at": "2026-12-24T08:04:06.712647+00:00",
+      "published_at": null,
+      "source_page": "https://www.sse.com.cn/assortment/fund/etf/list/scale/",
+      "coverage_key": "SSE_510300_SHARE_DELTA_NAV_V1",
+      "fund_ids": [
+        "510300"
+      ],
+      "reported_funds": 1,
+      "expected_funds": 1,
+      "proxy_method": "(current official shares - previous dated session shares) × same-day unadjusted fund NAV",
+      "previous_observation_date": "2026-12-11",
+      "current_shares": 59810887700,
+      "previous_shares": 59775787700,
+      "net_share_change": 35100000,
+      "nav": 4.0736,
+      "nav_date": "2026-12-14",
+      "nav_source_url": "https://stock.finance.sina.com.cn/fundInfo/view/FundInfo_LSJZ.php?symbol=510300",
+      "nav_sha256": "3cb038fb0d34a1fe432bce2900f9ce99a881b6b6482838edab377d571252ae31",
+      "previous_share_source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-11",
+      "previous_share_sha256": "80ea0d446969b77fbe4fd5f8c77062692348b4ef925d5b2688bd570c0f9fe456"
+    },
+    {
+      "indicator": "asia_equity_flow",
+      "market": "Mainland China",
+      "observation_date": "2026-12-15",
+      "frequency": "daily",
+      "unit": "CNY",
+      "value": 494091900,
+      "status": "estimated",
+      "scope": "Fixed 510300 Huatai-PineBridge CSI 300 ETF only: estimated net creation/redemption using same-day NAV; not mainland foreign or all A-share flows",
+      "source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-15",
+      "sha256": "e85acd749f96a61bf958a0f49d18d62285a8a9a5e91a3bf969c0ac397d7410a6",
+      "retrieved_at": "2026-12-24T08:04:02.986078+00:00",
+      "published_at": null,
+      "source_page": "https://www.sse.com.cn/assortment/fund/etf/list/scale/",
+      "coverage_key": "SSE_510300_SHARE_DELTA_NAV_V1",
+      "fund_ids": [
+        "510300"
+      ],
+      "reported_funds": 1,
+      "expected_funds": 1,
+      "proxy_method": "(current official shares - previous dated session shares) × same-day unadjusted fund NAV",
+      "previous_observation_date": "2026-12-14",
+      "current_shares": 59932387700,
+      "previous_shares": 59810887700,
+      "net_share_change": 121500000,
+      "nav": 4.0666,
+      "nav_date": "2026-12-15",
+      "nav_source_url": "https://stock.finance.sina.com.cn/fundInfo/view/FundInfo_LSJZ.php?symbol=510300",
+      "nav_sha256": "3cb038fb0d34a1fe432bce2900f9ce99a881b6b6482838edab377d571252ae31",
+      "previous_share_source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-14",
+      "previous_share_sha256": "e5adc5647843d9190792e57273913cad6a27578eda740ce202f0cc90051bb0c2"
+    },
+    {
+      "indicator": "asia_equity_flow",
+      "market": "Mainland China",
+      "observation_date": "2026-12-16",
+      "frequency": "daily",
+      "unit": "CNY",
+      "value": 425022840,
+      "status": "estimated",
+      "scope": "Fixed 510300 Huatai-PineBridge CSI 300 ETF only: estimated net creation/redemption using same-day NAV; not mainland foreign or all A-share flows",
+      "source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-16",
+      "sha256": "81ac7fd0ba576bf111a4f1e6c8f618ec5fe9a873e5d8b9289e1808e6931789a5",
+      "retrieved_at": "2026-12-24T08:03:56.860405+00:00",
+      "published_at": null,
+      "source_page": "https://www.sse.com.cn/assortment/fund/etf/list/scale/",
+      "coverage_key": "SSE_510300_SHARE_DELTA_NAV_V1",
+      "fund_ids": [
+        "510300"
+      ],
+      "reported_funds": 1,
+      "expected_funds": 1,
+      "proxy_method": "(current official shares - previous dated session shares) × same-day unadjusted fund NAV",
+      "previous_observation_date": "2026-12-15",
+      "current_shares": 60036787700,
+      "previous_shares": 59932387700,
+      "net_share_change": 104400000,
+      "nav": 4.0711,
+      "nav_date": "2026-12-16",
+      "nav_source_url": "https://stock.finance.sina.com.cn/fundInfo/view/FundInfo_LSJZ.php?symbol=510300",
+      "nav_sha256": "3cb038fb0d34a1fe432bce2900f9ce99a881b6b6482838edab377d571252ae31",
+      "previous_share_source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-15",
+      "previous_share_sha256": "e85acd749f96a61bf958a0f49d18d62285a8a9a5e91a3bf969c0ac397d7410a6"
+    },
+    {
+      "indicator": "asia_equity_flow",
+      "market": "Mainland China",
+      "observation_date": "2026-12-17",
+      "frequency": "daily",
+      "unit": "CNY",
+      "value": 2786515650,
+      "status": "estimated",
+      "scope": "Fixed 510300 Huatai-PineBridge CSI 300 ETF only: estimated net creation/redemption using same-day NAV; not mainland foreign or all A-share flows",
+      "source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-17",
+      "sha256": "c10a0588c7c58cb07a17baab4fa83d4f0aad4b03b741384a0d137aa2dd5fe91c",
+      "retrieved_at": "2026-12-24T08:03:53.788307+00:00",
+      "published_at": null,
+      "source_page": "https://www.sse.com.cn/assortment/fund/etf/list/scale/",
+      "coverage_key": "SSE_510300_SHARE_DELTA_NAV_V1",
+      "fund_ids": [
+        "510300"
+      ],
+      "reported_funds": 1,
+      "expected_funds": 1,
+      "proxy_method": "(current official shares - previous dated session shares) × same-day unadjusted fund NAV",
+      "previous_observation_date": "2026-12-16",
+      "current_shares": 60721687700,
+      "previous_shares": 60036787700,
+      "net_share_change": 684900000,
+      "nav": 4.0685,
+      "nav_date": "2026-12-17",
+      "nav_source_url": "https://stock.finance.sina.com.cn/fundInfo/view/FundInfo_LSJZ.php?symbol=510300",
+      "nav_sha256": "3cb038fb0d34a1fe432bce2900f9ce99a881b6b6482838edab377d571252ae31",
+      "previous_share_source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-16",
+      "previous_share_sha256": "81ac7fd0ba576bf111a4f1e6c8f618ec5fe9a873e5d8b9289e1808e6931789a5"
+    },
+    {
+      "indicator": "asia_equity_flow",
+      "market": "Mainland China",
+      "observation_date": "2026-12-18",
+      "frequency": "daily",
+      "unit": "CNY",
+      "value": 11265726960,
+      "status": "estimated",
+      "scope": "Fixed 510300 Huatai-PineBridge CSI 300 ETF only: estimated net creation/redemption using same-day NAV; not mainland foreign or all A-share flows",
+      "source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-18",
+      "sha256": "1502f09b3bbfab5b3f3f61b51e0611c6fd35626bbdf2b37ea5e09064aad732a5",
+      "retrieved_at": "2026-12-24T08:03:49.785122+00:00",
+      "published_at": null,
+      "source_page": "https://www.sse.com.cn/assortment/fund/etf/list/scale/",
+      "coverage_key": "SSE_510300_SHARE_DELTA_NAV_V1",
+      "fund_ids": [
+        "510300"
+      ],
+      "reported_funds": 1,
+      "expected_funds": 1,
+      "proxy_method": "(current official shares - previous dated session shares) × same-day unadjusted fund NAV",
+      "previous_observation_date": "2026-12-17",
+      "current_shares": 63490087700,
+      "previous_shares": 60721687700,
+      "net_share_change": 2768400000,
+      "nav": 4.0694,
+      "nav_date": "2026-12-18",
+      "nav_source_url": "https://stock.finance.sina.com.cn/fundInfo/view/FundInfo_LSJZ.php?symbol=510300",
+      "nav_sha256": "3cb038fb0d34a1fe432bce2900f9ce99a881b6b6482838edab377d571252ae31",
+      "previous_share_source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-17",
+      "previous_share_sha256": "c10a0588c7c58cb07a17baab4fa83d4f0aad4b03b741384a0d137aa2dd5fe91c"
+    },
+    {
+      "indicator": "asia_equity_flow",
+      "market": "Mainland China",
+      "observation_date": "2026-12-21",
+      "frequency": "daily",
+      "unit": "CNY",
+      "value": 3238807950,
+      "status": "estimated",
+      "scope": "Fixed 510300 Huatai-PineBridge CSI 300 ETF only: estimated net creation/redemption using same-day NAV; not mainland foreign or all A-share flows",
+      "source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-21",
+      "sha256": "16f120885ca4c283416c66415128793ffc71ba6a24e04c240019cc5f16cc8ac8",
+      "retrieved_at": "2026-12-24T08:03:46.379945+00:00",
+      "published_at": null,
+      "source_page": "https://www.sse.com.cn/assortment/fund/etf/list/scale/",
+      "coverage_key": "SSE_510300_SHARE_DELTA_NAV_V1",
+      "fund_ids": [
+        "510300"
+      ],
+      "reported_funds": 1,
+      "expected_funds": 1,
+      "proxy_method": "(current official shares - previous dated session shares) × same-day unadjusted fund NAV",
+      "previous_observation_date": "2026-12-18",
+      "current_shares": 64286587700,
+      "previous_shares": 63490087700,
+      "net_share_change": 796500000,
+      "nav": 4.0663,
+      "nav_date": "2026-12-21",
+      "nav_source_url": "https://stock.finance.sina.com.cn/fundInfo/view/FundInfo_LSJZ.php?symbol=510300",
+      "nav_sha256": "3cb038fb0d34a1fe432bce2900f9ce99a881b6b6482838edab377d571252ae31",
+      "previous_share_source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-18",
+      "previous_share_sha256": "1502f09b3bbfab5b3f3f61b51e0611c6fd35626bbdf2b37ea5e09064aad732a5"
+    },
+    {
+      "indicator": "asia_equity_flow",
+      "market": "Mainland China",
+      "observation_date": "2026-12-22",
+      "frequency": "daily",
+      "unit": "CNY",
+      "value": 12295649520,
+      "status": "estimated",
+      "scope": "Fixed 510300 Huatai-PineBridge CSI 300 ETF only: estimated net creation/redemption using same-day NAV; not mainland foreign or all A-share flows",
+      "source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-22",
+      "sha256": "ed6e9b1641ad97153c21aa9077fe976073d5d61e7fd2b1f7ce6828ddd8cb55cd",
+      "retrieved_at": "2026-12-24T08:03:43.138699+00:00",
+      "published_at": null,
+      "source_page": "https://www.sse.com.cn/assortment/fund/etf/list/scale/",
+      "coverage_key": "SSE_510300_SHARE_DELTA_NAV_V1",
+      "fund_ids": [
+        "510300"
+      ],
+      "reported_funds": 1,
+      "expected_funds": 1,
+      "proxy_method": "(current official shares - previous dated session shares) × same-day unadjusted fund NAV",
+      "previous_observation_date": "2026-12-21",
+      "current_shares": 67333987700,
+      "previous_shares": 64286587700,
+      "net_share_change": 3047400000,
+      "nav": 4.0348,
+      "nav_date": "2026-12-22",
+      "nav_source_url": "https://stock.finance.sina.com.cn/fundInfo/view/FundInfo_LSJZ.php?symbol=510300",
+      "nav_sha256": "3cb038fb0d34a1fe432bce2900f9ce99a881b6b6482838edab377d571252ae31",
+      "previous_share_source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-21",
+      "previous_share_sha256": "16f120885ca4c283416c66415128793ffc71ba6a24e04c240019cc5f16cc8ac8"
+    },
+    {
+      "indicator": "asia_equity_flow",
+      "market": "Mainland China",
       "observation_date": "2026-12-23",
       "frequency": "daily",
       "unit": "CNY",
@@ -2044,7 +2636,7 @@
       "scope": "Fixed 510300 Huatai-PineBridge CSI 300 ETF only: estimated net creation/redemption using same-day NAV; not mainland foreign or all A-share flows",
       "source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-23",
       "sha256": "42f77f9cb004b87ec50e93b5643b3a01eccda6862189182fc555b0b12e01eb14",
-      "retrieved_at": "2026-12-24T05:59:12.848648+00:00",
+      "retrieved_at": "2026-12-24T08:03:39.661407+00:00",
       "published_at": null,
       "source_page": "https://www.sse.com.cn/assortment/fund/etf/list/scale/",
       "coverage_key": "SSE_510300_SHARE_DELTA_NAV_V1",
@@ -2064,6 +2656,146 @@
       "nav_sha256": "3cb038fb0d34a1fe432bce2900f9ce99a881b6b6482838edab377d571252ae31",
       "previous_share_source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-22",
       "previous_share_sha256": "ed6e9b1641ad97153c21aa9077fe976073d5d61e7fd2b1f7ce6828ddd8cb55cd"
+    },
+    {
+      "indicator": "asia_equity_flow",
+      "market": "South Korea",
+      "observation_date": "2026-12-10",
+      "frequency": "daily",
+      "unit": "KRW",
+      "value": -550130282228,
+      "status": "reported",
+      "scope": "KRX KOSPI (STK) stocks; foreign investors plus other foreigners",
+      "source_url": "https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd",
+      "sha256": "b4e178b0e44edce13749f3f4731c377996e60381bfa277d9e7a7cb0acacc322b",
+      "retrieved_at": "2026-12-24T08:03:33.698165+00:00",
+      "published_at": null,
+      "purchases": 7161218369326,
+      "sales": 7711348651554,
+      "source_page": "https://data.krx.co.kr/contents/MDC/MDI/outerLoader/index.cmd?screenId=MDCSTAT022",
+      "query_date": "20261210",
+      "request_bld": "dbms/MDC_OUT/STAT/standard/MDCSTAT02201_OUT",
+      "coverage_key": "KRX_STK_FOREIGN_V1"
+    },
+    {
+      "indicator": "asia_equity_flow",
+      "market": "South Korea",
+      "observation_date": "2026-12-11",
+      "frequency": "daily",
+      "unit": "KRW",
+      "value": -2659931440641,
+      "status": "reported",
+      "scope": "KRX KOSPI (STK) stocks; foreign investors plus other foreigners",
+      "source_url": "https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd",
+      "sha256": "52717e5240fed9b3fbe4831024772a661c32cfa8454af8371a16312b07a3e61a",
+      "retrieved_at": "2026-12-24T08:03:33.431166+00:00",
+      "published_at": null,
+      "purchases": 4335760680115,
+      "sales": 6995692120756,
+      "source_page": "https://data.krx.co.kr/contents/MDC/MDI/outerLoader/index.cmd?screenId=MDCSTAT022",
+      "query_date": "20261211",
+      "request_bld": "dbms/MDC_OUT/STAT/standard/MDCSTAT02201_OUT",
+      "coverage_key": "KRX_STK_FOREIGN_V1"
+    },
+    {
+      "indicator": "asia_equity_flow",
+      "market": "South Korea",
+      "observation_date": "2026-12-14",
+      "frequency": "daily",
+      "unit": "KRW",
+      "value": -963790761309,
+      "status": "reported",
+      "scope": "KRX KOSPI (STK) stocks; foreign investors plus other foreigners",
+      "source_url": "https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd",
+      "sha256": "0366c8f3b909affaff0e2d883b4a6fbab551d07cd89d05e67e778f5ea925cd91",
+      "retrieved_at": "2026-12-24T08:03:33.217831+00:00",
+      "published_at": null,
+      "purchases": 4529127034861,
+      "sales": 5492917796170,
+      "source_page": "https://data.krx.co.kr/contents/MDC/MDI/outerLoader/index.cmd?screenId=MDCSTAT022",
+      "query_date": "20261214",
+      "request_bld": "dbms/MDC_OUT/STAT/standard/MDCSTAT02201_OUT",
+      "coverage_key": "KRX_STK_FOREIGN_V1"
+    },
+    {
+      "indicator": "asia_equity_flow",
+      "market": "South Korea",
+      "observation_date": "2026-12-15",
+      "frequency": "daily",
+      "unit": "KRW",
+      "value": -2808155569817,
+      "status": "reported",
+      "scope": "KRX KOSPI (STK) stocks; foreign investors plus other foreigners",
+      "source_url": "https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd",
+      "sha256": "53570d83b1b9aa4839880e26082b6b5cfaff35f5a1ef7cfabf16e9866384d62f",
+      "retrieved_at": "2026-12-24T08:03:32.850990+00:00",
+      "published_at": null,
+      "purchases": 5749825963300,
+      "sales": 8557981533117,
+      "source_page": "https://data.krx.co.kr/contents/MDC/MDI/outerLoader/index.cmd?screenId=MDCSTAT022",
+      "query_date": "20261215",
+      "request_bld": "dbms/MDC_OUT/STAT/standard/MDCSTAT02201_OUT",
+      "coverage_key": "KRX_STK_FOREIGN_V1"
+    },
+    {
+      "indicator": "asia_equity_flow",
+      "market": "South Korea",
+      "observation_date": "2026-12-16",
+      "frequency": "daily",
+      "unit": "KRW",
+      "value": -888799212872,
+      "status": "reported",
+      "scope": "KRX KOSPI (STK) stocks; foreign investors plus other foreigners",
+      "source_url": "https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd",
+      "sha256": "68601fb360ff533ae8e5a285e52cbd3eb4002730340e4f9762fda5ae71f602f5",
+      "retrieved_at": "2026-12-24T08:03:32.592142+00:00",
+      "published_at": null,
+      "purchases": 5668377091301,
+      "sales": 6557176304173,
+      "source_page": "https://data.krx.co.kr/contents/MDC/MDI/outerLoader/index.cmd?screenId=MDCSTAT022",
+      "query_date": "20261216",
+      "request_bld": "dbms/MDC_OUT/STAT/standard/MDCSTAT02201_OUT",
+      "coverage_key": "KRX_STK_FOREIGN_V1"
+    },
+    {
+      "indicator": "asia_equity_flow",
+      "market": "South Korea",
+      "observation_date": "2026-12-17",
+      "frequency": "daily",
+      "unit": "KRW",
+      "value": -425867513916,
+      "status": "reported",
+      "scope": "KRX KOSPI (STK) stocks; foreign investors plus other foreigners",
+      "source_url": "https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd",
+      "sha256": "a62e6b1d4c61c1614d8c2438aa246f796b36483edffb34213e175082c4b6553d",
+      "retrieved_at": "2026-12-24T08:03:32.361416+00:00",
+      "published_at": null,
+      "purchases": 5740129702293,
+      "sales": 6165997216209,
+      "source_page": "https://data.krx.co.kr/contents/MDC/MDI/outerLoader/index.cmd?screenId=MDCSTAT022",
+      "query_date": "20261217",
+      "request_bld": "dbms/MDC_OUT/STAT/standard/MDCSTAT02201_OUT",
+      "coverage_key": "KRX_STK_FOREIGN_V1"
+    },
+    {
+      "indicator": "asia_equity_flow",
+      "market": "South Korea",
+      "observation_date": "2026-12-18",
+      "frequency": "daily",
+      "unit": "KRW",
+      "value": -267510036414,
+      "status": "reported",
+      "scope": "KRX KOSPI (STK) stocks; foreign investors plus other foreigners",
+      "source_url": "https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd",
+      "sha256": "c11862556cef21183e80603fb2af4b4b32a47d850ff703ea70ea857825781178",
+      "retrieved_at": "2026-12-24T08:03:32.132027+00:00",
+      "published_at": null,
+      "purchases": 9364304747980,
+      "sales": 9631814784394,
+      "source_page": "https://data.krx.co.kr/contents/MDC/MDI/outerLoader/index.cmd?screenId=MDCSTAT022",
+      "query_date": "20261218",
+      "request_bld": "dbms/MDC_OUT/STAT/standard/MDCSTAT02201_OUT",
+      "coverage_key": "KRX_STK_FOREIGN_V1"
     },
     {
       "indicator": "asia_equity_flow",
@@ -2115,8 +2847,8 @@
       "status": "reported",
       "scope": "KRX KOSPI (STK) stocks; foreign investors plus other foreigners",
       "source_url": "https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd",
-      "sha256": "6d80420be091a840b3af4a857144e7958bda74f7025c51f2229d0831e0ed66b3",
-      "retrieved_at": "2026-12-24T05:59:01.817694+00:00",
+      "sha256": "8a5d78c38850c2c8b39b0feac81a108764a98db9687172a41d2771f700061f07",
+      "retrieved_at": "2026-12-24T08:03:31.907372+00:00",
       "published_at": null,
       "purchases": 4191414624739,
       "sales": 4170797239115,
@@ -2124,10 +2856,187 @@
       "query_date": "20261223",
       "request_bld": "dbms/MDC_OUT/STAT/standard/MDCSTAT02201_OUT",
       "coverage_key": "KRX_STK_FOREIGN_V1"
+    },
+    {
+      "indicator": "asia_equity_flow",
+      "market": "Taiwan",
+      "observation_date": "2026-12-14",
+      "frequency": "daily",
+      "unit": "TWD",
+      "value": 24907277963,
+      "status": "reported",
+      "scope": "外資及陸資(不含外資自營商)",
+      "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261214&type=day&response=json",
+      "sha256": "52638cc33f2092122dae8d6957affea00d775f5559b90022404863961822d66d",
+      "retrieved_at": "2026-12-24T08:03:35.827978+00:00",
+      "published_at": null,
+      "purchases": 288336767270,
+      "sales": 263429489307,
+      "coverage_key": "TWSE_FOREIGN_EX_DEALER_V1",
+      "foreign_dealer_status": "reported",
+      "foreign_dealer_purchases": 0,
+      "foreign_dealer_sales": 0,
+      "foreign_dealer_net": 0,
+      "foreign_including_dealers_net": 24907277963
+    },
+    {
+      "indicator": "asia_equity_flow",
+      "market": "Taiwan",
+      "observation_date": "2026-12-15",
+      "frequency": "daily",
+      "unit": "TWD",
+      "value": -8976774451,
+      "status": "reported",
+      "scope": "外資及陸資(不含外資自營商)",
+      "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261215&type=day&response=json",
+      "sha256": "46dd4b4bff9956c4a4bbce5ed91a5b8736037727a7b0ebefd9299e79d93916ed",
+      "retrieved_at": "2026-12-24T08:03:35.275335+00:00",
+      "published_at": null,
+      "purchases": 257521092557,
+      "sales": 266497867008,
+      "coverage_key": "TWSE_FOREIGN_EX_DEALER_V1",
+      "foreign_dealer_status": "reported",
+      "foreign_dealer_purchases": 0,
+      "foreign_dealer_sales": 0,
+      "foreign_dealer_net": 0,
+      "foreign_including_dealers_net": -8976774451
+    },
+    {
+      "indicator": "asia_equity_flow",
+      "market": "Taiwan",
+      "observation_date": "2026-12-16",
+      "frequency": "daily",
+      "unit": "TWD",
+      "value": 55664051,
+      "status": "reported",
+      "scope": "外資及陸資(不含外資自營商)",
+      "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261216&type=day&response=json",
+      "sha256": "008b9095396a3b0dcbc442f758634754523ae91b838054880d83c8b5875d554e",
+      "retrieved_at": "2026-12-24T08:03:34.720910+00:00",
+      "published_at": null,
+      "purchases": 359428404347,
+      "sales": 359372740296,
+      "coverage_key": "TWSE_FOREIGN_EX_DEALER_V1",
+      "foreign_dealer_status": "reported",
+      "foreign_dealer_purchases": 0,
+      "foreign_dealer_sales": 0,
+      "foreign_dealer_net": 0,
+      "foreign_including_dealers_net": 55664051
+    },
+    {
+      "indicator": "asia_equity_flow",
+      "market": "Taiwan",
+      "observation_date": "2026-12-17",
+      "frequency": "daily",
+      "unit": "TWD",
+      "value": -9622156445,
+      "status": "reported",
+      "scope": "外資及陸資(不含外資自營商)",
+      "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261217&type=day&response=json",
+      "sha256": "91231592e87ec4be0db39f2db6ed052861892a46ba18c3033ba11bffdf231a70",
+      "retrieved_at": "2026-12-24T08:03:34.300336+00:00",
+      "published_at": null,
+      "purchases": 296712427862,
+      "sales": 306334584307,
+      "coverage_key": "TWSE_FOREIGN_EX_DEALER_V1",
+      "foreign_dealer_status": "reported",
+      "foreign_dealer_purchases": 0,
+      "foreign_dealer_sales": 0,
+      "foreign_dealer_net": 0,
+      "foreign_including_dealers_net": -9622156445
+    },
+    {
+      "indicator": "asia_equity_flow",
+      "market": "Taiwan",
+      "observation_date": "2026-12-18",
+      "frequency": "daily",
+      "unit": "TWD",
+      "value": 20770858207,
+      "status": "reported",
+      "scope": "外資及陸資(不含外資自營商)",
+      "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261218&type=day&response=json",
+      "sha256": "7f7eac322ce1f6c01f1b23ab54057f7001e401859b99a6702fbc5123c2ac23e8",
+      "retrieved_at": "2026-12-24T08:03:33.679142+00:00",
+      "published_at": null,
+      "purchases": 488326664632,
+      "sales": 467555806425,
+      "coverage_key": "TWSE_FOREIGN_EX_DEALER_V1",
+      "foreign_dealer_status": "reported",
+      "foreign_dealer_purchases": 0,
+      "foreign_dealer_sales": 0,
+      "foreign_dealer_net": 0,
+      "foreign_including_dealers_net": 20770858207
+    },
+    {
+      "indicator": "asia_equity_flow",
+      "market": "Taiwan",
+      "observation_date": "2026-12-21",
+      "frequency": "daily",
+      "unit": "TWD",
+      "value": 50558666200,
+      "status": "reported",
+      "scope": "外資及陸資(不含外資自營商)",
+      "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261221&type=day&response=json",
+      "sha256": "1d42231a1ca8a32fc8a33450f2f40260cc1589f5bf6fc7dadc41d1ef9eca8bb1",
+      "retrieved_at": "2026-12-24T08:03:33.126807+00:00",
+      "published_at": null,
+      "purchases": 318068699920,
+      "sales": 267510033720,
+      "coverage_key": "TWSE_FOREIGN_EX_DEALER_V1",
+      "foreign_dealer_status": "reported",
+      "foreign_dealer_purchases": 0,
+      "foreign_dealer_sales": 0,
+      "foreign_dealer_net": 0,
+      "foreign_including_dealers_net": 50558666200
+    },
+    {
+      "indicator": "asia_equity_flow",
+      "market": "Taiwan",
+      "observation_date": "2026-12-22",
+      "frequency": "daily",
+      "unit": "TWD",
+      "value": -15810879436,
+      "status": "reported",
+      "scope": "外資及陸資(不含外資自營商)",
+      "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261222&type=day&response=json",
+      "sha256": "1c10261cc2dfcd99682adbaffe76f129c5a854ae828621d43a132664cc9dde24",
+      "retrieved_at": "2026-12-24T08:03:32.572519+00:00",
+      "published_at": null,
+      "purchases": 264956843024,
+      "sales": 280767722460,
+      "coverage_key": "TWSE_FOREIGN_EX_DEALER_V1",
+      "foreign_dealer_status": "reported",
+      "foreign_dealer_purchases": 0,
+      "foreign_dealer_sales": 0,
+      "foreign_dealer_net": 0,
+      "foreign_including_dealers_net": -15810879436
+    },
+    {
+      "indicator": "asia_equity_flow",
+      "market": "Taiwan",
+      "observation_date": "2026-12-23",
+      "frequency": "daily",
+      "unit": "TWD",
+      "value": 10437493070,
+      "status": "reported",
+      "scope": "外資及陸資(不含外資自營商)",
+      "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261223&type=day&response=json",
+      "sha256": "8ca789cc3459b652c0832824a89d1ed1acad9f0623e78c651fdd8888a0b23b69",
+      "retrieved_at": "2026-12-24T08:03:32.019689+00:00",
+      "published_at": null,
+      "purchases": 265642324574,
+      "sales": 255204831504,
+      "coverage_key": "TWSE_FOREIGN_EX_DEALER_V1",
+      "foreign_dealer_status": "reported",
+      "foreign_dealer_purchases": 0,
+      "foreign_dealer_sales": 0,
+      "foreign_dealer_net": 0,
+      "foreign_including_dealers_net": 10437493070
     }
   ],
   "errors": {
-    "ici": "https://www.ici.org/research/stats/etf_flows: HTTPError: HTTP Error 403: Forbidden; https://www.iciglobal.org/research/stats/etf_flows: HTTPError: HTTP Error 403: Forbidden; https://www.ici.org/etf_flows_data_2026.xls: HTTPError: HTTP Error 403: Forbidden; https://www.iciglobal.org/etf_flows_data_2026.xls: HTTPError: HTTP Error 403: Forbidden"
+    "ici": "https://www.ici.org/research/stats/etf_flows: HTTPError: HTTP Error 403: Forbidden; https://www.iciglobal.org/research/stats/etf_flows: HTTPError: HTTP Error 403: Forbidden; https://www.ici.org/etf_flows_data_2026.xls: HTTPError: HTTP Error 403: Forbidden; https://www.iciglobal.org/etf_flows_data_2026.xls: HTTPError: HTTP Error 403: Forbidden",
+    "asia_Hong_Kong": "2026-12-16: ValueError: substring not found"
   },
   "wgc_recent_verified_versions": [
     {
