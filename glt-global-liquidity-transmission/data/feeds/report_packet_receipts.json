@@ -2,6 +2,13 @@
   "schema": "glt-v2.2-packet-receipts-v1",
   "receipts": [
     {
+      "packet_commit_sha": "c97158505c267a3a9fec53316465824af9a1f2a8",
+      "packet_generated_at_utc": "2026-12-24T02:28:39.851571+00:00",
+      "available_by_utc": "2026-12-24T02:28:41.934768+00:00",
+      "proof_type": "remote_ref_verified_after_push",
+      "workflow_run_id": "51491648357"
+    },
+    {
       "packet_commit_sha": "4a9583e7e9f485bf393c9798c9b1fe547a58cb46",
       "packet_generated_at_utc": "2026-12-24T01:56:50.662279+00:00",
       "available_by_utc": "2026-12-24T01:56:52.695237+00:00",
