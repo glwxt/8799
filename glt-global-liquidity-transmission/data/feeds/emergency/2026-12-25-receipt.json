@@ -1,0 +1,11 @@
+{
+  "schema": "glt-v2.3-emergency-receipt-v1",
+  "local_date": "2026-12-25",
+  "packet_commit_sha": "f9a0622b482c0f41b89fddc6b1181b7029911582",
+  "content_sha": "f1b92a3a2ed82a4a31299e77fcdf3edf95ef83ff",
+  "available_by_utc": "2026-12-25T00:24:33.599Z",
+  "packet_generated_at_utc": "2026-12-25T00:24:02.695398+00:00",
+  "proof_type": "github_readback",
+  "status": "partial",
+  "notes": "Independent runner; latest complete six trading-pressure assets 6/6; FRED 0/10, direct official 3/3 (VIX 12/23), BTC ETF 12/24 6/12, Mainland carried 12/23, ICI blocked; exact retrieved dates and source errors retained. Not a report."
+}
