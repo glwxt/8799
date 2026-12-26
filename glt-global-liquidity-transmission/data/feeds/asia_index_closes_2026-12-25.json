@@ -1,0 +1,55 @@
+{
+  "schema": "glt-verified-asia-index-close-v1",
+  "verified_at_utc": "2026-12-26T02:08:31.981Z",
+  "observations": [
+    {
+      "market": "Mainland China",
+      "symbol": "000001.SS",
+      "index": "Shanghai Composite Index",
+      "currency": "CNY",
+      "unit": "index points",
+      "observation_date": "2026-12-25",
+      "value": 3557.74,
+      "point_delta": -25.98,
+      "point_delta_note": "Computed from the two exact displayed daily closes, also directly reported by Longbridge; not exchange weekly change.",
+      "previous_value": 3583.72,
+      "previous_observation_date": "2026-12-24",
+      "change_pct": -0.7249450291875514,
+      "session_close_regular_bound": "2026-12-25T15:00:00+08:00",
+      "published_at": "2026-12-25T15:24:00+08:00",
+      "retrieved_at": "2026-12-26T02:08:31.981Z",
+      "status": "reported",
+      "source_url": "https://m.thepaper.cn/newsDetail_forward_34785550",
+      "source_scope": "The Paper dated closing bulletin, precise level and rounded daily percent; Longbridge and Investing.com confirm exact close and preceding close. SSE official weekly report confirms rounded closing level 3558, weekly change -1.71% not daily change.",
+      "corroborating_urls": [
+        "https://longbridge.com/zh-CN/quote/000001.SH",
+        "https://cn.investing.com/indices/shanghai-composite-historical-data",
+        "https://www.sse.com.cn/aboutus/mediacenter/conference/c/10842341/files/e1126cd1856b4254b394e4dcece668e3.pdf#page=1"
+      ]
+    },
+    {
+      "market": "Japan",
+      "symbol": "^N225",
+      "index": "Nikkei 225",
+      "currency": "JPY",
+      "unit": "index points",
+      "observation_date": "2026-12-25",
+      "value": 60245.04,
+      "point_delta": -370.35,
+      "previous_value": 60615.39,
+      "previous_observation_date": "2026-12-24",
+      "change_pct": -0.6109834482628917,
+      "session_close_regular_bound": "2026-12-25T15:30:00+09:00",
+      "published_at": null,
+      "publication_proven_by_utc": "2026-12-26T02:08:31.981Z",
+      "retrieved_at": "2026-12-26T02:08:31.981Z",
+      "status": "reported",
+      "source_url": "https://indexes.nikkei.co.jp/en/nkave/archives/summary?dt=12252026&idx=nk225",
+      "source_scope": "Nikkei index administrator's dated end-of-day report: exact close and point change; daily historical table corroborates 12/24 and 12/25 closing prices. Exact first publication timestamp unavailable, publication established by actual verification time.",
+      "corroborating_urls": [
+        "https://indexes.nikkei.co.jp/en/nkave/statistics"
+      ]
+    }
+  ],
+  "note": "Later independent verification of 2026-12-25 closes, not a live feed. No evidence of pre-09:00 proof acquisition for the 2026-12-26 morning cutoff; never retrospectively lock or alter that edition. Use only after verified_at_utc and within the current expected cash-session freshness."
+}
