@@ -1,0 +1,11 @@
+{
+  "schema": "glt-v2.3-emergency-receipt-v1",
+  "local_date": "2026-12-26",
+  "packet_commit_sha": "9a8405fe75522ed3be5f3464772c5ee585653524",
+  "content_sha": "6999880386a48e207f22efbf94fc9d468228c0d6",
+  "available_by_utc": "2026-12-26T00:30:09.766Z",
+  "packet_generated_at_utc": "2026-12-26T00:29:40.539697+00:00",
+  "proof_type": "github_readback",
+  "status": "partial",
+  "note": "Independent runner: six assets 6/6; FRED 0/10 (503); Treasury and Cboe direct sources 3/3; TGA/TWSE 2/2; BTC ETF 12/12 official-disclosure sample; ICI 403, WGC partial, Mainland latest 12/25 unavailable; Asian index date qualification per market/holiday separately. No retrospective backfill."
+}
