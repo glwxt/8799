@@ -1,6 +1,6 @@
 {
   "schema": "glt-l4-scheduled-evidence-v1",
-  "started_at": "2026-12-26T05:47:53.481372+00:00",
+  "started_at": "2026-12-27T01:02:16.255600+00:00",
   "eligible_for_official_score": false,
   "observations": [
     {
@@ -29,8 +29,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "asia_equity_flow",
@@ -60,7 +60,7 @@
       "index_url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/",
       "source_url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/q9bvm90000002zve-att/stock_1_w_20261214_20261218.xlsx",
       "sha256": "68dc49e6bb3f1f3185a67e7b1848f92bbae2f0fe8a0b054d9a323a2f820aee6f",
-      "retrieved_at": "2026-12-26T05:47:55.675122+00:00",
+      "retrieved_at": "2026-12-27T01:02:18.604735+00:00",
       "coverage_key": "JPX_TOKYO_NAGOYA_FOREIGN_V1"
     },
     {
@@ -81,7 +81,7 @@
       "release_url": "https://www.gold.org/goldhub/gold-focus/2026/12/weekly-markets-monitor-twice-fun",
       "source_url": "https://www.gold.org/download/file/21490/WMM_21_Dec_2026_Twice_the_fun.pdf",
       "sha256": "6138c806a3d401187f9a2deca99de4bdcf6cacef2b906b3cafde5f25cb34dc33",
-      "retrieved_at": "2026-12-26T05:47:57.837180+00:00",
+      "retrieved_at": "2026-12-27T01:02:21.494671+00:00",
       "article_published_at": "2026-12-21T12:00:00+00:00",
       "pdf_first_available_at": null,
       "pdf_first_verified_at": "2026-12-24T02:33:15.910304+00:00",
@@ -98,7 +98,7 @@
       "scope": "HKEX Shanghai and Shenzhen Southbound Stock Connect only",
       "source_url": "https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261224e.js",
       "sha256": "96af0233b61af5ae248494421c8b4789f095c58f07358094ad056dd8e97b654b",
-      "retrieved_at": "2026-12-26T05:47:58.368370+00:00",
+      "retrieved_at": "2026-12-27T01:02:22.216801+00:00",
       "published_at": null,
       "purchases": 25369.18,
       "sales": 24705.35,
@@ -129,8 +129,8 @@
       "status": "reported",
       "scope": "KRX KOSPI (STK) stocks; foreign investors plus other foreigners",
       "source_url": "https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd",
-      "sha256": "2b33476e4f3ffa5b17417fa493de80bc99414d64d931b6abe7159c1e2319af6f",
-      "retrieved_at": "2026-12-26T05:47:58.386490+00:00",
+      "sha256": "501c6bdb05e091e49a876fce27e5b40cb6dc458334c472f2bb4cc42474eebe5d",
+      "retrieved_at": "2026-12-27T01:02:22.142769+00:00",
       "published_at": null,
       "purchases": 2912959933991,
       "sales": 3311693911172,
@@ -151,7 +151,7 @@
       "scope": "Fixed 510300 Huatai-PineBridge CSI 300 ETF only: estimated net creation/redemption using same-day NAV; not mainland foreign or all A-share flows",
       "source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-25",
       "sha256": "11aea11205710d48b27d81b742a9098646a7f879b12bc7a635096c522ff62917",
-      "retrieved_at": "2026-12-26T05:48:03.776651+00:00",
+      "retrieved_at": "2026-12-27T01:02:27.396087+00:00",
       "published_at": null,
       "source_page": "https://www.sse.com.cn/assortment/fund/etf/list/scale/",
       "coverage_key": "SSE_510300_SHARE_DELTA_NAV_V1",
@@ -184,7 +184,7 @@
       "scope": "外資及陸資(不含外資自營商)",
       "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261224&type=day&response=json",
       "sha256": "2b338a86b8fcb86b1276e9ff08eff16bdc23247b690e297aa7fab0b41c0fbaaf",
-      "retrieved_at": "2026-12-26T05:47:58.397180+00:00",
+      "retrieved_at": "2026-12-27T01:02:22.429863+00:00",
       "published_at": null,
       "purchases": 231380197372,
       "sales": 206080338002,
@@ -224,8 +224,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -253,8 +253,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -282,8 +282,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -311,8 +311,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -340,8 +340,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -369,8 +369,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -398,8 +398,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -427,8 +427,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -456,8 +456,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -485,8 +485,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -514,8 +514,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -543,8 +543,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -572,8 +572,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -601,8 +601,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -630,8 +630,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -659,8 +659,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -688,8 +688,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -717,8 +717,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -746,8 +746,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -775,8 +775,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -804,8 +804,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -833,8 +833,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -862,8 +862,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -891,8 +891,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -920,8 +920,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -949,8 +949,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -978,8 +978,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1007,8 +1007,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1036,8 +1036,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1065,8 +1065,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1094,8 +1094,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1123,8 +1123,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1152,8 +1152,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1181,8 +1181,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1210,8 +1210,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1239,8 +1239,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1268,8 +1268,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1297,8 +1297,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1326,8 +1326,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1355,8 +1355,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1384,8 +1384,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1413,8 +1413,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1442,8 +1442,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1471,8 +1471,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1500,8 +1500,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1529,8 +1529,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1558,8 +1558,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1587,8 +1587,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1616,8 +1616,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1645,8 +1645,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1674,8 +1674,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1703,8 +1703,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1732,8 +1732,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1761,8 +1761,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1790,8 +1790,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1819,8 +1819,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1848,8 +1848,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1877,8 +1877,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1906,8 +1906,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1935,8 +1935,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "btc_flow",
@@ -1964,8 +1964,8 @@
       "status": "complete",
       "scope": "US spot bitcoin ETFs covered by Farside",
       "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-      "sha256": "dfcbd88239ff15fb1b51952f8c02ac8127bd463dd3147f983116982285a49e46",
-      "retrieved_at": "2026-12-26T05:47:54.636652+00:00"
+      "sha256": "e59e0ea5fdcceec8bf99f2d5efe579292892580cd8beb73ea2fbd61d5ab6b08b",
+      "retrieved_at": "2026-12-27T01:02:17.238488+00:00"
     },
     {
       "indicator": "asia_equity_flow",
@@ -2119,8 +2119,101 @@
       "index_url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/",
       "source_url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/q9bvm90000002zve-att/stock_1_w_20261214_20261218.xlsx",
       "sha256": "68dc49e6bb3f1f3185a67e7b1848f92bbae2f0fe8a0b054d9a323a2f820aee6f",
-      "retrieved_at": "2026-12-26T05:47:55.675006+00:00",
+      "retrieved_at": "2026-12-27T01:02:18.604645+00:00",
       "coverage_key": "JPX_TOKYO_NAGOYA_FOREIGN_V1"
+    },
+    {
+      "indicator": "asia_equity_flow",
+      "market": "Hong Kong",
+      "observation_date": "2026-11-06",
+      "frequency": "daily",
+      "unit": "HKD millions",
+      "value": 2414.91,
+      "status": "reported",
+      "scope": "HKEX Shanghai and Shenzhen Southbound Stock Connect only",
+      "source_url": "https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261106e.js",
+      "sha256": "fe8898392bd0fb55c49afc065803d21bc0fd919c2b2520a9a302c6c61f124277",
+      "retrieved_at": "2026-12-27T01:02:25.251747+00:00",
+      "published_at": null,
+      "purchases": 44714.75,
+      "sales": 42299.84,
+      "channel_count": 2,
+      "channels": {
+        "SSE Southbound": {
+          "buy": 29551.77,
+          "sell": 25644.12,
+          "gross": 55195.89
+        },
+        "SZSE Southbound": {
+          "buy": 15162.98,
+          "sell": 16655.72,
+          "gross": 31818.7
+        }
+      },
+      "source_page": "https://www.hkex.com.hk/Mutual-Market/Stock-Connect/Statistics/Daily-Statistics?sc_lang=en",
+      "coverage_key": "HKEX_SSE_SZSE_SOUTHBOUND_V1"
+    },
+    {
+      "indicator": "asia_equity_flow",
+      "market": "Hong Kong",
+      "observation_date": "2026-11-09",
+      "frequency": "daily",
+      "unit": "HKD millions",
+      "value": 1855.51,
+      "status": "reported",
+      "scope": "HKEX Shanghai and Shenzhen Southbound Stock Connect only",
+      "source_url": "https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261109e.js",
+      "sha256": "883612ef8b6aaf1ad87e6231252468f9c3c14ca64da4ffb72f45bc6c50739bea",
+      "retrieved_at": "2026-12-27T01:02:24.794047+00:00",
+      "published_at": null,
+      "purchases": 33369.07,
+      "sales": 31513.56,
+      "channel_count": 2,
+      "channels": {
+        "SSE Southbound": {
+          "buy": 21773.69,
+          "sell": 20724.82,
+          "gross": 42498.51
+        },
+        "SZSE Southbound": {
+          "buy": 11595.38,
+          "sell": 10788.74,
+          "gross": 22384.12
+        }
+      },
+      "source_page": "https://www.hkex.com.hk/Mutual-Market/Stock-Connect/Statistics/Daily-Statistics?sc_lang=en",
+      "coverage_key": "HKEX_SSE_SZSE_SOUTHBOUND_V1"
+    },
+    {
+      "indicator": "asia_equity_flow",
+      "market": "Hong Kong",
+      "observation_date": "2026-11-10",
+      "frequency": "daily",
+      "unit": "HKD millions",
+      "value": -2739.42,
+      "status": "reported",
+      "scope": "HKEX Shanghai and Shenzhen Southbound Stock Connect only",
+      "source_url": "https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261110e.js",
+      "sha256": "b4c1e7bd61a244242e6cb967c7a7eb159a3dcf538f5c76aaa18daf4377c6c6cc",
+      "retrieved_at": "2026-12-27T01:02:24.387432+00:00",
+      "published_at": null,
+      "purchases": 35362.48,
+      "sales": 38101.9,
+      "channel_count": 2,
+      "channels": {
+        "SSE Southbound": {
+          "buy": 23767.64,
+          "sell": 24911.45,
+          "gross": 48679.09
+        },
+        "SZSE Southbound": {
+          "buy": 11594.84,
+          "sell": 13190.45,
+          "gross": 24785.29
+        }
+      },
+      "source_page": "https://www.hkex.com.hk/Mutual-Market/Stock-Connect/Statistics/Daily-Statistics?sc_lang=en",
+      "coverage_key": "HKEX_SSE_SZSE_SOUTHBOUND_V1"
     },
     {
       "indicator": "asia_equity_flow",
@@ -2971,7 +3064,7 @@
       "scope": "HKEX Shanghai and Shenzhen Southbound Stock Connect only",
       "source_url": "https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261224e.js",
       "sha256": "96af0233b61af5ae248494421c8b4789f095c58f07358094ad056dd8e97b654b",
-      "retrieved_at": "2026-12-26T05:47:58.368370+00:00",
+      "retrieved_at": "2026-12-27T01:02:22.216801+00:00",
       "published_at": null,
       "purchases": 25369.18,
       "sales": 24705.35,
@@ -3612,7 +3705,7 @@
       "scope": "Fixed 510300 Huatai-PineBridge CSI 300 ETF only: estimated net creation/redemption using same-day NAV; not mainland foreign or all A-share flows",
       "source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-25",
       "sha256": "11aea11205710d48b27d81b742a9098646a7f879b12bc7a635096c522ff62917",
-      "retrieved_at": "2026-12-26T05:48:03.776651+00:00",
+      "retrieved_at": "2026-12-27T01:02:27.396087+00:00",
       "published_at": null,
       "source_page": "https://www.sse.com.cn/assortment/fund/etf/list/scale/",
       "coverage_key": "SSE_510300_SHARE_DELTA_NAV_V1",
@@ -4424,8 +4517,8 @@
       "status": "reported",
       "scope": "KRX KOSPI (STK) stocks; foreign investors plus other foreigners",
       "source_url": "https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd",
-      "sha256": "2b33476e4f3ffa5b17417fa493de80bc99414d64d931b6abe7159c1e2319af6f",
-      "retrieved_at": "2026-12-26T05:47:58.386490+00:00",
+      "sha256": "501c6bdb05e091e49a876fce27e5b40cb6dc458334c472f2bb4cc42474eebe5d",
+      "retrieved_at": "2026-12-27T01:02:22.142769+00:00",
       "published_at": null,
       "purchases": 2912959933991,
       "sales": 3311693911172,
@@ -5304,7 +5397,7 @@
       "scope": "外資及陸資(不含外資自營商)",
       "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261224&type=day&response=json",
       "sha256": "2b338a86b8fcb86b1276e9ff08eff16bdc23247b690e297aa7fab0b41c0fbaaf",
-      "retrieved_at": "2026-12-26T05:47:58.397180+00:00",
+      "retrieved_at": "2026-12-27T01:02:22.429863+00:00",
       "published_at": null,
       "purchases": 231380197372,
       "sales": 206080338002,
