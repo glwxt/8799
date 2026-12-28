@@ -1,0 +1,8 @@
+{
+  "packet_commit_sha": "78d35587e3ace0b87f609425b4bda4de209909ac",
+  "content_sha": "9a2cc5ea25ee5577787338791c0dd1a4ffa912fd",
+  "available_by_utc": "2026-12-28T00:23:41.649Z",
+  "packet_generated_at_utc": "2026-12-28T00:23:13.028031+00:00",
+  "proof_type": "github_readback",
+  "status": "partial"
+}
