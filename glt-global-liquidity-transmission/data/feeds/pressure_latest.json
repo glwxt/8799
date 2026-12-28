@@ -1,7 +1,7 @@
 {
   "schema": "glt-v2.2-pressure-v1",
-  "started_at": "2026-12-28T01:43:55.655053+00:00",
-  "finished_at": "2026-12-28T01:43:56.344666+00:00",
+  "started_at": "2026-12-28T06:18:48.097497+00:00",
+  "finished_at": "2026-12-28T06:18:48.845630+00:00",
   "calendar_source": "https://www.nyse.com/trade/hours-calendars",
   "is_actual_fund_flow": false,
   "complete_count_at_collection": 6,
@@ -17,7 +17,8 @@
       "observation_date": "2026-12-27",
       "value": 106.12200164794922,
       "retrieved_at": "2026-12-28T01:43:55.960729+00:00",
-      "selection_status": "newly_retrieved"
+      "selection_status": "carried_forward",
+      "selection_reason": "Latest retrieval missing or returned an older observation; retain original date and retrieval time"
     },
     "DXY_latest_attempt": {
       "indicator": "dxy",
@@ -26,9 +27,9 @@
       "scope": "Yahoo Finance US Dollar Index historical quote (not UUP)",
       "unit": "index points",
       "status": "reported",
-      "observation_date": "2026-12-27",
-      "value": 106.12200164794922,
-      "retrieved_at": "2026-12-28T01:43:55.960729+00:00"
+      "observation_date": "2026-12-24",
+      "value": 106.05999755859375,
+      "retrieved_at": "2026-12-28T06:18:48.245653+00:00"
     }
   },
   "observations": [
@@ -43,7 +44,7 @@
       "last_session_close": "2026-12-24T13:00:00-05:00",
       "required_bar_count": 5,
       "source_url": "https://api.nasdaq.com/api/quote/UUP/historical?assetclass=etf&fromdate=2026-12-17&todate=2026-12-24&limit=64",
-      "retrieved_at": "2026-12-28T01:43:55.907302+00:00",
+      "retrieved_at": "2026-12-28T06:18:48.520135+00:00",
       "status": "complete",
       "buy_pressure_usd": 126485959.59827004,
       "sell_pressure_usd": 11326826.583333334,
@@ -69,7 +70,7 @@
       "last_session_close": "2026-12-24T13:00:00-05:00",
       "required_bar_count": 6,
       "source_url": "https://api.nasdaq.com/api/quote/TLT/historical?assetclass=etf&fromdate=2026-12-16&todate=2026-12-24&limit=64",
-      "retrieved_at": "2026-12-28T01:43:55.952957+00:00",
+      "retrieved_at": "2026-12-28T06:18:48.613837+00:00",
       "status": "complete",
       "buy_pressure_usd": 1934424728.005378,
       "sell_pressure_usd": 5826930818.336406,
@@ -95,7 +96,7 @@
       "last_session_close": "2026-12-24T13:00:00-05:00",
       "required_bar_count": 5,
       "source_url": "https://api.nasdaq.com/api/quote/SPY/historical?assetclass=etf&fromdate=2026-12-17&todate=2026-12-24&limit=64",
-      "retrieved_at": "2026-12-28T01:43:55.962825+00:00",
+      "retrieved_at": "2026-12-28T06:18:48.431393+00:00",
       "status": "complete",
       "buy_pressure_usd": 138125658853.2244,
       "sell_pressure_usd": 0.0,
@@ -121,7 +122,7 @@
       "last_session_close": "2026-12-24T13:00:00-05:00",
       "required_bar_count": 10,
       "source_url": "https://api.nasdaq.com/api/quote/GLD/historical?assetclass=etf&fromdate=2026-12-10&todate=2026-12-24&limit=64",
-      "retrieved_at": "2026-12-28T01:43:55.900727+00:00",
+      "retrieved_at": "2026-12-28T06:18:48.553826+00:00",
       "status": "complete",
       "buy_pressure_usd": 7238706674.887476,
       "sell_pressure_usd": 3842002553.0693636,
@@ -147,7 +148,7 @@
       "last_session_close": "2026-12-24T13:00:00-05:00",
       "required_bar_count": 5,
       "source_url": "https://api.nasdaq.com/api/quote/USO/historical?assetclass=etf&fromdate=2026-12-17&todate=2026-12-24&limit=64",
-      "retrieved_at": "2026-12-28T01:43:55.929916+00:00",
+      "retrieved_at": "2026-12-28T06:18:48.517081+00:00",
       "status": "complete",
       "buy_pressure_usd": 393520887.6730435,
       "sell_pressure_usd": 172012428.77882352,
@@ -173,7 +174,7 @@
       "last_session_close": "2026-12-28T00:00:00+00:00",
       "required_bar_count": 3,
       "source_url": "https://api.binance.us/api/v3/klines?symbol=BTCUSD&interval=1d&startTime=1798070400000&endTime=1798415999999&limit=10",
-      "retrieved_at": "2026-12-28T01:43:56.344091+00:00",
+      "retrieved_at": "2026-12-28T06:18:48.844930+00:00",
       "status": "complete",
       "buy_pressure_usd": 0.0,
       "sell_pressure_usd": 3243154.7913842024,
