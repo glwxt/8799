@@ -1,7 +1,7 @@
 # GLT 运行状态
 
-评分检查截点：2026-12-29T04:01:30+00:00
-采集证据时间：2026-12-29T12:01:01.160200+08:00（台湾时间）
+评分检查截点：2026-12-29T07:00:26+00:00
+采集证据时间：2026-12-29T14:59:52.763746+08:00（台湾时间）
 FRED：10/10 条成功，状态 OK
 评分输入覆盖：0%；可计分覆盖：0%
 正式综合分发布条件：未通过
@@ -32,21 +32,20 @@ FRED：10/10 条成功，状态 OK
 
 ## 财政部与台湾证交所
 
-采集时间：2026-12-29T12:01:08.636001+08:00（台湾时间）
+采集时间：2026-12-29T14:59:56.343727+08:00（台湾时间）
 
 | 指标 | 观测日 | 数值 | 单位 | 口径 |
 | --- | --- | ---: | --- | --- |
 | [TGA](https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/operating_cash_balance?filter=record_date%3Agte%3A2026-12-22%2Crecord_date%3Alte%3A2026-12-29&sort=-record_date&page%5Bsize%5D=100) | 2026-12-24 | 877329 | USD millions | Treasury DTS Table I closing balance |
-| [TWSE_FOREIGN_NET](https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261228&type=day&response=json) | 2026-12-28 | 1706151188 | TWD | 外資及陸資(不含外資自營商) |
+| [TWSE_FOREIGN_NET](https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261229&type=day&response=json) | 2026-12-29 | 22444260643 | TWD | 外資及陸資(不含外資自營商) |
 
 ## 实际资金流采集证据
 
-采集开始：2026-12-29T04:01:19.810822+00:00（UTC）
+采集开始：2026-12-29T07:00:06.422929+00:00（UTC）
 
 | 指标与来源 | 统计日或周末 | 频率 | 净流 | 单位 | 状态 |
 | --- | --- | --- | ---: | --- | --- |
-| [BTC ETF](https://farside.co.uk/bitcoin-etf-flow-all-data/) | 2026-12-24 | daily | 281.7 | USD millions | 已报齐 12/12 |
-| [BTC ETF](https://farside.co.uk/bitcoin-etf-flow-all-data/) | 2026-12-28 | daily | 缺报 | USD millions | 基金缺报 10/12，已报小计 69.7 USD millions |
+| [BTC ETF](https://farside.co.uk/bitcoin-etf-flow-all-data/) | 2026-12-28 | daily | 147.8 | USD millions | 已报齐 12/12 |
 | [亚洲股票](https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/q9bvm90000002zve-att/stock_1_w_20261214_20261218.xlsx) | 2026-12-18 | weekly | -33693467000 | JPY | 已报告 |
 | [黄金 ETF](https://www.gold.org/download/file/21490/WMM_21_Dec_2026_Twice_the_fun.pdf) | 2026-12-18 | weekly | 535.9 | USD millions | 来源估计 |
 | [亚洲股票](https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261228e.js) | 2026-12-28 | daily | -402.79 | HKD millions | 已报告 |
