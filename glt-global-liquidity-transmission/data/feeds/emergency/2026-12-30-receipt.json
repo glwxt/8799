@@ -1,0 +1,10 @@
+{
+  "schema": "glt-v2.3-emergency-receipt-v1",
+  "local_date": "2026-12-30",
+  "packet_commit_sha": "90b04440348478a19d8e194d52c7a8b1085e2b19",
+  "content_sha": "fd0d52ca56508483ac217e8e800709db3102f687",
+  "available_by_utc": "2026-12-30T00:24:22.674Z",
+  "packet_generated_at_utc": "2026-12-30T00:24:00.546613+00:00",
+  "proof_type": "github_readback",
+  "status": "partial"
+}
