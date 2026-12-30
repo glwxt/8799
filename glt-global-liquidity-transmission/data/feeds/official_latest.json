@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-30T10:16:05.953290+08:00",
+  "started_at": "2026-12-30T14:13:31.363943+08:00",
   "observations": {
     "TGA": {
       "observation_date": "2026-12-28",
@@ -8,7 +8,7 @@
       "scope": "Treasury DTS Table I closing balance",
       "source_url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/operating_cash_balance?filter=record_date%3Agte%3A2026-12-23%2Crecord_date%3Alte%3A2026-12-30&sort=-record_date&page%5Bsize%5D=100",
       "sha256": "a1f59c0ba204d6f9f93a3d3ab6ea985eba2bec45476168ac2e3baed351072e5c",
-      "retrieved_at": "2026-12-30T10:16:06.358865+08:00"
+      "retrieved_at": "2026-12-30T14:13:31.705007+08:00"
     },
     "TWSE_FOREIGN_NET": {
       "observation_date": "2026-12-29",
@@ -19,7 +19,7 @@
       "sales": 187271432297,
       "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261229&type=day&response=json",
       "sha256": "51c996358782bd9a5fc50082b10bb28a24906bf01c4cec2e9ffe9a957b8db1bc",
-      "retrieved_at": "2026-12-30T10:16:07.745468+08:00"
+      "retrieved_at": "2026-12-30T14:13:33.593031+08:00"
     }
   },
   "errors": {},
