@@ -1,35 +1,35 @@
 {
   "schema": "glt-v2.2-report-evidence-v1",
-  "generated_at": "2026-12-30T06:13:59.923151+00:00",
+  "generated_at": "2026-12-31T01:58:38.958666+00:00",
   "note": "Raw evidence only; validate source time, cutoff, observation period, coverage and freshness independently. Not scores or actual ETF flows from pressure.",
   "source_files": {
     "fred": {
       "path": "fred_latest.json",
-      "sha256": "9bdf9d86fbd442dac717c6bd32d694550f3b83aa88c51e31c1eb40f4c5220bdd"
+      "sha256": "e1c92eecc2dc5393bd73f3f99c218b319e5e4e43ef838a142390250b8f22309e"
     },
     "official": {
       "path": "official_latest.json",
-      "sha256": "fa17b89fd0788fb6246f3317a809f1e8b90c0880b8c7b5a5325941ea1872a954"
+      "sha256": "0f77bc95b5e05c2f62188850b64fa0cd1420ca9867c4d5fbe94156549ed68374"
     },
     "flows": {
       "path": "l4_scheduled_latest.json",
-      "sha256": "bd99cbd5aa061d6793b3889682257f074892f2a5adcda92d12563e05f5569df9"
+      "sha256": "1c88ba25d8eee917a4008f9a0729baab770f0fda39d74bab681480e0ab0370bc"
     },
     "pressure": {
       "path": "pressure_latest.json",
-      "sha256": "0595532baab003dfd9da1d9de10af274eed093f08105b1ac5b2539e5f39d329f"
+      "sha256": "4b0750eee0922f9d05ba932faf0b0f9cc1eaac53f8a40193c84c3f2174f5f100"
     },
     "benchmarks": {
       "path": "market_benchmarks_latest.json",
-      "sha256": "47c24650b30ee018295f61070bca644bbbbd384f955aaa4f06cd4c0083602d7c"
+      "sha256": "19b25080fcfd5c58f43aa89b903c8385310302a3e44d0f530e2a6747c96f3299"
     }
   },
   "data": {
     "fred": {
       "schema": "glt-fred-evidence-summary-v1",
-      "data_retrieved_at_utc": "2026-12-30T06:13:27.401875+00:00",
-      "data_retrieved_at_taipei": "2026-12-30T14:13:27.401875+08:00",
-      "generated_at_utc": "2026-12-30T06:13:31.316927+00:00",
+      "data_retrieved_at_utc": "2026-12-31T01:57:57.788412+00:00",
+      "data_retrieved_at_taipei": "2026-12-31T09:57:57.788412+08:00",
+      "generated_at_utc": "2026-12-31T01:58:00.812794+00:00",
       "collection_status": "OK",
       "expected_series": 10,
       "success_count": 10,
@@ -42,8 +42,8 @@
           "value_current_vintage": 2950373.0,
           "unit": "Millions of USD",
           "frequency": "weekly",
-          "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=WRESBAL&file_type=json&observation_start=2026-12-09&observation_end=2026-12-30",
-          "retrieved_at_utc": "2026-12-30T06:13:27.843551+00:00",
+          "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=WRESBAL&file_type=json&observation_start=2026-12-10&observation_end=2026-12-31",
+          "retrieved_at_utc": "2026-12-31T01:57:58.060662+00:00",
           "release_timestamp_verified": false,
           "historical_vintage_verified": false
         },
@@ -53,63 +53,63 @@
           "value_current_vintage": 6758063.0,
           "unit": "Millions of USD",
           "frequency": "weekly",
-          "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=WALCL&file_type=json&observation_start=2026-12-09&observation_end=2026-12-30",
-          "retrieved_at_utc": "2026-12-30T06:13:28.429012+00:00",
+          "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=WALCL&file_type=json&observation_start=2026-12-10&observation_end=2026-12-31",
+          "retrieved_at_utc": "2026-12-31T01:57:58.661339+00:00",
           "release_timestamp_verified": false,
           "historical_vintage_verified": false
         },
         "RRPONTSYD": {
           "indicator": "on_rrp",
-          "observation_date": "2026-12-29",
-          "value_current_vintage": 0.725,
+          "observation_date": "2026-12-30",
+          "value_current_vintage": 0.6,
           "unit": "Billions of USD",
           "frequency": "daily",
-          "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=RRPONTSYD&file_type=json&observation_start=2026-12-09&observation_end=2026-12-30",
-          "retrieved_at_utc": "2026-12-30T06:13:28.705688+00:00",
+          "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=RRPONTSYD&file_type=json&observation_start=2026-12-10&observation_end=2026-12-31",
+          "retrieved_at_utc": "2026-12-31T01:57:58.888904+00:00",
           "release_timestamp_verified": false,
           "historical_vintage_verified": false
         },
         "DFII10": {
           "indicator": "us_10y_real",
-          "observation_date": "2026-12-28",
-          "value_current_vintage": 2.87,
+          "observation_date": "2026-12-29",
+          "value_current_vintage": 2.89,
           "unit": "Percent",
           "frequency": "daily",
-          "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=DFII10&file_type=json&observation_start=2026-12-09&observation_end=2026-12-30",
-          "retrieved_at_utc": "2026-12-30T06:13:29.003537+00:00",
+          "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=DFII10&file_type=json&observation_start=2026-12-10&observation_end=2026-12-31",
+          "retrieved_at_utc": "2026-12-31T01:57:59.084907+00:00",
           "release_timestamp_verified": false,
           "historical_vintage_verified": false
         },
         "DGS10": {
           "indicator": "us_10y_nominal",
-          "observation_date": "2026-12-28",
-          "value_current_vintage": 5.04,
+          "observation_date": "2026-12-29",
+          "value_current_vintage": 5.07,
           "unit": "Percent",
           "frequency": "daily",
-          "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS10&file_type=json&observation_start=2026-12-09&observation_end=2026-12-30",
-          "retrieved_at_utc": "2026-12-30T06:13:29.578837+00:00",
+          "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS10&file_type=json&observation_start=2026-12-10&observation_end=2026-12-31",
+          "retrieved_at_utc": "2026-12-31T01:57:59.311596+00:00",
           "release_timestamp_verified": false,
           "historical_vintage_verified": false
         },
         "BAMLH0A0HYM2": {
           "indicator": "hy_spread",
-          "observation_date": "2026-12-28",
-          "value_current_vintage": 3.52,
+          "observation_date": "2026-12-29",
+          "value_current_vintage": 3.51,
           "unit": "Percent",
           "frequency": "daily",
-          "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=BAMLH0A0HYM2&file_type=json&observation_start=2026-12-09&observation_end=2026-12-30",
-          "retrieved_at_utc": "2026-12-30T06:13:29.854093+00:00",
+          "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=BAMLH0A0HYM2&file_type=json&observation_start=2026-12-10&observation_end=2026-12-31",
+          "retrieved_at_utc": "2026-12-31T01:57:59.526305+00:00",
           "release_timestamp_verified": false,
           "historical_vintage_verified": false
         },
         "VIXCLS": {
           "indicator": "vix",
-          "observation_date": "2026-12-28",
-          "value_current_vintage": 15.43,
+          "observation_date": "2026-12-29",
+          "value_current_vintage": 15.55,
           "unit": "Percent",
           "frequency": "daily",
-          "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=VIXCLS&file_type=json&observation_start=2026-12-09&observation_end=2026-12-30",
-          "retrieved_at_utc": "2026-12-30T06:13:30.302496+00:00",
+          "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=VIXCLS&file_type=json&observation_start=2026-12-10&observation_end=2026-12-31",
+          "retrieved_at_utc": "2026-12-31T01:57:59.755804+00:00",
           "release_timestamp_verified": false,
           "historical_vintage_verified": false
         },
@@ -119,65 +119,65 @@
           "value_current_vintage": 349.0,
           "unit": "Millions of USD",
           "frequency": "weekly",
-          "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=SWPT&file_type=json&observation_start=2026-12-09&observation_end=2026-12-30",
-          "retrieved_at_utc": "2026-12-30T06:13:30.643471+00:00",
+          "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=SWPT&file_type=json&observation_start=2026-12-10&observation_end=2026-12-31",
+          "retrieved_at_utc": "2026-12-31T01:57:59.976327+00:00",
           "release_timestamp_verified": false,
           "historical_vintage_verified": false
         },
         "SOFR": {
           "indicator": "usd_funding",
-          "observation_date": "2026-12-28",
-          "value_current_vintage": 4.22,
+          "observation_date": "2026-12-29",
+          "value_current_vintage": 4.21,
           "unit": "Percent",
           "frequency": "daily",
-          "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=SOFR&file_type=json&observation_start=2026-12-09&observation_end=2026-12-30",
-          "retrieved_at_utc": "2026-12-30T06:13:30.925574+00:00",
+          "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=SOFR&file_type=json&observation_start=2026-12-10&observation_end=2026-12-31",
+          "retrieved_at_utc": "2026-12-31T01:58:00.533551+00:00",
           "release_timestamp_verified": false,
           "historical_vintage_verified": false
         },
         "IORB": {
           "indicator": "usd_funding",
-          "observation_date": "2026-12-30",
+          "observation_date": "2026-12-31",
           "value_current_vintage": 4.15,
           "unit": "Percent",
           "frequency": "daily",
-          "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=IORB&file_type=json&observation_start=2026-12-09&observation_end=2026-12-30",
-          "retrieved_at_utc": "2026-12-30T06:13:31.257558+00:00",
+          "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=IORB&file_type=json&observation_start=2026-12-10&observation_end=2026-12-31",
+          "retrieved_at_utc": "2026-12-31T01:58:00.748739+00:00",
           "release_timestamp_verified": false,
           "historical_vintage_verified": false
         }
       }
     },
     "official": {
-      "started_at": "2026-12-30T14:13:31.363943+08:00",
+      "started_at": "2026-12-31T09:58:00.863499+08:00",
       "errors": {},
       "source_release_timestamps_verified": false,
       "observations": {
         "TGA": {
-          "observation_date": "2026-12-28",
-          "value": 947561,
+          "observation_date": "2026-12-29",
+          "value": 913945,
           "unit": "USD millions",
           "scope": "Treasury DTS Table I closing balance",
-          "source_url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/operating_cash_balance?filter=record_date%3Agte%3A2026-12-23%2Crecord_date%3Alte%3A2026-12-30&sort=-record_date&page%5Bsize%5D=100",
-          "retrieved_at": "2026-12-30T14:13:31.705007+08:00",
-          "sha256": "a1f59c0ba204d6f9f93a3d3ab6ea985eba2bec45476168ac2e3baed351072e5c"
+          "source_url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/operating_cash_balance?filter=record_date%3Agte%3A2026-12-24%2Crecord_date%3Alte%3A2026-12-31&sort=-record_date&page%5Bsize%5D=100",
+          "retrieved_at": "2026-12-31T09:58:01.172703+08:00",
+          "sha256": "24e4c22a490b5981b7599bf9a051ee6d934bef4d2447d546836fd17825037360"
         },
         "TWSE_FOREIGN_NET": {
-          "observation_date": "2026-12-29",
-          "value": 22444260643,
+          "observation_date": "2026-12-30",
+          "value": -16440980663,
           "unit": "TWD",
           "scope": "外資及陸資(不含外資自營商)",
-          "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261229&type=day&response=json",
-          "retrieved_at": "2026-12-30T14:13:33.593031+08:00",
-          "purchases": 209715692940,
-          "sales": 187271432297,
-          "sha256": "51c996358782bd9a5fc50082b10bb28a24906bf01c4cec2e9ffe9a957b8db1bc"
+          "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261230&type=day&response=json",
+          "retrieved_at": "2026-12-31T09:58:02.139046+08:00",
+          "purchases": 170642924336,
+          "sales": 187083904999,
+          "sha256": "6a4e26b744a8ab3170ec13b1bcfb207912cb0b24753f4833c6b76e91cd047c2e"
         }
       }
     },
     "flows": {
       "schema": "glt-l4-scheduled-evidence-v1",
-      "started_at": "2026-12-30T06:13:47.980224+00:00",
+      "started_at": "2026-12-31T01:58:26.902926+00:00",
       "errors": {
         "ici": "https://www.ici.org/research/stats/etf_flows: HTTPError: HTTP Error 403: Forbidden; https://www.iciglobal.org/research/stats/etf_flows: HTTPError: HTTP Error 403: Forbidden; https://www.ici.org/etf_flows_data_2026.xls: HTTPError: HTTP Error 403: Forbidden; https://www.iciglobal.org/etf_flows_data_2026.xls: HTTPError: HTTP Error 403: Forbidden",
         "asia_Hong_Kong": "2026-12-16: ValueError: substring not found; 2026-12-03: ValueError: substring not found; 2026-11-27: ValueError: substring not found",
@@ -213,7 +213,7 @@
           "unit": "USD millions",
           "scope": "US spot bitcoin ETFs covered by Farside",
           "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-          "retrieved_at": "2026-12-30T06:13:48.937469+00:00",
+          "retrieved_at": "2026-12-31T01:58:28.816520+00:00",
           "status": "complete",
           "reported_funds": 12,
           "expected_funds": 12,
@@ -231,7 +231,36 @@
             "GBTC",
             "BTC"
           ],
-          "sha256": "288b015c99687b7afc064124fbf9bd427a0adf535b59179d280b6e06c9762ae1"
+          "sha256": "8d21881a2d03fde847abf91cc1508f201a0ef799a6f50d51412f02f5b2b1c00c"
+        },
+        {
+          "indicator": "btc_flow",
+          "observation_date": "2026-12-30",
+          "frequency": "daily",
+          "value": null,
+          "reported_subtotal": 61.9,
+          "unit": "USD millions",
+          "scope": "US spot bitcoin ETFs covered by Farside",
+          "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
+          "retrieved_at": "2026-12-31T01:58:28.816520+00:00",
+          "status": "missing_funds",
+          "reported_funds": 9,
+          "expected_funds": 12,
+          "fund_ids": [
+            "IBIT",
+            "FBTC",
+            "BITB",
+            "TBIT",
+            "BTCO",
+            "EZBC",
+            "BRRR",
+            "HODL",
+            "BTCW",
+            "MSBT",
+            "GBTC",
+            "BTC"
+          ],
+          "sha256": "8d21881a2d03fde847abf91cc1508f201a0ef799a6f50d51412f02f5b2b1c00c"
         },
         {
           "indicator": "asia_equity_flow",
@@ -243,7 +272,7 @@
           "unit": "JPY",
           "scope": "JPX Tokyo and Nagoya markets aggregate, foreign institutions and individuals",
           "source_url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/q9bvm90000002zve-att/stock_1_w_20261214_20261218.xlsx",
-          "retrieved_at": "2026-12-30T06:13:50.184646+00:00",
+          "retrieved_at": "2026-12-31T01:58:30.051797+00:00",
           "status": "reported",
           "published_at": null,
           "purchases": 27990842488000,
@@ -259,7 +288,7 @@
           "unit": "USD millions",
           "scope": "WGC global physically backed gold ETF flow estimate",
           "source_url": "https://www.gold.org/download/file/21490/WMM_21_Dec_2026_Twice_the_fun.pdf",
-          "retrieved_at": "2026-12-30T06:13:52.001569+00:00",
+          "retrieved_at": "2026-12-31T01:58:31.820074+00:00",
           "status": "reported_estimate",
           "published_at": "2026-12-21T12:00:00+00:00",
           "source_page": 16,
@@ -274,64 +303,64 @@
         {
           "indicator": "asia_equity_flow",
           "market": "Hong Kong",
-          "observation_date": "2026-12-29",
+          "observation_date": "2026-12-30",
           "frequency": "daily",
-          "value": -2420.73,
+          "value": 1832.07,
           "unit": "HKD millions",
           "scope": "HKEX Shanghai and Shenzhen Southbound Stock Connect only",
-          "source_url": "https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261229e.js",
-          "retrieved_at": "2026-12-30T06:13:52.427753+00:00",
+          "source_url": "https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261230e.js",
+          "retrieved_at": "2026-12-31T01:58:32.361629+00:00",
           "status": "reported",
           "published_at": null,
           "source_page": "https://www.hkex.com.hk/Mutual-Market/Stock-Connect/Statistics/Daily-Statistics?sc_lang=en",
-          "purchases": 30345.96,
-          "sales": 32766.69,
-          "sha256": "9c8d74ee3ab852ec1d5c81d2e59b6884b21fc0497586663f3b563a491f73e27c",
+          "purchases": 37956.55,
+          "sales": 36124.48,
+          "sha256": "0c978d8bee1abaee0385aaa9778d369579513228676b6056ad8eeb0d7146f3d4",
           "coverage_key": "HKEX_SSE_SZSE_SOUTHBOUND_V1",
           "channel_count": 2,
           "channels": {
             "SSE Southbound": {
-              "buy": 20594.32,
-              "sell": 20592.7,
-              "gross": 41187.02
+              "buy": 23109.51,
+              "sell": 23163.46,
+              "gross": 46272.97
             },
             "SZSE Southbound": {
-              "buy": 9751.64,
-              "sell": 12173.99,
-              "gross": 21925.63
+              "buy": 14847.04,
+              "sell": 12961.02,
+              "gross": 27808.06
             }
           }
         },
         {
           "indicator": "asia_equity_flow",
           "market": "South Korea",
-          "observation_date": "2026-12-29",
+          "observation_date": "2026-12-30",
           "frequency": "daily",
-          "value": -417992876906,
+          "value": -243093725640,
           "unit": "KRW",
           "scope": "KRX KOSPI (STK) stocks; foreign investors plus other foreigners",
           "source_url": "https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd",
-          "retrieved_at": "2026-12-30T06:13:52.610664+00:00",
+          "retrieved_at": "2026-12-31T01:58:32.375466+00:00",
           "status": "reported",
           "published_at": null,
           "source_page": "https://data.krx.co.kr/contents/MDC/MDI/outerLoader/index.cmd?screenId=MDCSTAT022",
-          "purchases": 4048464142059,
-          "sales": 4466457018965,
-          "sha256": "71cd8fb6bf7b982310055fb63b3fa59fecaf0fb2dc9d4238eb9f2ca676ff7045",
+          "purchases": 3540091095995,
+          "sales": 3783184821635,
+          "sha256": "3e038773f96ab1bb1dfccd853f374e6d09e6917eb6b3e092b82a092fe57f4e88",
           "coverage_key": "KRX_STK_FOREIGN_V1",
-          "query_date": "20261229",
+          "query_date": "20261230",
           "request_bld": "dbms/MDC_OUT/STAT/standard/MDCSTAT02201_OUT"
         },
         {
           "indicator": "asia_equity_flow",
           "market": "Mainland China",
-          "observation_date": "2026-12-29",
+          "observation_date": "2026-12-30",
           "frequency": "daily",
-          "value": -940724100,
+          "value": 366199740,
           "unit": "CNY",
           "scope": "Fixed 510300 Huatai-PineBridge CSI 300 ETF only: estimated net creation/redemption using same-day NAV; not mainland foreign or all A-share flows",
-          "source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-29",
-          "retrieved_at": "2026-12-30T06:13:58.832826+00:00",
+          "source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-30",
+          "retrieved_at": "2026-12-31T01:58:37.699428+00:00",
           "status": "estimated",
           "reported_funds": 1,
           "expected_funds": 1,
@@ -340,43 +369,43 @@
           "fund_ids": [
             "510300"
           ],
-          "sha256": "7c5389c4a10d9ffb14450cf4bec677ba24ccaf007e81a7d213b312c50532f0e0",
+          "sha256": "c4e2ef0c89d4d3bb1be05e3a844be8da03b9acb57b4c11405ef065605a7493ef",
           "coverage_key": "SSE_510300_SHARE_DELTA_NAV_V1",
           "proxy_method": "(current official shares - previous dated session shares) × same-day unadjusted fund NAV",
-          "previous_observation_date": "2026-12-28",
-          "current_shares": 68150287700,
-          "previous_shares": 68386087700,
-          "net_share_change": -235800000,
-          "nav": 3.9895,
-          "nav_date": "2026-12-29",
+          "previous_observation_date": "2026-12-29",
+          "current_shares": 68241187700,
+          "previous_shares": 68150287700,
+          "net_share_change": 90900000,
+          "nav": 4.0286,
+          "nav_date": "2026-12-30",
           "nav_source_url": "https://stock.finance.sina.com.cn/fundInfo/view/FundInfo_LSJZ.php?symbol=510300",
-          "nav_sha256": "c1b2c4e3b9fdee044da05cb56db7254f6a5599b4f66599c301f327353a7471ae",
-          "previous_share_source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-28",
-          "previous_share_sha256": "81afe0cc627e18d5fcb2c8621d553a1d8720912b7e687e9f53a758d3d8dc5e50"
+          "nav_sha256": "f91b83c6da041e28af41db1175195a8b7d798de6c3664e3966b947060ba57e49",
+          "previous_share_source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-29",
+          "previous_share_sha256": "7c5389c4a10d9ffb14450cf4bec677ba24ccaf007e81a7d213b312c50532f0e0"
         },
         {
           "indicator": "asia_equity_flow",
           "market": "Taiwan",
-          "observation_date": "2026-12-29",
+          "observation_date": "2026-12-30",
           "frequency": "daily",
-          "value": 22444260643,
+          "value": -16440980663,
           "unit": "TWD",
           "scope": "外資及陸資(不含外資自營商)",
-          "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261229&type=day&response=json",
-          "retrieved_at": "2026-12-30T06:13:52.512268+00:00",
+          "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261230&type=day&response=json",
+          "retrieved_at": "2026-12-31T01:58:32.248774+00:00",
           "status": "reported",
           "published_at": null,
-          "purchases": 209715692940,
-          "sales": 187271432297,
-          "sha256": "51c996358782bd9a5fc50082b10bb28a24906bf01c4cec2e9ffe9a957b8db1bc",
+          "purchases": 170642924336,
+          "sales": 187083904999,
+          "sha256": "6a4e26b744a8ab3170ec13b1bcfb207912cb0b24753f4833c6b76e91cd047c2e",
           "coverage_key": "TWSE_FOREIGN_EX_DEALER_V1"
         }
       ]
     },
     "pressure": {
       "schema": "glt-v2.2-pressure-v1",
-      "started_at": "2026-12-30T06:13:58.908764+00:00",
-      "finished_at": "2026-12-30T06:13:59.638720+00:00",
+      "started_at": "2026-12-31T01:58:37.784248+00:00",
+      "finished_at": "2026-12-31T01:58:38.600372+00:00",
       "complete_count_at_collection": 6,
       "is_actual_fund_flow": false,
       "calendar_source": "https://www.nyse.com/trade/hours-calendars",
@@ -384,157 +413,662 @@
         "DXY": {
           "indicator": "dxy",
           "symbol": "DX-Y.NYB",
-          "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?period1=1797656400&period2=1798606800&interval=1d&includePrePost=false&events=div%2Csplits",
+          "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?period1=1797742800&period2=1798693200&interval=1d&includePrePost=false&events=div%2Csplits",
           "scope": "Yahoo Finance US Dollar Index historical quote (not UUP)",
           "unit": "index points",
           "status": "reported",
-          "observation_date": "2026-12-29",
-          "value": 106.80999755859375,
-          "retrieved_at": "2026-12-30T06:13:59.058009+00:00",
+          "observation_date": "2026-12-30",
+          "value": 106.98600006103516,
+          "retrieved_at": "2026-12-31T01:58:37.848394+00:00",
           "selection_status": "newly_retrieved"
         },
         "DXY_latest_attempt": {
           "indicator": "dxy",
           "symbol": "DX-Y.NYB",
-          "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?period1=1797656400&period2=1798606800&interval=1d&includePrePost=false&events=div%2Csplits",
+          "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?period1=1797742800&period2=1798693200&interval=1d&includePrePost=false&events=div%2Csplits",
           "scope": "Yahoo Finance US Dollar Index historical quote (not UUP)",
           "unit": "index points",
           "status": "reported",
-          "observation_date": "2026-12-29",
-          "value": 106.80999755859375,
-          "retrieved_at": "2026-12-30T06:13:59.058009+00:00"
+          "observation_date": "2026-12-30",
+          "value": 106.98600006103516,
+          "retrieved_at": "2026-12-31T01:58:37.848394+00:00"
         }
       },
       "observations": [
         {
           "asset": "UUP",
           "window": "5 trading sessions",
-          "source_scope": "Nasdaq historical ETF OHLC and share volume",
-          "volume_basis": "unadjusted close × whole shares",
+          "source_scope": "ChartExchange historical ETF OHLC and share volume; entire provider window, split/overlap checked",
+          "volume_basis": "provider close (not dividend-adjusted series) × whole shares",
           "source_published_at": null,
-          "window_start": "2026-12-22",
-          "window_end": "2026-12-29",
-          "last_session_close": "2026-12-29T16:00:00-05:00",
+          "window_start": "2026-12-23",
+          "window_end": "2026-12-30",
+          "last_session_close": "2026-12-30T16:00:00-05:00",
           "required_bar_count": 5,
-          "source_url": "https://api.nasdaq.com/api/quote/UUP/historical?assetclass=etf&fromdate=2026-12-21&todate=2026-12-29&limit=64",
-          "retrieved_at": "2026-12-30T06:13:59.335247+00:00",
+          "source_url": "https://chartexchange.com/symbol/nyse-uup/historical",
+          "retrieved_at": "2026-12-31T01:58:38.358086+00:00",
           "status": "complete",
-          "buy_pressure_usd": 69463162.39493671,
-          "sell_pressure_usd": 25514487.618333332,
-          "net_pressure_usd": 43948674.77660338,
-          "turnover_notional_usd": 213379138.37,
-          "second_proxy_usd": 59997469.09,
+          "buy_pressure_usd": 91943335.318,
+          "sell_pressure_usd": 22676955.411333334,
+          "net_pressure_usd": 69266379.90666667,
+          "turnover_notional_usd": 207057362.76,
+          "second_proxy_usd": 146100103.88,
           "second_proxy_missing_reason": null,
           "proxy_sign_conflict": false,
           "historical_percentile": null,
           "trend_7": null,
           "turnover_speed": null,
-          "last_close": 29.92,
-          "flat_range_dates": []
+          "primary_failure": {
+            "source_url": "https://api.nasdaq.com/api/quote/UUP/historical?assetclass=etf&fromdate=2026-12-22&todate=2026-12-30&limit=64",
+            "reason": "missing or invalid required bars",
+            "missing_dates": [
+              "2026-12-30"
+            ]
+          },
+          "fallback_source_url": "https://query1.finance.yahoo.com/v8/finance/chart/UUP?period1=1797915600&period2=1798693200&interval=1d&includePrePost=false&events=div%2Csplits",
+          "fallback_failure": {
+            "status": "missing",
+            "reason": "missing or invalid required bars",
+            "missing_dates": [
+              "2026-12-30"
+            ]
+          },
+          "last_close": 29.97,
+          "flat_range_dates": [],
+          "html_fallback_attempts": [
+            {
+              "source": "ChartExchange",
+              "source_url": "https://chartexchange.com/symbol/nyse-uup/historical",
+              "retrieved_at": "2026-12-31T01:58:38.358086+00:00",
+              "sha256": "354d8922947e1124ccc792e1698695132c3206bac4128c63a4b50c099794496d",
+              "status": "complete",
+              "overlap_dates": [
+                "2026-12-22",
+                "2026-12-23",
+                "2026-12-24",
+                "2026-12-28",
+                "2026-12-29"
+              ],
+              "verification_method": "Nasdaq/Yahoo historical overlap"
+            }
+          ],
+          "fallback_verified_overlap_dates": [
+            "2026-12-22",
+            "2026-12-23",
+            "2026-12-24",
+            "2026-12-28",
+            "2026-12-29"
+          ],
+          "fallback_verification_method": "Nasdaq/Yahoo historical overlap",
+          "fallback_page_sha256": "354d8922947e1124ccc792e1698695132c3206bac4128c63a4b50c099794496d",
+          "fallback_bars": [
+            {
+              "date": "2026-12-22",
+              "open": "29.69",
+              "high": "29.70",
+              "low": "29.64",
+              "close": "29.68",
+              "volume": "1557016"
+            },
+            {
+              "date": "2026-12-23",
+              "open": "29.78",
+              "high": "29.79",
+              "low": "29.73",
+              "close": "29.75",
+              "volume": "1142201"
+            },
+            {
+              "date": "2026-12-24",
+              "open": "29.68",
+              "high": "29.70",
+              "low": "29.65",
+              "close": "29.68",
+              "volume": "1026908"
+            },
+            {
+              "date": "2026-12-28",
+              "open": "29.79",
+              "high": "29.81",
+              "low": "29.76",
+              "close": "29.78",
+              "volume": "1905663"
+            },
+            {
+              "date": "2026-12-29",
+              "open": "29.78",
+              "high": "29.92",
+              "low": "29.77",
+              "close": "29.92",
+              "volume": "1536003"
+            },
+            {
+              "date": "2026-12-30",
+              "open": "29.91",
+              "high": "29.97",
+              "low": "29.91",
+              "close": "29.97",
+              "volume": "1331011"
+            }
+          ]
         },
         {
           "asset": "TLT",
           "window": "8 calendar days",
-          "source_scope": "Nasdaq historical ETF OHLC and share volume",
-          "volume_basis": "unadjusted close × whole shares",
+          "source_scope": "ChartExchange historical ETF OHLC and share volume; entire provider window, split/overlap checked",
+          "volume_basis": "provider close (not dividend-adjusted series) × whole shares",
           "source_published_at": null,
-          "window_start": "2026-12-22",
-          "window_end": "2026-12-29",
-          "last_session_close": "2026-12-29T16:00:00-05:00",
+          "window_start": "2026-12-23",
+          "window_end": "2026-12-30",
+          "last_session_close": "2026-12-30T16:00:00-05:00",
           "required_bar_count": 5,
-          "source_url": "https://api.nasdaq.com/api/quote/TLT/historical?assetclass=etf&fromdate=2026-12-21&todate=2026-12-29&limit=64",
-          "retrieved_at": "2026-12-30T06:13:59.282560+00:00",
+          "source_url": "https://chartexchange.com/symbol/nasdaq-tlt/historical",
+          "retrieved_at": "2026-12-31T01:58:38.578959+00:00",
           "status": "complete",
-          "buy_pressure_usd": 1516777217.0045886,
-          "sell_pressure_usd": 2069812425.5364056,
-          "net_pressure_usd": -553035208.5318168,
-          "turnover_notional_usd": 8467786771.6,
-          "second_proxy_usd": -2992311402.8,
+          "buy_pressure_usd": 1439140237.6130435,
+          "sell_pressure_usd": 2907775654.793077,
+          "net_pressure_usd": -1468635417.1800334,
+          "turnover_notional_usd": 8681518027.37,
+          "second_proxy_usd": -3206042419.56,
           "second_proxy_missing_reason": null,
           "proxy_sign_conflict": false,
           "historical_percentile": null,
           "trend_7": null,
           "turnover_speed": null,
-          "last_close": 79.45,
-          "flat_range_dates": []
+          "primary_failure": {
+            "source_url": "https://api.nasdaq.com/api/quote/TLT/historical?assetclass=etf&fromdate=2026-12-22&todate=2026-12-30&limit=64",
+            "reason": "missing or invalid required bars",
+            "missing_dates": [
+              "2026-12-30"
+            ]
+          },
+          "fallback_source_url": "https://query1.finance.yahoo.com/v8/finance/chart/TLT?period1=1797915600&period2=1798693200&interval=1d&includePrePost=false&events=div%2Csplits",
+          "fallback_failure": {
+            "status": "missing",
+            "reason": "missing or invalid required bars",
+            "missing_dates": [
+              "2026-12-30"
+            ]
+          },
+          "last_close": 79.17,
+          "flat_range_dates": [],
+          "html_fallback_attempts": [
+            {
+              "source": "ChartExchange",
+              "source_url": "https://chartexchange.com/symbol/nasdaq-tlt/historical",
+              "retrieved_at": "2026-12-31T01:58:38.578959+00:00",
+              "sha256": "b84ebfb5ca053cd322d4e19f22d68ec31d18ced535ff760adba79a1ccdfca2e4",
+              "status": "complete",
+              "overlap_dates": [
+                "2026-12-22",
+                "2026-12-23",
+                "2026-12-24",
+                "2026-12-28",
+                "2026-12-29"
+              ],
+              "verification_method": "Nasdaq/Yahoo historical overlap"
+            }
+          ],
+          "fallback_verified_overlap_dates": [
+            "2026-12-22",
+            "2026-12-23",
+            "2026-12-24",
+            "2026-12-28",
+            "2026-12-29"
+          ],
+          "fallback_verification_method": "Nasdaq/Yahoo historical overlap",
+          "fallback_page_sha256": "b84ebfb5ca053cd322d4e19f22d68ec31d18ced535ff760adba79a1ccdfca2e4",
+          "fallback_bars": [
+            {
+              "date": "2026-12-22",
+              "open": "79.95",
+              "high": "80.10",
+              "low": "79.79",
+              "close": "79.88",
+              "volume": "22200549"
+            },
+            {
+              "date": "2026-12-23",
+              "open": "79.98",
+              "high": "80.06",
+              "low": "79.60",
+              "close": "79.89",
+              "volume": "23651260"
+            },
+            {
+              "date": "2026-12-24",
+              "open": "79.86",
+              "high": "79.86",
+              "low": "79.67",
+              "close": "79.67",
+              "volume": "15262664"
+            },
+            {
+              "date": "2026-12-28",
+              "open": "79.74",
+              "high": "79.88",
+              "low": "79.49",
+              "close": "79.67",
+              "volume": "21293803"
+            },
+            {
+              "date": "2026-12-29",
+              "open": "79.38",
+              "high": "79.51",
+              "low": "79.27",
+              "close": "79.45",
+              "volume": "23819444"
+            },
+            {
+              "date": "2026-12-30",
+              "open": "79.17",
+              "high": "79.42",
+              "low": "79.14",
+              "close": "79.17",
+              "volume": "25099284"
+            }
+          ]
         },
         {
           "asset": "SPY",
           "window": "5 trading sessions",
-          "source_scope": "Nasdaq historical ETF OHLC and share volume",
-          "volume_basis": "unadjusted close × whole shares",
+          "source_scope": "ChartExchange historical ETF OHLC and share volume; entire provider window, split/overlap checked",
+          "volume_basis": "provider close (not dividend-adjusted series) × whole shares",
           "source_published_at": null,
-          "window_start": "2026-12-22",
-          "window_end": "2026-12-29",
-          "last_session_close": "2026-12-29T16:00:00-05:00",
+          "window_start": "2026-12-23",
+          "window_end": "2026-12-30",
+          "last_session_close": "2026-12-30T16:00:00-05:00",
           "required_bar_count": 5,
-          "source_url": "https://api.nasdaq.com/api/quote/SPY/historical?assetclass=etf&fromdate=2026-12-21&todate=2026-12-29&limit=64",
-          "retrieved_at": "2026-12-30T06:13:59.259073+00:00",
+          "source_url": "https://chartexchange.com/symbol/nyse-spy/historical",
+          "retrieved_at": "2026-12-31T01:58:38.235565+00:00",
           "status": "complete",
-          "buy_pressure_usd": 88349299476.47916,
-          "sell_pressure_usd": 3979167354.9436893,
-          "net_pressure_usd": 84370132121.53548,
-          "turnover_notional_usd": 129232963143.2,
-          "second_proxy_usd": -37620635813.2,
+          "buy_pressure_usd": 62215601288.87538,
+          "sell_pressure_usd": 21259696366.742146,
+          "net_pressure_usd": 40955904922.13324,
+          "turnover_notional_usd": 134550990957.17,
+          "second_proxy_usd": -42938656271.19,
           "second_proxy_missing_reason": null,
           "proxy_sign_conflict": true,
           "historical_percentile": null,
           "trend_7": null,
           "turnover_speed": null,
-          "last_close": 736.27,
-          "flat_range_dates": []
+          "primary_failure": {
+            "source_url": "https://api.nasdaq.com/api/quote/SPY/historical?assetclass=etf&fromdate=2026-12-22&todate=2026-12-30&limit=64",
+            "reason": "missing or invalid required bars",
+            "missing_dates": [
+              "2026-12-30"
+            ]
+          },
+          "fallback_source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?period1=1797915600&period2=1798693200&interval=1d&includePrePost=false&events=div%2Csplits",
+          "fallback_failure": {
+            "status": "missing",
+            "reason": "missing or invalid required bars",
+            "missing_dates": [
+              "2026-12-30"
+            ]
+          },
+          "last_close": 729.58,
+          "flat_range_dates": [],
+          "html_fallback_attempts": [
+            {
+              "source": "ChartExchange",
+              "source_url": "https://chartexchange.com/symbol/nyse-spy/historical",
+              "retrieved_at": "2026-12-31T01:58:38.235565+00:00",
+              "sha256": "cdd70f039b551eeb935f34772a36b817480f72aa375e9846c7e503697dd7301d",
+              "status": "complete",
+              "overlap_dates": [
+                "2026-12-22",
+                "2026-12-23",
+                "2026-12-24",
+                "2026-12-28",
+                "2026-12-29"
+              ],
+              "verification_method": "Nasdaq/Yahoo historical overlap"
+            }
+          ],
+          "fallback_verified_overlap_dates": [
+            "2026-12-22",
+            "2026-12-23",
+            "2026-12-24",
+            "2026-12-28",
+            "2026-12-29"
+          ],
+          "fallback_verification_method": "Nasdaq/Yahoo historical overlap",
+          "fallback_page_sha256": "cdd70f039b551eeb935f34772a36b817480f72aa375e9846c7e503697dd7301d",
+          "fallback_bars": [
+            {
+              "date": "2026-12-22",
+              "open": "728.90",
+              "high": "729.06",
+              "low": "724.55",
+              "close": "728.70",
+              "volume": "42676568"
+            },
+            {
+              "date": "2026-12-23",
+              "open": "728.51",
+              "high": "734.82",
+              "low": "726.94",
+              "close": "734.44",
+              "volume": "34150574"
+            },
+            {
+              "date": "2026-12-24",
+              "open": "736.62",
+              "high": "740.47",
+              "low": "736.27",
+              "close": "740.23",
+              "volume": "27997541"
+            },
+            {
+              "date": "2026-12-28",
+              "open": "736.55",
+              "high": "739.12",
+              "low": "734.78",
+              "close": "738.58",
+              "volume": "38207522"
+            },
+            {
+              "date": "2026-12-29",
+              "open": "737.67",
+              "high": "738.67",
+              "low": "734.55",
+              "close": "736.27",
+              "volume": "32744876"
+            },
+            {
+              "date": "2026-12-30",
+              "open": "736.38",
+              "high": "736.96",
+              "low": "726.95",
+              "close": "729.58",
+              "volume": "49914255"
+            }
+          ]
         },
         {
           "asset": "GLD",
           "window": "10 trading sessions",
-          "source_scope": "Nasdaq historical ETF OHLC and share volume",
-          "volume_basis": "unadjusted close × whole shares",
+          "source_scope": "ChartExchange historical ETF OHLC and share volume; entire provider window, split/overlap checked",
+          "volume_basis": "provider close (not dividend-adjusted series) × whole shares",
           "source_published_at": null,
-          "window_start": "2026-12-15",
-          "window_end": "2026-12-29",
-          "last_session_close": "2026-12-29T16:00:00-05:00",
+          "window_start": "2026-12-16",
+          "window_end": "2026-12-30",
+          "last_session_close": "2026-12-30T16:00:00-05:00",
           "required_bar_count": 10,
-          "source_url": "https://api.nasdaq.com/api/quote/GLD/historical?assetclass=etf&fromdate=2026-12-14&todate=2026-12-29&limit=64",
-          "retrieved_at": "2026-12-30T06:13:59.278388+00:00",
+          "source_url": "https://chartexchange.com/symbol/nyse-gld/historical",
+          "retrieved_at": "2026-12-31T01:58:38.153748+00:00",
           "status": "complete",
-          "buy_pressure_usd": 6347070183.824945,
-          "sell_pressure_usd": 4435717890.015279,
-          "net_pressure_usd": 1911352293.8096666,
-          "turnover_notional_usd": 22443035641.54,
-          "second_proxy_usd": -7239390829.7,
+          "buy_pressure_usd": 6322979126.085535,
+          "sell_pressure_usd": 5806467075.969635,
+          "net_pressure_usd": 516512050.1159,
+          "turnover_notional_usd": 22171702596.72,
+          "second_proxy_usd": -11471704198.26,
           "second_proxy_missing_reason": null,
           "proxy_sign_conflict": true,
           "historical_percentile": null,
           "trend_7": null,
           "turnover_speed": null,
-          "last_close": 324.24,
-          "flat_range_dates": []
+          "primary_failure": {
+            "source_url": "https://api.nasdaq.com/api/quote/GLD/historical?assetclass=etf&fromdate=2026-12-15&todate=2026-12-30&limit=64",
+            "reason": "missing or invalid required bars",
+            "missing_dates": [
+              "2026-12-30"
+            ]
+          },
+          "fallback_source_url": "https://query1.finance.yahoo.com/v8/finance/chart/GLD?period1=1797310800&period2=1798693200&interval=1d&includePrePost=false&events=div%2Csplits",
+          "fallback_failure": {
+            "status": "missing",
+            "reason": "missing or invalid required bars",
+            "missing_dates": [
+              "2026-12-30"
+            ]
+          },
+          "last_close": 322.21,
+          "flat_range_dates": [],
+          "html_fallback_attempts": [
+            {
+              "source": "ChartExchange",
+              "source_url": "https://chartexchange.com/symbol/nyse-gld/historical",
+              "retrieved_at": "2026-12-31T01:58:38.153748+00:00",
+              "sha256": "0a84e58cb07bff881be84d32e6902a83ec0580da66d993db90d621b0a31b97a6",
+              "status": "complete",
+              "overlap_dates": [
+                "2026-12-15",
+                "2026-12-16",
+                "2026-12-17",
+                "2026-12-18",
+                "2026-12-21",
+                "2026-12-22",
+                "2026-12-23",
+                "2026-12-24",
+                "2026-12-28",
+                "2026-12-29"
+              ],
+              "verification_method": "Nasdaq/Yahoo historical overlap"
+            }
+          ],
+          "fallback_verified_overlap_dates": [
+            "2026-12-15",
+            "2026-12-16",
+            "2026-12-17",
+            "2026-12-18",
+            "2026-12-21",
+            "2026-12-22",
+            "2026-12-23",
+            "2026-12-24",
+            "2026-12-28",
+            "2026-12-29"
+          ],
+          "fallback_verification_method": "Nasdaq/Yahoo historical overlap",
+          "fallback_page_sha256": "0a84e58cb07bff881be84d32e6902a83ec0580da66d993db90d621b0a31b97a6",
+          "fallback_bars": [
+            {
+              "date": "2026-12-15",
+              "open": "337.44",
+              "high": "341.32",
+              "low": "336.89",
+              "close": "339.13",
+              "volume": "6640001"
+            },
+            {
+              "date": "2026-12-16",
+              "open": "333.76",
+              "high": "335.24",
+              "low": "330.94",
+              "close": "335.09",
+              "volume": "8245622"
+            },
+            {
+              "date": "2026-12-17",
+              "open": "335.74",
+              "high": "340.54",
+              "low": "335.23",
+              "close": "339.19",
+              "volume": "7766519"
+            },
+            {
+              "date": "2026-12-18",
+              "open": "333.30",
+              "high": "335.53",
+              "low": "332.18",
+              "close": "333.99",
+              "volume": "9779081"
+            },
+            {
+              "date": "2026-12-21",
+              "open": "332.04",
+              "high": "332.97",
+              "low": "330.80",
+              "close": "331.29",
+              "volume": "7302228"
+            },
+            {
+              "date": "2026-12-22",
+              "open": "329.20",
+              "high": "331.67",
+              "low": "328.35",
+              "close": "329.68",
+              "volume": "6386198"
+            },
+            {
+              "date": "2026-12-23",
+              "open": "327.51",
+              "high": "331.57",
+              "low": "326.61",
+              "close": "331.31",
+              "volume": "5253862"
+            },
+            {
+              "date": "2026-12-24",
+              "open": "333.00",
+              "high": "334.11",
+              "low": "332.05",
+              "close": "332.44",
+              "volume": "2932910"
+            },
+            {
+              "date": "2026-12-28",
+              "open": "328.98",
+              "high": "329.51",
+              "low": "328.05",
+              "close": "329.02",
+              "volume": "5883991"
+            },
+            {
+              "date": "2026-12-29",
+              "open": "328.80",
+              "high": "328.90",
+              "low": "323.92",
+              "close": "324.24",
+              "volume": "7351437"
+            },
+            {
+              "date": "2026-12-30",
+              "open": "324.30",
+              "high": "325.71",
+              "low": "321.61",
+              "close": "322.21",
+              "volume": "6047066"
+            }
+          ]
         },
         {
           "asset": "USO",
           "window": "5 trading sessions",
-          "source_scope": "Nasdaq historical ETF OHLC and share volume",
-          "volume_basis": "unadjusted close × whole shares",
+          "source_scope": "ChartExchange historical ETF OHLC and share volume; entire provider window, split/overlap checked",
+          "volume_basis": "provider close (not dividend-adjusted series) × whole shares",
           "source_published_at": null,
-          "window_start": "2026-12-22",
-          "window_end": "2026-12-29",
-          "last_session_close": "2026-12-29T16:00:00-05:00",
+          "window_start": "2026-12-23",
+          "window_end": "2026-12-30",
+          "last_session_close": "2026-12-30T16:00:00-05:00",
           "required_bar_count": 5,
-          "source_url": "https://api.nasdaq.com/api/quote/USO/historical?assetclass=etf&fromdate=2026-12-21&todate=2026-12-29&limit=64",
-          "retrieved_at": "2026-12-30T06:13:59.295247+00:00",
+          "source_url": "https://chartexchange.com/symbol/nyse-uso/historical",
+          "retrieved_at": "2026-12-31T01:58:38.278708+00:00",
           "status": "complete",
-          "buy_pressure_usd": 335043600.54982036,
-          "sell_pressure_usd": 346518499.3224314,
-          "net_pressure_usd": -11474898.772611035,
-          "turnover_notional_usd": 1440375303.99,
-          "second_proxy_usd": -780155941.53,
+          "buy_pressure_usd": 470790920.68086076,
+          "sell_pressure_usd": 346518692.0464706,
+          "net_pressure_usd": 124272228.63439018,
+          "turnover_notional_usd": 1483964632.13,
+          "second_proxy_usd": -1483964632.13,
           "second_proxy_missing_reason": null,
-          "proxy_sign_conflict": false,
+          "proxy_sign_conflict": true,
           "historical_percentile": null,
           "trend_7": null,
           "turnover_speed": null,
-          "last_close": 133.13,
-          "flat_range_dates": []
+          "primary_failure": {
+            "source_url": "https://api.nasdaq.com/api/quote/USO/historical?assetclass=etf&fromdate=2026-12-22&todate=2026-12-30&limit=64",
+            "reason": "missing or invalid required bars",
+            "missing_dates": [
+              "2026-12-30"
+            ]
+          },
+          "fallback_source_url": "https://query1.finance.yahoo.com/v8/finance/chart/USO?period1=1797915600&period2=1798693200&interval=1d&includePrePost=false&events=div%2Csplits",
+          "fallback_failure": {
+            "status": "missing",
+            "reason": "missing or invalid required bars",
+            "missing_dates": [
+              "2026-12-30"
+            ]
+          },
+          "last_close": 130.33,
+          "flat_range_dates": [],
+          "html_fallback_attempts": [
+            {
+              "source": "ChartExchange",
+              "source_url": "https://chartexchange.com/symbol/nyse-uso/historical",
+              "retrieved_at": "2026-12-31T01:58:38.278708+00:00",
+              "sha256": "ba6c01a425f1c2be0afa35d8e46f7d521a61aa82413a4da59488887059dfd1d3",
+              "status": "complete",
+              "overlap_dates": [
+                "2026-12-22",
+                "2026-12-23",
+                "2026-12-24",
+                "2026-12-28",
+                "2026-12-29"
+              ],
+              "verification_method": "Nasdaq/Yahoo historical overlap"
+            }
+          ],
+          "fallback_verified_overlap_dates": [
+            "2026-12-22",
+            "2026-12-23",
+            "2026-12-24",
+            "2026-12-28",
+            "2026-12-29"
+          ],
+          "fallback_verification_method": "Nasdaq/Yahoo historical overlap",
+          "fallback_page_sha256": "ba6c01a425f1c2be0afa35d8e46f7d521a61aa82413a4da59488887059dfd1d3",
+          "fallback_bars": [
+            {
+              "date": "2026-12-22",
+              "open": "142.13",
+              "high": "143.04",
+              "low": "141.43",
+              "close": "142.59",
+              "volume": "2315097"
+            },
+            {
+              "date": "2026-12-23",
+              "open": "137.45",
+              "high": "138.03",
+              "low": "136.19",
+              "close": "137.47",
+              "volume": "2810153"
+            },
+            {
+              "date": "2026-12-24",
+              "open": "135.79",
+              "high": "137.22",
+              "low": "135.69",
+              "close": "136.02",
+              "volume": "1424901"
+            },
+            {
+              "date": "2026-12-28",
+              "open": "136.53",
+              "high": "136.53",
+              "low": "134.11",
+              "close": "135.50",
+              "volume": "1900176"
+            },
+            {
+              "date": "2026-12-29",
+              "open": "135.18",
+              "high": "135.79",
+              "low": "132.94",
+              "close": "133.13",
+              "volume": "2048115"
+            },
+            {
+              "date": "2026-12-30",
+              "open": "130.54",
+              "high": "130.55",
+              "low": "128.77",
+              "close": "130.33",
+              "volume": "2867325"
+            }
+          ]
         },
         {
           "asset": "BTC",
@@ -542,32 +1076,32 @@
           "source_scope": "Binance.US BTC/USD spot only",
           "volume_basis": "source USD notional",
           "source_published_at": null,
-          "window_start": "2026-12-27",
-          "window_end": "2026-12-29",
-          "last_session_close": "2026-12-30T00:00:00+00:00",
+          "window_start": "2026-12-28",
+          "window_end": "2026-12-30",
+          "last_session_close": "2026-12-31T00:00:00+00:00",
           "required_bar_count": 3,
-          "source_url": "https://api.binance.us/api/v3/klines?symbol=BTCUSD&interval=1d&startTime=1798243200000&endTime=1798588799999&limit=10",
-          "retrieved_at": "2026-12-30T06:13:59.638248+00:00",
+          "source_url": "https://api.binance.us/api/v3/klines?symbol=BTCUSD&interval=1d&startTime=1798329600000&endTime=1798675199999&limit=10",
+          "retrieved_at": "2026-12-31T01:58:38.324389+00:00",
           "status": "complete",
-          "buy_pressure_usd": 4303922.133984585,
-          "sell_pressure_usd": 6334762.478576261,
-          "net_pressure_usd": -2030840.3445916749,
-          "turnover_notional_usd": 19864755.2532519,
-          "second_proxy_usd": -19864755.2532519,
+          "buy_pressure_usd": 10318814.100804796,
+          "sell_pressure_usd": 3445235.207499493,
+          "net_pressure_usd": 6873578.893305303,
+          "turnover_notional_usd": 21266643.3236562,
+          "second_proxy_usd": -7600849.865097,
           "second_proxy_missing_reason": null,
-          "proxy_sign_conflict": false,
+          "proxy_sign_conflict": true,
           "historical_percentile": null,
           "trend_7": null,
           "turnover_speed": null,
-          "last_close": 48040.16,
+          "last_close": 49964.85,
           "flat_range_dates": []
         }
       ]
     },
     "benchmarks": {
       "schema": "glt-asia-index-benchmarks-v1",
-      "started_at": "2026-12-30T06:13:59.697661+00:00",
-      "finished_at": "2026-12-30T06:13:59.858817+00:00",
+      "started_at": "2026-12-31T01:58:38.662996+00:00",
+      "finished_at": "2026-12-31T01:58:38.894342+00:00",
       "note": "Completed observed index closes only; latest cash calendar eligibility uses explicit year-end closures, otherwise weekdays; report cutoff must be checked. A missing session does not prove a holiday. Previous is prior observed source row, not necessarily adjacent verified session; check date before use. Values are price benchmarks, not cash flow.",
       "observations": [
         {
@@ -585,14 +1119,15 @@
           "session_time_note": "Regular local close/auction upper bound; early-close exact minute not verified. Only after 30-minute buffer.",
           "status": "reported",
           "source_scope": "Yahoo Finance cash index historical daily quote; secondary; not ETF or actual flow",
-          "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EHSI?period1=1796883239&period2=1798611239&interval=1d&includePrePost=false",
-          "retrieved_at": "2026-12-30T06:13:59.858512+00:00",
-          "sha256": "655f994d79506872eef8352a8cfc76a85e341b0c83ec0666692122c3d11b567e",
-          "expected_latest_weekday": "2026-12-29",
-          "expected_latest_session": "2026-12-29",
+          "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EHSI?period1=1796954318&period2=1798682318&interval=1d&includePrePost=false",
+          "retrieved_at": "2026-12-31T01:58:38.738286+00:00",
+          "sha256": "d7705683a90da46e02cf278550ccc0f04a89a78782b84ac52fe022d9b541d63f",
+          "expected_latest_weekday": "2026-12-30",
+          "expected_latest_session": "2026-12-30",
           "calendar_confirmed_closures": {},
           "calendar_note": "Cash-equity weekdays minus explicit verified exchange closures; no inferred holidays. Legacy expected_latest_weekday is the expected cash session.",
-          "calendar_screen": "date_matches_expected_weekday"
+          "calendar_screen": "older_than_expected_weekday_holiday_or_lag_unverified",
+          "route_errors": {}
         },
         {
           "market": "Mainland China",
@@ -609,14 +1144,15 @@
           "session_time_note": "Regular local close/auction upper bound; early-close exact minute not verified. Only after 30-minute buffer.",
           "status": "reported",
           "source_scope": "Yahoo Finance cash index historical daily quote; secondary; not ETF or actual flow",
-          "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/000001.SS?period1=1796883239&period2=1798611239&interval=1d&includePrePost=false",
-          "retrieved_at": "2026-12-30T06:13:59.819049+00:00",
-          "sha256": "6207158f13671d5dccf9c46be8853a1706d7294aed4833df30e48ec9c88073da",
-          "expected_latest_weekday": "2026-12-29",
-          "expected_latest_session": "2026-12-29",
+          "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/000001.SS?period1=1796954318&period2=1798682318&interval=1d&includePrePost=false",
+          "retrieved_at": "2026-12-31T01:58:38.737054+00:00",
+          "sha256": "1f19ffece99f6bf6a9b09c48e4990a641a4cd528fac7ea32c319849abafed34a",
+          "expected_latest_weekday": "2026-12-30",
+          "expected_latest_session": "2026-12-30",
           "calendar_confirmed_closures": {},
           "calendar_note": "Cash-equity weekdays minus explicit verified exchange closures; no inferred holidays. Legacy expected_latest_weekday is the expected cash session.",
-          "calendar_screen": "date_matches_expected_weekday"
+          "calendar_screen": "older_than_expected_weekday_holiday_or_lag_unverified",
+          "route_errors": {}
         },
         {
           "market": "South Korea",
@@ -633,14 +1169,15 @@
           "session_time_note": "Regular local close/auction upper bound; early-close exact minute not verified. Only after 30-minute buffer.",
           "status": "reported",
           "source_scope": "Yahoo Finance cash index historical daily quote; secondary; not ETF or actual flow",
-          "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11?period1=1796883239&period2=1798611239&interval=1d&includePrePost=false",
-          "retrieved_at": "2026-12-30T06:13:59.785209+00:00",
-          "sha256": "7e951baec717bad1e391f305aacded38b4069848b145acbc14b2a7d9e58f982b",
-          "expected_latest_weekday": "2026-12-29",
-          "expected_latest_session": "2026-12-29",
+          "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11?period1=1796954318&period2=1798682318&interval=1d&includePrePost=false",
+          "retrieved_at": "2026-12-31T01:58:38.729662+00:00",
+          "sha256": "11351c8e8390351c6248a084a72988c02b84dd0f8134fa4f6d4e618c69339c13",
+          "expected_latest_weekday": "2026-12-30",
+          "expected_latest_session": "2026-12-30",
           "calendar_confirmed_closures": {},
           "calendar_note": "Cash-equity weekdays minus explicit verified exchange closures; no inferred holidays. Legacy expected_latest_weekday is the expected cash session.",
-          "calendar_screen": "date_matches_expected_weekday"
+          "calendar_screen": "older_than_expected_weekday_holiday_or_lag_unverified",
+          "route_errors": {}
         },
         {
           "market": "Taiwan",
@@ -648,23 +1185,24 @@
           "index": "TAIEX",
           "currency": "TWD",
           "unit": "index points",
-          "observation_date": "2026-12-30",
-          "value": 39075.91015625,
-          "previous_observation_date": "2026-12-29",
-          "previous_value": 38774.44140625,
-          "change_pct": 0.7774934700965241,
-          "session_close_regular_bound": "2026-12-30T13:30:00+08:00",
+          "observation_date": "2026-12-29",
+          "value": 38774.44140625,
+          "previous_observation_date": "2026-12-28",
+          "previous_value": 37870.33984375,
+          "change_pct": 2.3873605735524217,
+          "session_close_regular_bound": "2026-12-29T13:30:00+08:00",
           "session_time_note": "Regular local close/auction upper bound; early-close exact minute not verified. Only after 30-minute buffer.",
           "status": "reported",
           "source_scope": "Yahoo Finance cash index historical daily quote; secondary; not ETF or actual flow",
-          "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETWII?period1=1796883239&period2=1798611239&interval=1d&includePrePost=false",
-          "retrieved_at": "2026-12-30T06:13:59.788772+00:00",
-          "sha256": "2c82f684e96e16f1760ec797a5554d30457b98297678d61505eb3667e923e9fd",
+          "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETWII?period1=1796954318&period2=1798682318&interval=1d&includePrePost=false",
+          "retrieved_at": "2026-12-31T01:58:38.728270+00:00",
+          "sha256": "2c31c8e29baf110041499ba619c8178d76dce5449bea54e72bc46699531ae6fa",
           "expected_latest_weekday": "2026-12-30",
           "expected_latest_session": "2026-12-30",
           "calendar_confirmed_closures": {},
           "calendar_note": "Cash-equity weekdays minus explicit verified exchange closures; no inferred holidays. Legacy expected_latest_weekday is the expected cash session.",
-          "calendar_screen": "date_matches_expected_weekday"
+          "calendar_screen": "older_than_expected_weekday_holiday_or_lag_unverified",
+          "route_errors": {}
         },
         {
           "market": "Japan",
@@ -681,14 +1219,15 @@
           "session_time_note": "Regular local close/auction upper bound; early-close exact minute not verified. Only after 30-minute buffer.",
           "status": "reported",
           "source_scope": "Yahoo Finance cash index historical daily quote; secondary; not ETF or actual flow",
-          "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EN225?period1=1796883239&period2=1798611239&interval=1d&includePrePost=false",
-          "retrieved_at": "2026-12-30T06:13:59.777369+00:00",
-          "sha256": "c59b5822cc2a0f6e55a33d4da269cc5efa4081c686d3be9dcd588ab6243f9d7f",
-          "expected_latest_weekday": "2026-12-29",
-          "expected_latest_session": "2026-12-29",
+          "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EN225?period1=1796954318&period2=1798682318&interval=1d&includePrePost=false",
+          "retrieved_at": "2026-12-31T01:58:38.732344+00:00",
+          "sha256": "e68877f2b712594deb0cdc74e351e6a427e47394852e83c98f7b096758fee74b",
+          "expected_latest_weekday": "2026-12-30",
+          "expected_latest_session": "2026-12-30",
           "calendar_confirmed_closures": {},
           "calendar_note": "Cash-equity weekdays minus explicit verified exchange closures; no inferred holidays. Legacy expected_latest_weekday is the expected cash session.",
-          "calendar_screen": "date_matches_expected_weekday"
+          "calendar_screen": "older_than_expected_weekday_holiday_or_lag_unverified",
+          "route_errors": {}
         }
       ]
     }
@@ -701,132 +1240,637 @@
       {
         "asset": "UUP",
         "window": "5 trading sessions",
-        "source_scope": "Nasdaq historical ETF OHLC and share volume",
-        "volume_basis": "unadjusted close × whole shares",
+        "source_scope": "ChartExchange historical ETF OHLC and share volume; entire provider window, split/overlap checked",
+        "volume_basis": "provider close (not dividend-adjusted series) × whole shares",
         "source_published_at": null,
-        "window_start": "2026-12-22",
-        "window_end": "2026-12-29",
-        "last_session_close": "2026-12-29T16:00:00-05:00",
+        "window_start": "2026-12-23",
+        "window_end": "2026-12-30",
+        "last_session_close": "2026-12-30T16:00:00-05:00",
         "required_bar_count": 5,
-        "source_url": "https://api.nasdaq.com/api/quote/UUP/historical?assetclass=etf&fromdate=2026-12-21&todate=2026-12-29&limit=64",
-        "retrieved_at": "2026-12-30T06:13:59.335247+00:00",
+        "source_url": "https://chartexchange.com/symbol/nyse-uup/historical",
+        "retrieved_at": "2026-12-31T01:58:38.358086+00:00",
         "status": "complete",
-        "buy_pressure_usd": 69463162.39493671,
-        "sell_pressure_usd": 25514487.618333332,
-        "net_pressure_usd": 43948674.77660338,
-        "turnover_notional_usd": 213379138.37,
-        "second_proxy_usd": 59997469.09,
+        "buy_pressure_usd": 91943335.318,
+        "sell_pressure_usd": 22676955.411333334,
+        "net_pressure_usd": 69266379.90666667,
+        "turnover_notional_usd": 207057362.76,
+        "second_proxy_usd": 146100103.88,
         "second_proxy_missing_reason": null,
         "proxy_sign_conflict": false,
         "historical_percentile": null,
         "trend_7": null,
         "turnover_speed": null,
-        "last_close": 29.92,
-        "flat_range_dates": []
+        "primary_failure": {
+          "source_url": "https://api.nasdaq.com/api/quote/UUP/historical?assetclass=etf&fromdate=2026-12-22&todate=2026-12-30&limit=64",
+          "reason": "missing or invalid required bars",
+          "missing_dates": [
+            "2026-12-30"
+          ]
+        },
+        "fallback_source_url": "https://query1.finance.yahoo.com/v8/finance/chart/UUP?period1=1797915600&period2=1798693200&interval=1d&includePrePost=false&events=div%2Csplits",
+        "fallback_failure": {
+          "status": "missing",
+          "reason": "missing or invalid required bars",
+          "missing_dates": [
+            "2026-12-30"
+          ]
+        },
+        "last_close": 29.97,
+        "flat_range_dates": [],
+        "html_fallback_attempts": [
+          {
+            "source": "ChartExchange",
+            "source_url": "https://chartexchange.com/symbol/nyse-uup/historical",
+            "retrieved_at": "2026-12-31T01:58:38.358086+00:00",
+            "sha256": "354d8922947e1124ccc792e1698695132c3206bac4128c63a4b50c099794496d",
+            "status": "complete",
+            "overlap_dates": [
+              "2026-12-22",
+              "2026-12-23",
+              "2026-12-24",
+              "2026-12-28",
+              "2026-12-29"
+            ],
+            "verification_method": "Nasdaq/Yahoo historical overlap"
+          }
+        ],
+        "fallback_verified_overlap_dates": [
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-28",
+          "2026-12-29"
+        ],
+        "fallback_verification_method": "Nasdaq/Yahoo historical overlap",
+        "fallback_page_sha256": "354d8922947e1124ccc792e1698695132c3206bac4128c63a4b50c099794496d",
+        "fallback_bars": [
+          {
+            "date": "2026-12-22",
+            "open": "29.69",
+            "high": "29.70",
+            "low": "29.64",
+            "close": "29.68",
+            "volume": "1557016"
+          },
+          {
+            "date": "2026-12-23",
+            "open": "29.78",
+            "high": "29.79",
+            "low": "29.73",
+            "close": "29.75",
+            "volume": "1142201"
+          },
+          {
+            "date": "2026-12-24",
+            "open": "29.68",
+            "high": "29.70",
+            "low": "29.65",
+            "close": "29.68",
+            "volume": "1026908"
+          },
+          {
+            "date": "2026-12-28",
+            "open": "29.79",
+            "high": "29.81",
+            "low": "29.76",
+            "close": "29.78",
+            "volume": "1905663"
+          },
+          {
+            "date": "2026-12-29",
+            "open": "29.78",
+            "high": "29.92",
+            "low": "29.77",
+            "close": "29.92",
+            "volume": "1536003"
+          },
+          {
+            "date": "2026-12-30",
+            "open": "29.91",
+            "high": "29.97",
+            "low": "29.91",
+            "close": "29.97",
+            "volume": "1331011"
+          }
+        ]
       },
       {
         "asset": "TLT",
         "window": "8 calendar days",
-        "source_scope": "Nasdaq historical ETF OHLC and share volume",
-        "volume_basis": "unadjusted close × whole shares",
+        "source_scope": "ChartExchange historical ETF OHLC and share volume; entire provider window, split/overlap checked",
+        "volume_basis": "provider close (not dividend-adjusted series) × whole shares",
         "source_published_at": null,
-        "window_start": "2026-12-22",
-        "window_end": "2026-12-29",
-        "last_session_close": "2026-12-29T16:00:00-05:00",
+        "window_start": "2026-12-23",
+        "window_end": "2026-12-30",
+        "last_session_close": "2026-12-30T16:00:00-05:00",
         "required_bar_count": 5,
-        "source_url": "https://api.nasdaq.com/api/quote/TLT/historical?assetclass=etf&fromdate=2026-12-21&todate=2026-12-29&limit=64",
-        "retrieved_at": "2026-12-30T06:13:59.282560+00:00",
+        "source_url": "https://chartexchange.com/symbol/nasdaq-tlt/historical",
+        "retrieved_at": "2026-12-31T01:58:38.578959+00:00",
         "status": "complete",
-        "buy_pressure_usd": 1516777217.0045886,
-        "sell_pressure_usd": 2069812425.5364056,
-        "net_pressure_usd": -553035208.5318168,
-        "turnover_notional_usd": 8467786771.6,
-        "second_proxy_usd": -2992311402.8,
+        "buy_pressure_usd": 1439140237.6130435,
+        "sell_pressure_usd": 2907775654.793077,
+        "net_pressure_usd": -1468635417.1800334,
+        "turnover_notional_usd": 8681518027.37,
+        "second_proxy_usd": -3206042419.56,
         "second_proxy_missing_reason": null,
         "proxy_sign_conflict": false,
         "historical_percentile": null,
         "trend_7": null,
         "turnover_speed": null,
-        "last_close": 79.45,
-        "flat_range_dates": []
+        "primary_failure": {
+          "source_url": "https://api.nasdaq.com/api/quote/TLT/historical?assetclass=etf&fromdate=2026-12-22&todate=2026-12-30&limit=64",
+          "reason": "missing or invalid required bars",
+          "missing_dates": [
+            "2026-12-30"
+          ]
+        },
+        "fallback_source_url": "https://query1.finance.yahoo.com/v8/finance/chart/TLT?period1=1797915600&period2=1798693200&interval=1d&includePrePost=false&events=div%2Csplits",
+        "fallback_failure": {
+          "status": "missing",
+          "reason": "missing or invalid required bars",
+          "missing_dates": [
+            "2026-12-30"
+          ]
+        },
+        "last_close": 79.17,
+        "flat_range_dates": [],
+        "html_fallback_attempts": [
+          {
+            "source": "ChartExchange",
+            "source_url": "https://chartexchange.com/symbol/nasdaq-tlt/historical",
+            "retrieved_at": "2026-12-31T01:58:38.578959+00:00",
+            "sha256": "b84ebfb5ca053cd322d4e19f22d68ec31d18ced535ff760adba79a1ccdfca2e4",
+            "status": "complete",
+            "overlap_dates": [
+              "2026-12-22",
+              "2026-12-23",
+              "2026-12-24",
+              "2026-12-28",
+              "2026-12-29"
+            ],
+            "verification_method": "Nasdaq/Yahoo historical overlap"
+          }
+        ],
+        "fallback_verified_overlap_dates": [
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-28",
+          "2026-12-29"
+        ],
+        "fallback_verification_method": "Nasdaq/Yahoo historical overlap",
+        "fallback_page_sha256": "b84ebfb5ca053cd322d4e19f22d68ec31d18ced535ff760adba79a1ccdfca2e4",
+        "fallback_bars": [
+          {
+            "date": "2026-12-22",
+            "open": "79.95",
+            "high": "80.10",
+            "low": "79.79",
+            "close": "79.88",
+            "volume": "22200549"
+          },
+          {
+            "date": "2026-12-23",
+            "open": "79.98",
+            "high": "80.06",
+            "low": "79.60",
+            "close": "79.89",
+            "volume": "23651260"
+          },
+          {
+            "date": "2026-12-24",
+            "open": "79.86",
+            "high": "79.86",
+            "low": "79.67",
+            "close": "79.67",
+            "volume": "15262664"
+          },
+          {
+            "date": "2026-12-28",
+            "open": "79.74",
+            "high": "79.88",
+            "low": "79.49",
+            "close": "79.67",
+            "volume": "21293803"
+          },
+          {
+            "date": "2026-12-29",
+            "open": "79.38",
+            "high": "79.51",
+            "low": "79.27",
+            "close": "79.45",
+            "volume": "23819444"
+          },
+          {
+            "date": "2026-12-30",
+            "open": "79.17",
+            "high": "79.42",
+            "low": "79.14",
+            "close": "79.17",
+            "volume": "25099284"
+          }
+        ]
       },
       {
         "asset": "SPY",
         "window": "5 trading sessions",
-        "source_scope": "Nasdaq historical ETF OHLC and share volume",
-        "volume_basis": "unadjusted close × whole shares",
+        "source_scope": "ChartExchange historical ETF OHLC and share volume; entire provider window, split/overlap checked",
+        "volume_basis": "provider close (not dividend-adjusted series) × whole shares",
         "source_published_at": null,
-        "window_start": "2026-12-22",
-        "window_end": "2026-12-29",
-        "last_session_close": "2026-12-29T16:00:00-05:00",
+        "window_start": "2026-12-23",
+        "window_end": "2026-12-30",
+        "last_session_close": "2026-12-30T16:00:00-05:00",
         "required_bar_count": 5,
-        "source_url": "https://api.nasdaq.com/api/quote/SPY/historical?assetclass=etf&fromdate=2026-12-21&todate=2026-12-29&limit=64",
-        "retrieved_at": "2026-12-30T06:13:59.259073+00:00",
+        "source_url": "https://chartexchange.com/symbol/nyse-spy/historical",
+        "retrieved_at": "2026-12-31T01:58:38.235565+00:00",
         "status": "complete",
-        "buy_pressure_usd": 88349299476.47916,
-        "sell_pressure_usd": 3979167354.9436893,
-        "net_pressure_usd": 84370132121.53548,
-        "turnover_notional_usd": 129232963143.2,
-        "second_proxy_usd": -37620635813.2,
+        "buy_pressure_usd": 62215601288.87538,
+        "sell_pressure_usd": 21259696366.742146,
+        "net_pressure_usd": 40955904922.13324,
+        "turnover_notional_usd": 134550990957.17,
+        "second_proxy_usd": -42938656271.19,
         "second_proxy_missing_reason": null,
         "proxy_sign_conflict": true,
         "historical_percentile": null,
         "trend_7": null,
         "turnover_speed": null,
-        "last_close": 736.27,
-        "flat_range_dates": []
+        "primary_failure": {
+          "source_url": "https://api.nasdaq.com/api/quote/SPY/historical?assetclass=etf&fromdate=2026-12-22&todate=2026-12-30&limit=64",
+          "reason": "missing or invalid required bars",
+          "missing_dates": [
+            "2026-12-30"
+          ]
+        },
+        "fallback_source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?period1=1797915600&period2=1798693200&interval=1d&includePrePost=false&events=div%2Csplits",
+        "fallback_failure": {
+          "status": "missing",
+          "reason": "missing or invalid required bars",
+          "missing_dates": [
+            "2026-12-30"
+          ]
+        },
+        "last_close": 729.58,
+        "flat_range_dates": [],
+        "html_fallback_attempts": [
+          {
+            "source": "ChartExchange",
+            "source_url": "https://chartexchange.com/symbol/nyse-spy/historical",
+            "retrieved_at": "2026-12-31T01:58:38.235565+00:00",
+            "sha256": "cdd70f039b551eeb935f34772a36b817480f72aa375e9846c7e503697dd7301d",
+            "status": "complete",
+            "overlap_dates": [
+              "2026-12-22",
+              "2026-12-23",
+              "2026-12-24",
+              "2026-12-28",
+              "2026-12-29"
+            ],
+            "verification_method": "Nasdaq/Yahoo historical overlap"
+          }
+        ],
+        "fallback_verified_overlap_dates": [
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-28",
+          "2026-12-29"
+        ],
+        "fallback_verification_method": "Nasdaq/Yahoo historical overlap",
+        "fallback_page_sha256": "cdd70f039b551eeb935f34772a36b817480f72aa375e9846c7e503697dd7301d",
+        "fallback_bars": [
+          {
+            "date": "2026-12-22",
+            "open": "728.90",
+            "high": "729.06",
+            "low": "724.55",
+            "close": "728.70",
+            "volume": "42676568"
+          },
+          {
+            "date": "2026-12-23",
+            "open": "728.51",
+            "high": "734.82",
+            "low": "726.94",
+            "close": "734.44",
+            "volume": "34150574"
+          },
+          {
+            "date": "2026-12-24",
+            "open": "736.62",
+            "high": "740.47",
+            "low": "736.27",
+            "close": "740.23",
+            "volume": "27997541"
+          },
+          {
+            "date": "2026-12-28",
+            "open": "736.55",
+            "high": "739.12",
+            "low": "734.78",
+            "close": "738.58",
+            "volume": "38207522"
+          },
+          {
+            "date": "2026-12-29",
+            "open": "737.67",
+            "high": "738.67",
+            "low": "734.55",
+            "close": "736.27",
+            "volume": "32744876"
+          },
+          {
+            "date": "2026-12-30",
+            "open": "736.38",
+            "high": "736.96",
+            "low": "726.95",
+            "close": "729.58",
+            "volume": "49914255"
+          }
+        ]
       },
       {
         "asset": "GLD",
         "window": "10 trading sessions",
-        "source_scope": "Nasdaq historical ETF OHLC and share volume",
-        "volume_basis": "unadjusted close × whole shares",
+        "source_scope": "ChartExchange historical ETF OHLC and share volume; entire provider window, split/overlap checked",
+        "volume_basis": "provider close (not dividend-adjusted series) × whole shares",
         "source_published_at": null,
-        "window_start": "2026-12-15",
-        "window_end": "2026-12-29",
-        "last_session_close": "2026-12-29T16:00:00-05:00",
+        "window_start": "2026-12-16",
+        "window_end": "2026-12-30",
+        "last_session_close": "2026-12-30T16:00:00-05:00",
         "required_bar_count": 10,
-        "source_url": "https://api.nasdaq.com/api/quote/GLD/historical?assetclass=etf&fromdate=2026-12-14&todate=2026-12-29&limit=64",
-        "retrieved_at": "2026-12-30T06:13:59.278388+00:00",
+        "source_url": "https://chartexchange.com/symbol/nyse-gld/historical",
+        "retrieved_at": "2026-12-31T01:58:38.153748+00:00",
         "status": "complete",
-        "buy_pressure_usd": 6347070183.824945,
-        "sell_pressure_usd": 4435717890.015279,
-        "net_pressure_usd": 1911352293.8096666,
-        "turnover_notional_usd": 22443035641.54,
-        "second_proxy_usd": -7239390829.7,
+        "buy_pressure_usd": 6322979126.085535,
+        "sell_pressure_usd": 5806467075.969635,
+        "net_pressure_usd": 516512050.1159,
+        "turnover_notional_usd": 22171702596.72,
+        "second_proxy_usd": -11471704198.26,
         "second_proxy_missing_reason": null,
         "proxy_sign_conflict": true,
         "historical_percentile": null,
         "trend_7": null,
         "turnover_speed": null,
-        "last_close": 324.24,
-        "flat_range_dates": []
+        "primary_failure": {
+          "source_url": "https://api.nasdaq.com/api/quote/GLD/historical?assetclass=etf&fromdate=2026-12-15&todate=2026-12-30&limit=64",
+          "reason": "missing or invalid required bars",
+          "missing_dates": [
+            "2026-12-30"
+          ]
+        },
+        "fallback_source_url": "https://query1.finance.yahoo.com/v8/finance/chart/GLD?period1=1797310800&period2=1798693200&interval=1d&includePrePost=false&events=div%2Csplits",
+        "fallback_failure": {
+          "status": "missing",
+          "reason": "missing or invalid required bars",
+          "missing_dates": [
+            "2026-12-30"
+          ]
+        },
+        "last_close": 322.21,
+        "flat_range_dates": [],
+        "html_fallback_attempts": [
+          {
+            "source": "ChartExchange",
+            "source_url": "https://chartexchange.com/symbol/nyse-gld/historical",
+            "retrieved_at": "2026-12-31T01:58:38.153748+00:00",
+            "sha256": "0a84e58cb07bff881be84d32e6902a83ec0580da66d993db90d621b0a31b97a6",
+            "status": "complete",
+            "overlap_dates": [
+              "2026-12-15",
+              "2026-12-16",
+              "2026-12-17",
+              "2026-12-18",
+              "2026-12-21",
+              "2026-12-22",
+              "2026-12-23",
+              "2026-12-24",
+              "2026-12-28",
+              "2026-12-29"
+            ],
+            "verification_method": "Nasdaq/Yahoo historical overlap"
+          }
+        ],
+        "fallback_verified_overlap_dates": [
+          "2026-12-15",
+          "2026-12-16",
+          "2026-12-17",
+          "2026-12-18",
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-28",
+          "2026-12-29"
+        ],
+        "fallback_verification_method": "Nasdaq/Yahoo historical overlap",
+        "fallback_page_sha256": "0a84e58cb07bff881be84d32e6902a83ec0580da66d993db90d621b0a31b97a6",
+        "fallback_bars": [
+          {
+            "date": "2026-12-15",
+            "open": "337.44",
+            "high": "341.32",
+            "low": "336.89",
+            "close": "339.13",
+            "volume": "6640001"
+          },
+          {
+            "date": "2026-12-16",
+            "open": "333.76",
+            "high": "335.24",
+            "low": "330.94",
+            "close": "335.09",
+            "volume": "8245622"
+          },
+          {
+            "date": "2026-12-17",
+            "open": "335.74",
+            "high": "340.54",
+            "low": "335.23",
+            "close": "339.19",
+            "volume": "7766519"
+          },
+          {
+            "date": "2026-12-18",
+            "open": "333.30",
+            "high": "335.53",
+            "low": "332.18",
+            "close": "333.99",
+            "volume": "9779081"
+          },
+          {
+            "date": "2026-12-21",
+            "open": "332.04",
+            "high": "332.97",
+            "low": "330.80",
+            "close": "331.29",
+            "volume": "7302228"
+          },
+          {
+            "date": "2026-12-22",
+            "open": "329.20",
+            "high": "331.67",
+            "low": "328.35",
+            "close": "329.68",
+            "volume": "6386198"
+          },
+          {
+            "date": "2026-12-23",
+            "open": "327.51",
+            "high": "331.57",
+            "low": "326.61",
+            "close": "331.31",
+            "volume": "5253862"
+          },
+          {
+            "date": "2026-12-24",
+            "open": "333.00",
+            "high": "334.11",
+            "low": "332.05",
+            "close": "332.44",
+            "volume": "2932910"
+          },
+          {
+            "date": "2026-12-28",
+            "open": "328.98",
+            "high": "329.51",
+            "low": "328.05",
+            "close": "329.02",
+            "volume": "5883991"
+          },
+          {
+            "date": "2026-12-29",
+            "open": "328.80",
+            "high": "328.90",
+            "low": "323.92",
+            "close": "324.24",
+            "volume": "7351437"
+          },
+          {
+            "date": "2026-12-30",
+            "open": "324.30",
+            "high": "325.71",
+            "low": "321.61",
+            "close": "322.21",
+            "volume": "6047066"
+          }
+        ]
       },
       {
         "asset": "USO",
         "window": "5 trading sessions",
-        "source_scope": "Nasdaq historical ETF OHLC and share volume",
-        "volume_basis": "unadjusted close × whole shares",
+        "source_scope": "ChartExchange historical ETF OHLC and share volume; entire provider window, split/overlap checked",
+        "volume_basis": "provider close (not dividend-adjusted series) × whole shares",
         "source_published_at": null,
-        "window_start": "2026-12-22",
-        "window_end": "2026-12-29",
-        "last_session_close": "2026-12-29T16:00:00-05:00",
+        "window_start": "2026-12-23",
+        "window_end": "2026-12-30",
+        "last_session_close": "2026-12-30T16:00:00-05:00",
         "required_bar_count": 5,
-        "source_url": "https://api.nasdaq.com/api/quote/USO/historical?assetclass=etf&fromdate=2026-12-21&todate=2026-12-29&limit=64",
-        "retrieved_at": "2026-12-30T06:13:59.295247+00:00",
+        "source_url": "https://chartexchange.com/symbol/nyse-uso/historical",
+        "retrieved_at": "2026-12-31T01:58:38.278708+00:00",
         "status": "complete",
-        "buy_pressure_usd": 335043600.54982036,
-        "sell_pressure_usd": 346518499.3224314,
-        "net_pressure_usd": -11474898.772611035,
-        "turnover_notional_usd": 1440375303.99,
-        "second_proxy_usd": -780155941.53,
+        "buy_pressure_usd": 470790920.68086076,
+        "sell_pressure_usd": 346518692.0464706,
+        "net_pressure_usd": 124272228.63439018,
+        "turnover_notional_usd": 1483964632.13,
+        "second_proxy_usd": -1483964632.13,
         "second_proxy_missing_reason": null,
-        "proxy_sign_conflict": false,
+        "proxy_sign_conflict": true,
         "historical_percentile": null,
         "trend_7": null,
         "turnover_speed": null,
-        "last_close": 133.13,
-        "flat_range_dates": []
+        "primary_failure": {
+          "source_url": "https://api.nasdaq.com/api/quote/USO/historical?assetclass=etf&fromdate=2026-12-22&todate=2026-12-30&limit=64",
+          "reason": "missing or invalid required bars",
+          "missing_dates": [
+            "2026-12-30"
+          ]
+        },
+        "fallback_source_url": "https://query1.finance.yahoo.com/v8/finance/chart/USO?period1=1797915600&period2=1798693200&interval=1d&includePrePost=false&events=div%2Csplits",
+        "fallback_failure": {
+          "status": "missing",
+          "reason": "missing or invalid required bars",
+          "missing_dates": [
+            "2026-12-30"
+          ]
+        },
+        "last_close": 130.33,
+        "flat_range_dates": [],
+        "html_fallback_attempts": [
+          {
+            "source": "ChartExchange",
+            "source_url": "https://chartexchange.com/symbol/nyse-uso/historical",
+            "retrieved_at": "2026-12-31T01:58:38.278708+00:00",
+            "sha256": "ba6c01a425f1c2be0afa35d8e46f7d521a61aa82413a4da59488887059dfd1d3",
+            "status": "complete",
+            "overlap_dates": [
+              "2026-12-22",
+              "2026-12-23",
+              "2026-12-24",
+              "2026-12-28",
+              "2026-12-29"
+            ],
+            "verification_method": "Nasdaq/Yahoo historical overlap"
+          }
+        ],
+        "fallback_verified_overlap_dates": [
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-28",
+          "2026-12-29"
+        ],
+        "fallback_verification_method": "Nasdaq/Yahoo historical overlap",
+        "fallback_page_sha256": "ba6c01a425f1c2be0afa35d8e46f7d521a61aa82413a4da59488887059dfd1d3",
+        "fallback_bars": [
+          {
+            "date": "2026-12-22",
+            "open": "142.13",
+            "high": "143.04",
+            "low": "141.43",
+            "close": "142.59",
+            "volume": "2315097"
+          },
+          {
+            "date": "2026-12-23",
+            "open": "137.45",
+            "high": "138.03",
+            "low": "136.19",
+            "close": "137.47",
+            "volume": "2810153"
+          },
+          {
+            "date": "2026-12-24",
+            "open": "135.79",
+            "high": "137.22",
+            "low": "135.69",
+            "close": "136.02",
+            "volume": "1424901"
+          },
+          {
+            "date": "2026-12-28",
+            "open": "136.53",
+            "high": "136.53",
+            "low": "134.11",
+            "close": "135.50",
+            "volume": "1900176"
+          },
+          {
+            "date": "2026-12-29",
+            "open": "135.18",
+            "high": "135.79",
+            "low": "132.94",
+            "close": "133.13",
+            "volume": "2048115"
+          },
+          {
+            "date": "2026-12-30",
+            "open": "130.54",
+            "high": "130.55",
+            "low": "128.77",
+            "close": "130.33",
+            "volume": "2867325"
+          }
+        ]
       },
       {
         "asset": "BTC",
@@ -834,24 +1878,24 @@
         "source_scope": "Binance.US BTC/USD spot only",
         "volume_basis": "source USD notional",
         "source_published_at": null,
-        "window_start": "2026-12-27",
-        "window_end": "2026-12-29",
-        "last_session_close": "2026-12-30T00:00:00+00:00",
+        "window_start": "2026-12-28",
+        "window_end": "2026-12-30",
+        "last_session_close": "2026-12-31T00:00:00+00:00",
         "required_bar_count": 3,
-        "source_url": "https://api.binance.us/api/v3/klines?symbol=BTCUSD&interval=1d&startTime=1798243200000&endTime=1798588799999&limit=10",
-        "retrieved_at": "2026-12-30T06:13:59.638248+00:00",
+        "source_url": "https://api.binance.us/api/v3/klines?symbol=BTCUSD&interval=1d&startTime=1798329600000&endTime=1798675199999&limit=10",
+        "retrieved_at": "2026-12-31T01:58:38.324389+00:00",
         "status": "complete",
-        "buy_pressure_usd": 4303922.133984585,
-        "sell_pressure_usd": 6334762.478576261,
-        "net_pressure_usd": -2030840.3445916749,
-        "turnover_notional_usd": 19864755.2532519,
-        "second_proxy_usd": -19864755.2532519,
+        "buy_pressure_usd": 10318814.100804796,
+        "sell_pressure_usd": 3445235.207499493,
+        "net_pressure_usd": 6873578.893305303,
+        "turnover_notional_usd": 21266643.3236562,
+        "second_proxy_usd": -7600849.865097,
         "second_proxy_missing_reason": null,
-        "proxy_sign_conflict": false,
+        "proxy_sign_conflict": true,
         "historical_percentile": null,
         "trend_7": null,
         "turnover_speed": null,
-        "last_close": 48040.16,
+        "last_close": 49964.85,
         "flat_range_dates": []
       }
     ]
@@ -1293,13 +2337,42 @@
         "market": null,
         "window": "1 disclosed session",
         "window_role": "native",
+        "start": "2026-12-30",
+        "end": "2026-12-30",
+        "natural_days": 1,
+        "scope": "US spot bitcoin ETFs covered by Farside",
+        "unit": "USD millions",
+        "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
+        "source_vintage": "8d21881a2d03fde847abf91cc1508f201a0ef799a6f50d51412f02f5b2b1c00c",
+        "coverage": {
+          "reported_funds": 9,
+          "expected_funds": 12
+        },
+        "status": "partial",
+        "net_flow": null,
+        "partial_subtotal": 61.9,
+        "net_per_natural_day": null,
+        "gross_in": null,
+        "gross_out": null,
+        "gross_definition": null,
+        "comparison_status": "not_comparable",
+        "prior_window": null,
+        "prior_equivalent": null,
+        "speed_change_per_natural_day": null,
+        "speed_direction": null
+      },
+      {
+        "indicator": "btc_flow",
+        "market": null,
+        "window": "last complete disclosed session",
+        "window_role": "historical_complete",
         "start": "2026-12-29",
         "end": "2026-12-29",
         "natural_days": 1,
         "scope": "US spot bitcoin ETFs covered by Farside",
         "unit": "USD millions",
         "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-        "source_vintage": "288b015c99687b7afc064124fbf9bd427a0adf535b59179d280b6e06c9762ae1",
+        "source_vintage": "8d21881a2d03fde847abf91cc1508f201a0ef799a6f50d51412f02f5b2b1c00c",
         "coverage": {
           "reported_funds": 12,
           "expected_funds": 12
@@ -1322,113 +2395,85 @@
         "market": null,
         "window": "1 completed trading sessions",
         "window_role": "latest_expected",
-        "start": "2026-12-29",
-        "end": "2026-12-29",
+        "start": "2026-12-30",
+        "end": "2026-12-30",
         "natural_days": 1,
         "scope": "US spot bitcoin ETFs covered by Farside",
         "unit": "USD millions",
         "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-        "source_vintage": "288b015c99687b7afc064124fbf9bd427a0adf535b59179d280b6e06c9762ae1",
+        "source_vintage": "8d21881a2d03fde847abf91cc1508f201a0ef799a6f50d51412f02f5b2b1c00c",
         "coverage": {
-          "reported_funds": 12,
           "expected_funds": 12,
-          "reported_funds_per_session_min": 12,
-          "reported_funds_per_session_max": 12
+          "reported_funds_per_session_min": 9,
+          "reported_funds_per_session_max": 9
         },
-        "status": "complete",
-        "net_flow": -12.7,
+        "status": "missing",
+        "net_flow": null,
         "partial_subtotal": null,
-        "net_per_natural_day": -12.7,
+        "net_per_natural_day": null,
         "gross_in": null,
         "gross_out": null,
         "gross_definition": null,
-        "comparison_status": "comparable",
-        "prior_window": {
-          "indicator": "btc_flow",
-          "market": null,
-          "window": "1 prior completed trading sessions",
-          "window_role": "native",
-          "start": "2026-12-28",
-          "end": "2026-12-28",
-          "natural_days": 1,
-          "scope": "US spot bitcoin ETFs covered by Farside",
-          "unit": "USD millions",
-          "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-          "source_vintage": "288b015c99687b7afc064124fbf9bd427a0adf535b59179d280b6e06c9762ae1",
-          "coverage": {
-            "reported_funds": 12,
-            "expected_funds": 12,
-            "reported_funds_per_session_min": 12,
-            "reported_funds_per_session_max": 12
-          },
-          "status": "complete",
-          "net_flow": 147.8,
-          "partial_subtotal": null,
-          "net_per_natural_day": 147.8,
-          "gross_in": null,
-          "gross_out": null,
-          "gross_definition": null,
-          "comparison_status": "not_comparable",
-          "prior_window": null,
-          "prior_equivalent": null,
-          "speed_change_per_natural_day": null,
-          "speed_direction": null,
-          "period_count": 1,
-          "reported_periods": 1,
-          "missing_dates": []
-        },
-        "prior_equivalent": {
-          "indicator": "btc_flow",
-          "market": null,
-          "window": "1 prior completed trading sessions",
-          "window_role": "native",
-          "start": "2026-12-28",
-          "end": "2026-12-28",
-          "natural_days": 1,
-          "scope": "US spot bitcoin ETFs covered by Farside",
-          "unit": "USD millions",
-          "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-          "source_vintage": "288b015c99687b7afc064124fbf9bd427a0adf535b59179d280b6e06c9762ae1",
-          "coverage": {
-            "reported_funds": 12,
-            "expected_funds": 12,
-            "reported_funds_per_session_min": 12,
-            "reported_funds_per_session_max": 12
-          },
-          "status": "complete",
-          "net_flow": 147.8,
-          "partial_subtotal": null,
-          "net_per_natural_day": 147.8,
-          "gross_in": null,
-          "gross_out": null,
-          "gross_definition": null,
-          "comparison_status": "not_comparable",
-          "prior_window": null,
-          "prior_equivalent": null,
-          "speed_change_per_natural_day": null,
-          "speed_direction": null,
-          "period_count": 1,
-          "reported_periods": 1,
-          "missing_dates": []
-        },
-        "speed_change_per_natural_day": -160.5,
-        "speed_direction": "reversal",
+        "comparison_status": "not_comparable",
+        "prior_window": null,
+        "prior_equivalent": null,
+        "speed_change_per_natural_day": null,
+        "speed_direction": null,
         "period_count": 1,
-        "reported_periods": 1,
-        "missing_dates": []
+        "reported_periods": 0,
+        "missing_dates": [
+          "2026-12-30"
+        ],
+        "reason": "Missing, partial, unlike-scope or unverified vintage/fund coverage in expected sessions"
       },
       {
         "indicator": "btc_flow",
         "market": null,
         "window": "5 completed trading sessions",
         "window_role": "latest_expected",
+        "start": "2026-12-23",
+        "end": "2026-12-30",
+        "natural_days": 8,
+        "scope": "US spot bitcoin ETFs covered by Farside",
+        "unit": "USD millions",
+        "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
+        "source_vintage": "8d21881a2d03fde847abf91cc1508f201a0ef799a6f50d51412f02f5b2b1c00c",
+        "coverage": {
+          "expected_funds": 12,
+          "reported_funds_per_session_min": 9,
+          "reported_funds_per_session_max": 12
+        },
+        "status": "missing",
+        "net_flow": null,
+        "partial_subtotal": null,
+        "net_per_natural_day": null,
+        "gross_in": null,
+        "gross_out": null,
+        "gross_definition": null,
+        "comparison_status": "not_comparable",
+        "prior_window": null,
+        "prior_equivalent": null,
+        "speed_change_per_natural_day": null,
+        "speed_direction": null,
+        "period_count": 5,
+        "reported_periods": 4,
+        "missing_dates": [
+          "2026-12-30"
+        ],
+        "reason": "Missing, partial, unlike-scope or unverified vintage/fund coverage in expected sessions"
+      },
+      {
+        "indicator": "btc_flow",
+        "market": null,
+        "window": "5 historical complete trading sessions",
+        "window_role": "historical_complete",
         "start": "2026-12-22",
         "end": "2026-12-29",
         "natural_days": 8,
         "scope": "US spot bitcoin ETFs covered by Farside",
         "unit": "USD millions",
         "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-        "source_vintage": "288b015c99687b7afc064124fbf9bd427a0adf535b59179d280b6e06c9762ae1",
+        "source_vintage": "8d21881a2d03fde847abf91cc1508f201a0ef799a6f50d51412f02f5b2b1c00c",
         "coverage": {
           "reported_funds": 12,
           "expected_funds": 12,
@@ -1454,7 +2499,7 @@
           "scope": "US spot bitcoin ETFs covered by Farside",
           "unit": "USD millions",
           "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-          "source_vintage": "288b015c99687b7afc064124fbf9bd427a0adf535b59179d280b6e06c9762ae1",
+          "source_vintage": "8d21881a2d03fde847abf91cc1508f201a0ef799a6f50d51412f02f5b2b1c00c",
           "coverage": {
             "reported_funds": 12,
             "expected_funds": 12,
@@ -1489,13 +2534,49 @@
         "market": null,
         "window": "20 completed trading sessions",
         "window_role": "latest_expected",
+        "start": "2026-12-02",
+        "end": "2026-12-30",
+        "natural_days": 29,
+        "scope": "US spot bitcoin ETFs covered by Farside",
+        "unit": "USD millions",
+        "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
+        "source_vintage": "8d21881a2d03fde847abf91cc1508f201a0ef799a6f50d51412f02f5b2b1c00c",
+        "coverage": {
+          "expected_funds": 12,
+          "reported_funds_per_session_min": 9,
+          "reported_funds_per_session_max": 12
+        },
+        "status": "missing",
+        "net_flow": null,
+        "partial_subtotal": null,
+        "net_per_natural_day": null,
+        "gross_in": null,
+        "gross_out": null,
+        "gross_definition": null,
+        "comparison_status": "not_comparable",
+        "prior_window": null,
+        "prior_equivalent": null,
+        "speed_change_per_natural_day": null,
+        "speed_direction": null,
+        "period_count": 20,
+        "reported_periods": 19,
+        "missing_dates": [
+          "2026-12-30"
+        ],
+        "reason": "Missing, partial, unlike-scope or unverified vintage/fund coverage in expected sessions"
+      },
+      {
+        "indicator": "btc_flow",
+        "market": null,
+        "window": "20 historical complete trading sessions",
+        "window_role": "historical_complete",
         "start": "2026-12-01",
         "end": "2026-12-29",
         "natural_days": 29,
         "scope": "US spot bitcoin ETFs covered by Farside",
         "unit": "USD millions",
         "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-        "source_vintage": "288b015c99687b7afc064124fbf9bd427a0adf535b59179d280b6e06c9762ae1",
+        "source_vintage": "8d21881a2d03fde847abf91cc1508f201a0ef799a6f50d51412f02f5b2b1c00c",
         "coverage": {
           "reported_funds": 12,
           "expected_funds": 12,
@@ -1521,7 +2602,7 @@
           "scope": "US spot bitcoin ETFs covered by Farside",
           "unit": "USD millions",
           "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-          "source_vintage": "288b015c99687b7afc064124fbf9bd427a0adf535b59179d280b6e06c9762ae1",
+          "source_vintage": "8d21881a2d03fde847abf91cc1508f201a0ef799a6f50d51412f02f5b2b1c00c",
           "coverage": {
             "reported_funds": 12,
             "expected_funds": 12,
@@ -1555,7 +2636,7 @@
           "scope": "US spot bitcoin ETFs covered by Farside",
           "unit": "USD millions",
           "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-          "source_vintage": "288b015c99687b7afc064124fbf9bd427a0adf535b59179d280b6e06c9762ae1",
+          "source_vintage": "8d21881a2d03fde847abf91cc1508f201a0ef799a6f50d51412f02f5b2b1c00c",
           "coverage": {
             "reported_funds": 12,
             "expected_funds": 12,
@@ -1741,20 +2822,20 @@
         "market": "Taiwan",
         "window": "1 TWSE trading day",
         "window_role": "native",
-        "start": "2026-12-29",
-        "end": "2026-12-29",
+        "start": "2026-12-30",
+        "end": "2026-12-30",
         "natural_days": 1,
         "scope": "外資及陸資(不含外資自營商)",
         "unit": "TWD",
-        "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261229&type=day&response=json",
-        "source_vintage": "51c996358782bd9a5fc50082b10bb28a24906bf01c4cec2e9ffe9a957b8db1bc",
+        "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261230&type=day&response=json",
+        "source_vintage": "6a4e26b744a8ab3170ec13b1bcfb207912cb0b24753f4833c6b76e91cd047c2e",
         "coverage": {},
         "status": "complete",
-        "net_flow": 22444260643.0,
+        "net_flow": -16440980663.0,
         "partial_subtotal": null,
-        "net_per_natural_day": 22444260643.0,
-        "gross_in": 209715692940.0,
-        "gross_out": 187271432297.0,
+        "net_per_natural_day": -16440980663.0,
+        "gross_in": 170642924336.0,
+        "gross_out": 187083904999.0,
         "gross_definition": "reported securities purchase and sale amounts",
         "comparison_status": "not_comparable",
         "prior_window": null,
@@ -1892,7 +2973,7 @@
             "start": "2026-12-14",
             "end": "2026-12-18",
             "sha256": "68dc49e6bb3f1f3185a67e7b1848f92bbae2f0fe8a0b054d9a323a2f820aee6f",
-            "retrieved_at": "2026-12-30T06:13:50.184646+00:00",
+            "retrieved_at": "2026-12-31T01:58:30.051797+00:00",
             "source_url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/q9bvm90000002zve-att/stock_1_w_20261214_20261218.xlsx"
           }
         ]
@@ -1902,20 +2983,20 @@
         "market": "Hong Kong",
         "window": "1 dated trading sessions (gaps not filled)",
         "window_role": "latest_expected",
-        "start": "2026-12-29",
-        "end": "2026-12-29",
+        "start": "2026-12-30",
+        "end": "2026-12-30",
         "natural_days": 1,
         "scope": "HKEX Shanghai and Shenzhen Southbound Stock Connect only",
         "unit": "HKD millions",
-        "source_url": "https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261229e.js",
+        "source_url": "https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261230e.js",
         "source_vintage": "HKEX_SSE_SZSE_SOUTHBOUND_V1",
         "coverage": {},
         "status": "complete",
-        "net_flow": -2420.73,
+        "net_flow": 1832.07,
         "partial_subtotal": null,
-        "net_per_natural_day": -2420.73,
-        "gross_in": 30345.96,
-        "gross_out": 32766.69,
+        "net_per_natural_day": 1832.07,
+        "gross_in": 37956.55,
+        "gross_out": 36124.48,
         "gross_definition": "reported securities purchase and sale amounts",
         "comparison_status": "comparable",
         "prior_window": {
@@ -1923,20 +3004,20 @@
           "market": "Hong Kong",
           "window": "1 dated trading sessions (gaps not filled)",
           "window_role": "latest_observed",
-          "start": "2026-12-28",
-          "end": "2026-12-28",
+          "start": "2026-12-29",
+          "end": "2026-12-29",
           "natural_days": 1,
           "scope": "HKEX Shanghai and Shenzhen Southbound Stock Connect only",
           "unit": "HKD millions",
-          "source_url": "https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261229e.js",
+          "source_url": "https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261230e.js",
           "source_vintage": "HKEX_SSE_SZSE_SOUTHBOUND_V1",
           "coverage": {},
           "status": "complete",
-          "net_flow": -402.79,
+          "net_flow": -2420.73,
           "partial_subtotal": null,
-          "net_per_natural_day": -402.79,
-          "gross_in": 41891.13,
-          "gross_out": 42293.92,
+          "net_per_natural_day": -2420.73,
+          "gross_in": 30345.96,
+          "gross_out": 32766.69,
           "gross_definition": "reported securities purchase and sale amounts",
           "comparison_status": "not_comparable",
           "prior_window": null,
@@ -1949,13 +3030,13 @@
           "calendar_source": "https://www.hkex.com.hk/eng/csm/stockconnect/securities_trading_calendar.htm",
           "calendar_note": "Known exchange closures excluded; unverified missing weekdays remain missing",
           "excluded_confirmed_closures": [],
-          "expected_latest_session": "2026-12-29",
+          "expected_latest_session": "2026-12-30",
           "evidence": [
             {
-              "date": "2026-12-28",
-              "sha256": "78a509d37c1b26c9fcf36cbf252524cb6fac38379866d9b9c47f3e2d0937f019",
-              "retrieved_at": "2026-12-29T07:00:15.196322+00:00",
-              "source_url": "https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261228e.js"
+              "date": "2026-12-29",
+              "sha256": "9c8d74ee3ab852ec1d5c81d2e59b6884b21fc0497586663f3b563a491f73e27c",
+              "retrieved_at": "2026-12-30T06:13:52.427753+00:00",
+              "source_url": "https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261229e.js"
             }
           ]
         },
@@ -1964,20 +3045,20 @@
           "market": "Hong Kong",
           "window": "1 dated trading sessions (gaps not filled)",
           "window_role": "latest_observed",
-          "start": "2026-12-28",
-          "end": "2026-12-28",
+          "start": "2026-12-29",
+          "end": "2026-12-29",
           "natural_days": 1,
           "scope": "HKEX Shanghai and Shenzhen Southbound Stock Connect only",
           "unit": "HKD millions",
-          "source_url": "https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261229e.js",
+          "source_url": "https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261230e.js",
           "source_vintage": "HKEX_SSE_SZSE_SOUTHBOUND_V1",
           "coverage": {},
           "status": "complete",
-          "net_flow": -402.79,
+          "net_flow": -2420.73,
           "partial_subtotal": null,
-          "net_per_natural_day": -402.79,
-          "gross_in": 41891.13,
-          "gross_out": 42293.92,
+          "net_per_natural_day": -2420.73,
+          "gross_in": 30345.96,
+          "gross_out": 32766.69,
           "gross_definition": "reported securities purchase and sale amounts",
           "comparison_status": "not_comparable",
           "prior_window": null,
@@ -1990,31 +3071,31 @@
           "calendar_source": "https://www.hkex.com.hk/eng/csm/stockconnect/securities_trading_calendar.htm",
           "calendar_note": "Known exchange closures excluded; unverified missing weekdays remain missing",
           "excluded_confirmed_closures": [],
-          "expected_latest_session": "2026-12-29",
+          "expected_latest_session": "2026-12-30",
           "evidence": [
             {
-              "date": "2026-12-28",
-              "sha256": "78a509d37c1b26c9fcf36cbf252524cb6fac38379866d9b9c47f3e2d0937f019",
-              "retrieved_at": "2026-12-29T07:00:15.196322+00:00",
-              "source_url": "https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261228e.js"
+              "date": "2026-12-29",
+              "sha256": "9c8d74ee3ab852ec1d5c81d2e59b6884b21fc0497586663f3b563a491f73e27c",
+              "retrieved_at": "2026-12-30T06:13:52.427753+00:00",
+              "source_url": "https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261229e.js"
             }
           ]
         },
-        "speed_change_per_natural_day": -2017.94,
-        "speed_direction": "accelerating",
+        "speed_change_per_natural_day": 4252.8,
+        "speed_direction": "reversal",
         "period_count": 1,
         "reported_periods": 1,
         "missing_dates": [],
         "calendar_source": "https://www.hkex.com.hk/eng/csm/stockconnect/securities_trading_calendar.htm",
         "calendar_note": "Known exchange closures excluded; unverified missing weekdays remain missing",
         "excluded_confirmed_closures": [],
-        "expected_latest_session": "2026-12-29",
+        "expected_latest_session": "2026-12-30",
         "evidence": [
           {
-            "date": "2026-12-29",
-            "sha256": "9c8d74ee3ab852ec1d5c81d2e59b6884b21fc0497586663f3b563a491f73e27c",
-            "retrieved_at": "2026-12-30T06:13:52.427753+00:00",
-            "source_url": "https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261229e.js"
+            "date": "2026-12-30",
+            "sha256": "0c978d8bee1abaee0385aaa9778d369579513228676b6056ad8eeb0d7146f3d4",
+            "retrieved_at": "2026-12-31T01:58:32.361629+00:00",
+            "source_url": "https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261230e.js"
           }
         ]
       },
@@ -2023,20 +3104,20 @@
         "market": "Hong Kong",
         "window": "5 dated trading sessions (gaps not filled)",
         "window_role": "latest_expected",
-        "start": "2026-12-22",
-        "end": "2026-12-29",
+        "start": "2026-12-23",
+        "end": "2026-12-30",
         "natural_days": 8,
         "scope": "HKEX Shanghai and Shenzhen Southbound Stock Connect only",
         "unit": "HKD millions",
-        "source_url": "https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261229e.js",
+        "source_url": "https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261230e.js",
         "source_vintage": "HKEX_SSE_SZSE_SOUTHBOUND_V1",
         "coverage": {},
         "status": "complete",
-        "net_flow": -5491.14,
+        "net_flow": -2250.59,
         "partial_subtotal": null,
-        "net_per_natural_day": -686.3925,
-        "gross_in": 186259.15,
-        "gross_out": 191750.29,
+        "net_per_natural_day": -281.32375,
+        "gross_in": 181509.7,
+        "gross_out": 183760.29,
         "gross_definition": "reported securities purchase and sale amounts",
         "comparison_status": "not_comparable",
         "prior_window": null,
@@ -2051,14 +3132,8 @@
         "excluded_confirmed_closures": [
           "2026-12-25"
         ],
-        "expected_latest_session": "2026-12-29",
+        "expected_latest_session": "2026-12-30",
         "evidence": [
-          {
-            "date": "2026-12-22",
-            "sha256": "14f77ac3bbc817664973e8244e973d0905f9a26cfbfcce9f716dbdea83c2265f",
-            "retrieved_at": "2026-12-24T05:59:02.168119+00:00",
-            "source_url": "https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261222e.js"
-          },
           {
             "date": "2026-12-23",
             "sha256": "c2e26835fe1097a21a317ed63b6552f95b16ebe1e1e7e54c7e59412b26280a9a",
@@ -2082,6 +3157,12 @@
             "sha256": "9c8d74ee3ab852ec1d5c81d2e59b6884b21fc0497586663f3b563a491f73e27c",
             "retrieved_at": "2026-12-30T06:13:52.427753+00:00",
             "source_url": "https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261229e.js"
+          },
+          {
+            "date": "2026-12-30",
+            "sha256": "0c978d8bee1abaee0385aaa9778d369579513228676b6056ad8eeb0d7146f3d4",
+            "retrieved_at": "2026-12-31T01:58:32.361629+00:00",
+            "source_url": "https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261230e.js"
           }
         ]
       },
@@ -2090,12 +3171,12 @@
         "market": "Hong Kong",
         "window": "20 dated trading sessions (gaps not filled)",
         "window_role": "latest_expected",
-        "start": "2026-12-01",
-        "end": "2026-12-29",
+        "start": "2026-12-02",
+        "end": "2026-12-30",
         "natural_days": 29,
         "scope": "HKEX Shanghai and Shenzhen Southbound Stock Connect only",
         "unit": "HKD millions",
-        "source_url": "https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261229e.js",
+        "source_url": "https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261230e.js",
         "source_vintage": "HKEX_SSE_SZSE_SOUTHBOUND_V1",
         "coverage": {},
         "status": "missing",
@@ -2121,14 +3202,8 @@
         "excluded_confirmed_closures": [
           "2026-12-25"
         ],
-        "expected_latest_session": "2026-12-29",
+        "expected_latest_session": "2026-12-30",
         "evidence": [
-          {
-            "date": "2026-12-01",
-            "sha256": "21b4cd5e63e90ff108d0ee8efbab47ed66c2e3547d6ad3f1ea5143126f348014",
-            "retrieved_at": "2026-12-25T05:55:59.539844+00:00",
-            "source_url": "https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261201e.js"
-          },
           {
             "date": "2026-12-02",
             "sha256": "8f1207041f6794b1f1f7cb644e9ce3eb215b5bf18a43def926c0c6647dd033cd",
@@ -2230,6 +3305,12 @@
             "sha256": "9c8d74ee3ab852ec1d5c81d2e59b6884b21fc0497586663f3b563a491f73e27c",
             "retrieved_at": "2026-12-30T06:13:52.427753+00:00",
             "source_url": "https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261229e.js"
+          },
+          {
+            "date": "2026-12-30",
+            "sha256": "0c978d8bee1abaee0385aaa9778d369579513228676b6056ad8eeb0d7146f3d4",
+            "retrieved_at": "2026-12-31T01:58:32.361629+00:00",
+            "source_url": "https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261230e.js"
           }
         ],
         "reason": "Missing weekday observation; holiday/disclosure not independently established"
@@ -2239,8 +3320,8 @@
         "market": "South Korea",
         "window": "1 dated trading sessions (gaps not filled)",
         "window_role": "latest_expected",
-        "start": "2026-12-29",
-        "end": "2026-12-29",
+        "start": "2026-12-30",
+        "end": "2026-12-30",
         "natural_days": 1,
         "scope": "KRX KOSPI (STK) stocks; foreign investors plus other foreigners",
         "unit": "KRW",
@@ -2248,11 +3329,11 @@
         "source_vintage": "KRX_STK_FOREIGN_V1",
         "coverage": {},
         "status": "complete",
-        "net_flow": -417992876906.0,
+        "net_flow": -243093725640.0,
         "partial_subtotal": null,
-        "net_per_natural_day": -417992876906.0,
-        "gross_in": 4048464142059.0,
-        "gross_out": 4466457018965.0,
+        "net_per_natural_day": -243093725640.0,
+        "gross_in": 3540091095995.0,
+        "gross_out": 3783184821635.0,
         "gross_definition": "reported securities purchase and sale amounts",
         "comparison_status": "comparable",
         "prior_window": {
@@ -2260,8 +3341,8 @@
           "market": "South Korea",
           "window": "1 dated trading sessions (gaps not filled)",
           "window_role": "latest_observed",
-          "start": "2026-12-28",
-          "end": "2026-12-28",
+          "start": "2026-12-29",
+          "end": "2026-12-29",
           "natural_days": 1,
           "scope": "KRX KOSPI (STK) stocks; foreign investors plus other foreigners",
           "unit": "KRW",
@@ -2269,11 +3350,11 @@
           "source_vintage": "KRX_STK_FOREIGN_V1",
           "coverage": {},
           "status": "complete",
-          "net_flow": 529956149604.0,
+          "net_flow": -417992876906.0,
           "partial_subtotal": null,
-          "net_per_natural_day": 529956149604.0,
-          "gross_in": 3793768182089.0,
-          "gross_out": 3263812032485.0,
+          "net_per_natural_day": -417992876906.0,
+          "gross_in": 4048464142059.0,
+          "gross_out": 4466457018965.0,
           "gross_definition": "reported securities purchase and sale amounts",
           "comparison_status": "not_comparable",
           "prior_window": null,
@@ -2286,12 +3367,12 @@
           "calendar_source": "https://global.krx.co.kr/contents/GLB/06/0602/0602010201/GLB0602010201T1.jsp",
           "calendar_note": "Known exchange closures excluded; unverified missing weekdays remain missing",
           "excluded_confirmed_closures": [],
-          "expected_latest_session": "2026-12-29",
+          "expected_latest_session": "2026-12-30",
           "evidence": [
             {
-              "date": "2026-12-28",
-              "sha256": "4d94ddd5a53b983dd8f501f82ab811f804d1ef33a7804611c2d2faa8a7ef9e96",
-              "retrieved_at": "2026-12-29T07:00:15.155785+00:00",
+              "date": "2026-12-29",
+              "sha256": "71cd8fb6bf7b982310055fb63b3fa59fecaf0fb2dc9d4238eb9f2ca676ff7045",
+              "retrieved_at": "2026-12-30T06:13:52.610664+00:00",
               "source_url": "https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd"
             }
           ]
@@ -2301,8 +3382,8 @@
           "market": "South Korea",
           "window": "1 dated trading sessions (gaps not filled)",
           "window_role": "latest_observed",
-          "start": "2026-12-28",
-          "end": "2026-12-28",
+          "start": "2026-12-29",
+          "end": "2026-12-29",
           "natural_days": 1,
           "scope": "KRX KOSPI (STK) stocks; foreign investors plus other foreigners",
           "unit": "KRW",
@@ -2310,11 +3391,11 @@
           "source_vintage": "KRX_STK_FOREIGN_V1",
           "coverage": {},
           "status": "complete",
-          "net_flow": 529956149604.0,
+          "net_flow": -417992876906.0,
           "partial_subtotal": null,
-          "net_per_natural_day": 529956149604.0,
-          "gross_in": 3793768182089.0,
-          "gross_out": 3263812032485.0,
+          "net_per_natural_day": -417992876906.0,
+          "gross_in": 4048464142059.0,
+          "gross_out": 4466457018965.0,
           "gross_definition": "reported securities purchase and sale amounts",
           "comparison_status": "not_comparable",
           "prior_window": null,
@@ -2327,30 +3408,30 @@
           "calendar_source": "https://global.krx.co.kr/contents/GLB/06/0602/0602010201/GLB0602010201T1.jsp",
           "calendar_note": "Known exchange closures excluded; unverified missing weekdays remain missing",
           "excluded_confirmed_closures": [],
-          "expected_latest_session": "2026-12-29",
+          "expected_latest_session": "2026-12-30",
           "evidence": [
             {
-              "date": "2026-12-28",
-              "sha256": "4d94ddd5a53b983dd8f501f82ab811f804d1ef33a7804611c2d2faa8a7ef9e96",
-              "retrieved_at": "2026-12-29T07:00:15.155785+00:00",
+              "date": "2026-12-29",
+              "sha256": "71cd8fb6bf7b982310055fb63b3fa59fecaf0fb2dc9d4238eb9f2ca676ff7045",
+              "retrieved_at": "2026-12-30T06:13:52.610664+00:00",
               "source_url": "https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd"
             }
           ]
         },
-        "speed_change_per_natural_day": -947949026510.0,
-        "speed_direction": "reversal",
+        "speed_change_per_natural_day": 174899151266.0,
+        "speed_direction": "slowing",
         "period_count": 1,
         "reported_periods": 1,
         "missing_dates": [],
         "calendar_source": "https://global.krx.co.kr/contents/GLB/06/0602/0602010201/GLB0602010201T1.jsp",
         "calendar_note": "Known exchange closures excluded; unverified missing weekdays remain missing",
         "excluded_confirmed_closures": [],
-        "expected_latest_session": "2026-12-29",
+        "expected_latest_session": "2026-12-30",
         "evidence": [
           {
-            "date": "2026-12-29",
-            "sha256": "71cd8fb6bf7b982310055fb63b3fa59fecaf0fb2dc9d4238eb9f2ca676ff7045",
-            "retrieved_at": "2026-12-30T06:13:52.610664+00:00",
+            "date": "2026-12-30",
+            "sha256": "3e038773f96ab1bb1dfccd853f374e6d09e6917eb6b3e092b82a092fe57f4e88",
+            "retrieved_at": "2026-12-31T01:58:32.375466+00:00",
             "source_url": "https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd"
           }
         ]
@@ -2360,8 +3441,8 @@
         "market": "South Korea",
         "window": "5 dated trading sessions (gaps not filled)",
         "window_role": "latest_expected",
-        "start": "2026-12-22",
-        "end": "2026-12-29",
+        "start": "2026-12-23",
+        "end": "2026-12-30",
         "natural_days": 8,
         "scope": "KRX KOSPI (STK) stocks; foreign investors plus other foreigners",
         "unit": "KRW",
@@ -2369,11 +3450,11 @@
         "source_vintage": "KRX_STK_FOREIGN_V1",
         "coverage": {},
         "status": "complete",
-        "net_flow": -1390473605782.0,
+        "net_flow": -509247044499.0,
         "partial_subtotal": null,
-        "net_per_natural_day": -173809200722.75,
-        "gross_in": 18936251919222.0,
-        "gross_out": 20326725525004.0,
+        "net_per_natural_day": -63655880562.375,
+        "gross_in": 18486697978873.0,
+        "gross_out": 18995945023372.0,
         "gross_definition": "reported securities purchase and sale amounts",
         "comparison_status": "not_comparable_unequal_window_length",
         "prior_window": {
@@ -2381,8 +3462,8 @@
           "market": "South Korea",
           "window": "5 dated trading sessions (gaps not filled)",
           "window_role": "latest_observed",
-          "start": "2026-12-15",
-          "end": "2026-12-21",
+          "start": "2026-12-16",
+          "end": "2026-12-22",
           "natural_days": 7,
           "scope": "KRX KOSPI (STK) stocks; foreign investors plus other foreigners",
           "unit": "KRW",
@@ -2390,11 +3471,11 @@
           "source_vintage": "KRX_STK_FOREIGN_V1",
           "coverage": {},
           "status": "complete",
-          "net_flow": -4866002857928.0,
+          "net_flow": -3182167575034.0,
           "partial_subtotal": null,
-          "net_per_natural_day": -695143265418.2858,
-          "gross_in": 31876156527763.0,
-          "gross_out": 36742159385691.0,
+          "net_per_natural_day": -454595367862.0,
+          "gross_in": 30115975600807.0,
+          "gross_out": 33298143175841.0,
           "gross_definition": "reported securities purchase and sale amounts",
           "comparison_status": "not_comparable",
           "prior_window": null,
@@ -2407,14 +3488,8 @@
           "calendar_source": "https://global.krx.co.kr/contents/GLB/06/0602/0602010201/GLB0602010201T1.jsp",
           "calendar_note": "Known exchange closures excluded; unverified missing weekdays remain missing",
           "excluded_confirmed_closures": [],
-          "expected_latest_session": "2026-12-29",
+          "expected_latest_session": "2026-12-30",
           "evidence": [
-            {
-              "date": "2026-12-15",
-              "sha256": "53570d83b1b9aa4839880e26082b6b5cfaff35f5a1ef7cfabf16e9866384d62f",
-              "retrieved_at": "2026-12-24T08:03:32.850990+00:00",
-              "source_url": "https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd"
-            },
             {
               "date": "2026-12-16",
               "sha256": "68601fb360ff533ae8e5a285e52cbd3eb4002730340e4f9762fda5ae71f602f5",
@@ -2438,6 +3513,12 @@
               "sha256": "37d20600734dcd63d4153a1edbd7cd7fbb8fb69f5401cf77ba7ea56589aa9030",
               "retrieved_at": "2026-12-24T05:59:02.548594+00:00",
               "source_url": "https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd"
+            },
+            {
+              "date": "2026-12-22",
+              "sha256": "a5913e0e8babab548f9aae11876e817ef1bbcf0888d526ecb8706302cf81fec6",
+              "retrieved_at": "2026-12-24T05:59:02.167995+00:00",
+              "source_url": "https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd"
             }
           ]
         },
@@ -2452,14 +3533,8 @@
         "excluded_confirmed_closures": [
           "2026-12-25"
         ],
-        "expected_latest_session": "2026-12-29",
+        "expected_latest_session": "2026-12-30",
         "evidence": [
-          {
-            "date": "2026-12-22",
-            "sha256": "a5913e0e8babab548f9aae11876e817ef1bbcf0888d526ecb8706302cf81fec6",
-            "retrieved_at": "2026-12-24T05:59:02.167995+00:00",
-            "source_url": "https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd"
-          },
           {
             "date": "2026-12-23",
             "sha256": "8a5d78c38850c2c8b39b0feac81a108764a98db9687172a41d2771f700061f07",
@@ -2483,6 +3558,12 @@
             "sha256": "71cd8fb6bf7b982310055fb63b3fa59fecaf0fb2dc9d4238eb9f2ca676ff7045",
             "retrieved_at": "2026-12-30T06:13:52.610664+00:00",
             "source_url": "https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd"
+          },
+          {
+            "date": "2026-12-30",
+            "sha256": "3e038773f96ab1bb1dfccd853f374e6d09e6917eb6b3e092b82a092fe57f4e88",
+            "retrieved_at": "2026-12-31T01:58:32.375466+00:00",
+            "source_url": "https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd"
           }
         ]
       },
@@ -2491,8 +3572,8 @@
         "market": "South Korea",
         "window": "20 dated trading sessions (gaps not filled)",
         "window_role": "latest_expected",
-        "start": "2026-12-01",
-        "end": "2026-12-29",
+        "start": "2026-12-02",
+        "end": "2026-12-30",
         "natural_days": 29,
         "scope": "KRX KOSPI (STK) stocks; foreign investors plus other foreigners",
         "unit": "KRW",
@@ -2500,11 +3581,11 @@
         "source_vintage": "KRX_STK_FOREIGN_V1",
         "coverage": {},
         "status": "complete",
-        "net_flow": -11380131647084.0,
+        "net_flow": -12580290124316.0,
         "partial_subtotal": null,
-        "net_per_natural_day": -392418332658.069,
-        "gross_in": 112326684644054.0,
-        "gross_out": 123706816291138.0,
+        "net_per_natural_day": -433803107735.0345,
+        "gross_in": 107810858346712.0,
+        "gross_out": 120391148471028.0,
         "gross_definition": "reported securities purchase and sale amounts",
         "comparison_status": "not_comparable_unequal_window_length",
         "prior_window": {
@@ -2512,8 +3593,8 @@
           "market": "South Korea",
           "window": "20 dated trading sessions (gaps not filled)",
           "window_role": "latest_observed",
-          "start": "2026-11-03",
-          "end": "2026-11-30",
+          "start": "2026-11-04",
+          "end": "2026-12-01",
           "natural_days": 28,
           "scope": "KRX KOSPI (STK) stocks; foreign investors plus other foreigners",
           "unit": "KRW",
@@ -2521,11 +3602,11 @@
           "source_vintage": "KRX_STK_FOREIGN_V1",
           "coverage": {},
           "status": "complete",
-          "net_flow": -11320423222667.0,
+          "net_flow": -8853323954635.0,
           "partial_subtotal": null,
-          "net_per_natural_day": -404300829380.9643,
-          "gross_in": 137168972213673.0,
-          "gross_out": 148489395436340.0,
+          "net_per_natural_day": -316190141236.9643,
+          "gross_in": 139788641634470.0,
+          "gross_out": 148641965589105.0,
           "gross_definition": "reported securities purchase and sale amounts",
           "comparison_status": "not_comparable",
           "prior_window": null,
@@ -2538,14 +3619,8 @@
           "calendar_source": "https://global.krx.co.kr/contents/GLB/06/0602/0602010201/GLB0602010201T1.jsp",
           "calendar_note": "Known exchange closures excluded; unverified missing weekdays remain missing",
           "excluded_confirmed_closures": [],
-          "expected_latest_session": "2026-12-29",
+          "expected_latest_session": "2026-12-30",
           "evidence": [
-            {
-              "date": "2026-11-03",
-              "sha256": "72e954e7eba2d12711be78ec54ec153950c6b26a3504af929286b3da53e686de",
-              "retrieved_at": "2026-12-26T02:10:12.917728+00:00",
-              "source_url": "https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd"
-            },
             {
               "date": "2026-11-04",
               "sha256": "97842f8059cc598af1828e654880f494e5eff8d44daf37d078e735fd74853b86",
@@ -2659,6 +3734,12 @@
               "sha256": "52f2c3ddce8c051c7f97aae2cc4160b696ab08210f0286921bc91720e5c92854",
               "retrieved_at": "2026-12-25T05:55:58.991024+00:00",
               "source_url": "https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd"
+            },
+            {
+              "date": "2026-12-01",
+              "sha256": "cf18ddf2ebdf8f2d249e0ff9e24884b2e0e443f9bfa5c3bddd98e8c3bd8eebc5",
+              "retrieved_at": "2026-12-25T01:52:19.337283+00:00",
+              "source_url": "https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd"
             }
           ]
         },
@@ -2673,14 +3754,8 @@
         "excluded_confirmed_closures": [
           "2026-12-25"
         ],
-        "expected_latest_session": "2026-12-29",
+        "expected_latest_session": "2026-12-30",
         "evidence": [
-          {
-            "date": "2026-12-01",
-            "sha256": "cf18ddf2ebdf8f2d249e0ff9e24884b2e0e443f9bfa5c3bddd98e8c3bd8eebc5",
-            "retrieved_at": "2026-12-25T01:52:19.337283+00:00",
-            "source_url": "https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd"
-          },
           {
             "date": "2026-12-02",
             "sha256": "1c6180fddec28a662ce939b5b71f7c73bc2ebfa51af09710e2fc24419c00b4f3",
@@ -2794,6 +3869,12 @@
             "sha256": "71cd8fb6bf7b982310055fb63b3fa59fecaf0fb2dc9d4238eb9f2ca676ff7045",
             "retrieved_at": "2026-12-30T06:13:52.610664+00:00",
             "source_url": "https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd"
+          },
+          {
+            "date": "2026-12-30",
+            "sha256": "3e038773f96ab1bb1dfccd853f374e6d09e6917eb6b3e092b82a092fe57f4e88",
+            "retrieved_at": "2026-12-31T01:58:32.375466+00:00",
+            "source_url": "https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd"
           }
         ]
       },
@@ -2802,21 +3883,21 @@
         "market": "Mainland China",
         "window": "1 dated trading sessions (gaps not filled)",
         "window_role": "latest_expected",
-        "start": "2026-12-29",
-        "end": "2026-12-29",
+        "start": "2026-12-30",
+        "end": "2026-12-30",
         "natural_days": 1,
         "scope": "Fixed 510300 Huatai-PineBridge CSI 300 ETF only: estimated net creation/redemption using same-day NAV; not mainland foreign or all A-share flows",
         "unit": "CNY",
-        "source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-29",
+        "source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-30",
         "source_vintage": "SSE_510300_SHARE_DELTA_NAV_V1",
         "coverage": {
           "reported_funds": 1,
           "expected_funds": 1
         },
         "status": "complete",
-        "net_flow": -940724100.0,
+        "net_flow": 366199740.0,
         "partial_subtotal": null,
-        "net_per_natural_day": -940724100.0,
+        "net_per_natural_day": 366199740.0,
         "gross_in": null,
         "gross_out": null,
         "gross_definition": null,
@@ -2826,21 +3907,21 @@
           "market": "Mainland China",
           "window": "1 dated trading sessions (gaps not filled)",
           "window_role": "latest_observed",
-          "start": "2026-12-28",
-          "end": "2026-12-28",
+          "start": "2026-12-29",
+          "end": "2026-12-29",
           "natural_days": 1,
           "scope": "Fixed 510300 Huatai-PineBridge CSI 300 ETF only: estimated net creation/redemption using same-day NAV; not mainland foreign or all A-share flows",
           "unit": "CNY",
-          "source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-29",
+          "source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-30",
           "source_vintage": "SSE_510300_SHARE_DELTA_NAV_V1",
           "coverage": {
             "reported_funds": 1,
             "expected_funds": 1
           },
           "status": "complete",
-          "net_flow": 952117740.0,
+          "net_flow": -940724100.0,
           "partial_subtotal": null,
-          "net_per_natural_day": 952117740.0,
+          "net_per_natural_day": -940724100.0,
           "gross_in": null,
           "gross_out": null,
           "gross_definition": null,
@@ -2855,13 +3936,13 @@
           "calendar_source": "https://www.sse.com.cn/disclosure/dealinstruc/closed/",
           "calendar_note": "Known exchange closures excluded; unverified missing weekdays remain missing",
           "excluded_confirmed_closures": [],
-          "expected_latest_session": "2026-12-29",
+          "expected_latest_session": "2026-12-30",
           "evidence": [
             {
-              "date": "2026-12-28",
-              "sha256": "81afe0cc627e18d5fcb2c8621d553a1d8720912b7e687e9f53a758d3d8dc5e50",
-              "retrieved_at": "2026-12-29T07:00:25.485141+00:00",
-              "source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-28"
+              "date": "2026-12-29",
+              "sha256": "7c5389c4a10d9ffb14450cf4bec677ba24ccaf007e81a7d213b312c50532f0e0",
+              "retrieved_at": "2026-12-30T06:13:58.832826+00:00",
+              "source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-29"
             }
           ],
           "is_estimated_proxy": true,
@@ -2872,21 +3953,21 @@
           "market": "Mainland China",
           "window": "1 dated trading sessions (gaps not filled)",
           "window_role": "latest_observed",
-          "start": "2026-12-28",
-          "end": "2026-12-28",
+          "start": "2026-12-29",
+          "end": "2026-12-29",
           "natural_days": 1,
           "scope": "Fixed 510300 Huatai-PineBridge CSI 300 ETF only: estimated net creation/redemption using same-day NAV; not mainland foreign or all A-share flows",
           "unit": "CNY",
-          "source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-29",
+          "source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-30",
           "source_vintage": "SSE_510300_SHARE_DELTA_NAV_V1",
           "coverage": {
             "reported_funds": 1,
             "expected_funds": 1
           },
           "status": "complete",
-          "net_flow": 952117740.0,
+          "net_flow": -940724100.0,
           "partial_subtotal": null,
-          "net_per_natural_day": 952117740.0,
+          "net_per_natural_day": -940724100.0,
           "gross_in": null,
           "gross_out": null,
           "gross_definition": null,
@@ -2901,19 +3982,19 @@
           "calendar_source": "https://www.sse.com.cn/disclosure/dealinstruc/closed/",
           "calendar_note": "Known exchange closures excluded; unverified missing weekdays remain missing",
           "excluded_confirmed_closures": [],
-          "expected_latest_session": "2026-12-29",
+          "expected_latest_session": "2026-12-30",
           "evidence": [
             {
-              "date": "2026-12-28",
-              "sha256": "81afe0cc627e18d5fcb2c8621d553a1d8720912b7e687e9f53a758d3d8dc5e50",
-              "retrieved_at": "2026-12-29T07:00:25.485141+00:00",
-              "source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-28"
+              "date": "2026-12-29",
+              "sha256": "7c5389c4a10d9ffb14450cf4bec677ba24ccaf007e81a7d213b312c50532f0e0",
+              "retrieved_at": "2026-12-30T06:13:58.832826+00:00",
+              "source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-29"
             }
           ],
           "is_estimated_proxy": true,
           "proxy_method": "(current official shares - previous dated session shares) × same-day unadjusted fund NAV"
         },
-        "speed_change_per_natural_day": -1892841840.0,
+        "speed_change_per_natural_day": 1306923840.0,
         "speed_direction": "reversal",
         "period_count": 1,
         "reported_periods": 1,
@@ -2921,13 +4002,13 @@
         "calendar_source": "https://www.sse.com.cn/disclosure/dealinstruc/closed/",
         "calendar_note": "Known exchange closures excluded; unverified missing weekdays remain missing",
         "excluded_confirmed_closures": [],
-        "expected_latest_session": "2026-12-29",
+        "expected_latest_session": "2026-12-30",
         "evidence": [
           {
-            "date": "2026-12-29",
-            "sha256": "7c5389c4a10d9ffb14450cf4bec677ba24ccaf007e81a7d213b312c50532f0e0",
-            "retrieved_at": "2026-12-30T06:13:58.832826+00:00",
-            "source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-29"
+            "date": "2026-12-30",
+            "sha256": "c4e2ef0c89d4d3bb1be05e3a844be8da03b9acb57b4c11405ef065605a7493ef",
+            "retrieved_at": "2026-12-31T01:58:37.699428+00:00",
+            "source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-30"
           }
         ],
         "is_estimated_proxy": true,
@@ -2938,21 +4019,21 @@
         "market": "Mainland China",
         "window": "5 dated trading sessions (gaps not filled)",
         "window_role": "latest_expected",
-        "start": "2026-12-23",
-        "end": "2026-12-29",
+        "start": "2026-12-24",
+        "end": "2026-12-30",
         "natural_days": 7,
         "scope": "Fixed 510300 Huatai-PineBridge CSI 300 ETF only: estimated net creation/redemption using same-day NAV; not mainland foreign or all A-share flows",
         "unit": "CNY",
-        "source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-29",
+        "source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-30",
         "source_vintage": "SSE_510300_SHARE_DELTA_NAV_V1",
         "coverage": {
           "reported_funds": 1,
           "expected_funds": 1
         },
         "status": "complete",
-        "net_flow": 3258835830.0,
+        "net_flow": 4685340690.0,
         "partial_subtotal": null,
-        "net_per_natural_day": 465547975.71428573,
+        "net_per_natural_day": 669334384.2857143,
         "gross_in": null,
         "gross_out": null,
         "gross_definition": null,
@@ -2962,21 +4043,21 @@
           "market": "Mainland China",
           "window": "5 dated trading sessions (gaps not filled)",
           "window_role": "latest_observed",
-          "start": "2026-12-16",
-          "end": "2026-12-22",
+          "start": "2026-12-17",
+          "end": "2026-12-23",
           "natural_days": 7,
           "scope": "Fixed 510300 Huatai-PineBridge CSI 300 ETF only: estimated net creation/redemption using same-day NAV; not mainland foreign or all A-share flows",
           "unit": "CNY",
-          "source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-29",
+          "source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-30",
           "source_vintage": "SSE_510300_SHARE_DELTA_NAV_V1",
           "coverage": {
             "reported_funds": 1,
             "expected_funds": 1
           },
           "status": "complete",
-          "net_flow": 30011722920.0,
+          "net_flow": 28526394960.0,
           "partial_subtotal": null,
-          "net_per_natural_day": 4287388988.571429,
+          "net_per_natural_day": 4075199280.0,
           "gross_in": null,
           "gross_out": null,
           "gross_definition": null,
@@ -2991,14 +4072,8 @@
           "calendar_source": "https://www.sse.com.cn/disclosure/dealinstruc/closed/",
           "calendar_note": "Known exchange closures excluded; unverified missing weekdays remain missing",
           "excluded_confirmed_closures": [],
-          "expected_latest_session": "2026-12-29",
+          "expected_latest_session": "2026-12-30",
           "evidence": [
-            {
-              "date": "2026-12-16",
-              "sha256": "81ac7fd0ba576bf111a4f1e6c8f618ec5fe9a873e5d8b9289e1808e6931789a5",
-              "retrieved_at": "2026-12-24T08:03:56.860405+00:00",
-              "source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-16"
-            },
             {
               "date": "2026-12-17",
               "sha256": "c10a0588c7c58cb07a17baab4fa83d4f0aad4b03b741384a0d137aa2dd5fe91c",
@@ -3022,6 +4097,12 @@
               "sha256": "ed6e9b1641ad97153c21aa9077fe976073d5d61e7fd2b1f7ce6828ddd8cb55cd",
               "retrieved_at": "2026-12-24T08:03:43.138699+00:00",
               "source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-22"
+            },
+            {
+              "date": "2026-12-23",
+              "sha256": "42f77f9cb004b87ec50e93b5643b3a01eccda6862189182fc555b0b12e01eb14",
+              "retrieved_at": "2026-12-24T08:03:39.661407+00:00",
+              "source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-23"
             }
           ],
           "is_estimated_proxy": true,
@@ -3032,21 +4113,21 @@
           "market": "Mainland China",
           "window": "5 dated trading sessions (gaps not filled)",
           "window_role": "latest_observed",
-          "start": "2026-12-16",
-          "end": "2026-12-22",
+          "start": "2026-12-17",
+          "end": "2026-12-23",
           "natural_days": 7,
           "scope": "Fixed 510300 Huatai-PineBridge CSI 300 ETF only: estimated net creation/redemption using same-day NAV; not mainland foreign or all A-share flows",
           "unit": "CNY",
-          "source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-29",
+          "source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-30",
           "source_vintage": "SSE_510300_SHARE_DELTA_NAV_V1",
           "coverage": {
             "reported_funds": 1,
             "expected_funds": 1
           },
           "status": "complete",
-          "net_flow": 30011722920.0,
+          "net_flow": 28526394960.0,
           "partial_subtotal": null,
-          "net_per_natural_day": 4287388988.571429,
+          "net_per_natural_day": 4075199280.0,
           "gross_in": null,
           "gross_out": null,
           "gross_definition": null,
@@ -3061,14 +4142,8 @@
           "calendar_source": "https://www.sse.com.cn/disclosure/dealinstruc/closed/",
           "calendar_note": "Known exchange closures excluded; unverified missing weekdays remain missing",
           "excluded_confirmed_closures": [],
-          "expected_latest_session": "2026-12-29",
+          "expected_latest_session": "2026-12-30",
           "evidence": [
-            {
-              "date": "2026-12-16",
-              "sha256": "81ac7fd0ba576bf111a4f1e6c8f618ec5fe9a873e5d8b9289e1808e6931789a5",
-              "retrieved_at": "2026-12-24T08:03:56.860405+00:00",
-              "source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-16"
-            },
             {
               "date": "2026-12-17",
               "sha256": "c10a0588c7c58cb07a17baab4fa83d4f0aad4b03b741384a0d137aa2dd5fe91c",
@@ -3092,12 +4167,18 @@
               "sha256": "ed6e9b1641ad97153c21aa9077fe976073d5d61e7fd2b1f7ce6828ddd8cb55cd",
               "retrieved_at": "2026-12-24T08:03:43.138699+00:00",
               "source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-22"
+            },
+            {
+              "date": "2026-12-23",
+              "sha256": "42f77f9cb004b87ec50e93b5643b3a01eccda6862189182fc555b0b12e01eb14",
+              "retrieved_at": "2026-12-24T08:03:39.661407+00:00",
+              "source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-23"
             }
           ],
           "is_estimated_proxy": true,
           "proxy_method": "(current official shares - previous dated session shares) × same-day unadjusted fund NAV"
         },
-        "speed_change_per_natural_day": -3821841012.8571434,
+        "speed_change_per_natural_day": -3405864895.714286,
         "speed_direction": "slowing",
         "period_count": 5,
         "reported_periods": 5,
@@ -3105,14 +4186,8 @@
         "calendar_source": "https://www.sse.com.cn/disclosure/dealinstruc/closed/",
         "calendar_note": "Known exchange closures excluded; unverified missing weekdays remain missing",
         "excluded_confirmed_closures": [],
-        "expected_latest_session": "2026-12-29",
+        "expected_latest_session": "2026-12-30",
         "evidence": [
-          {
-            "date": "2026-12-23",
-            "sha256": "42f77f9cb004b87ec50e93b5643b3a01eccda6862189182fc555b0b12e01eb14",
-            "retrieved_at": "2026-12-24T08:03:39.661407+00:00",
-            "source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-23"
-          },
           {
             "date": "2026-12-24",
             "sha256": "2328096afa54771fb52500349e4aaa1f12d3e72bd4436fb598ab1b2521ac8a8c",
@@ -3136,6 +4211,12 @@
             "sha256": "7c5389c4a10d9ffb14450cf4bec677ba24ccaf007e81a7d213b312c50532f0e0",
             "retrieved_at": "2026-12-30T06:13:58.832826+00:00",
             "source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-29"
+          },
+          {
+            "date": "2026-12-30",
+            "sha256": "c4e2ef0c89d4d3bb1be05e3a844be8da03b9acb57b4c11405ef065605a7493ef",
+            "retrieved_at": "2026-12-31T01:58:37.699428+00:00",
+            "source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-30"
           }
         ],
         "is_estimated_proxy": true,
@@ -3146,21 +4227,21 @@
         "market": "Mainland China",
         "window": "20 dated trading sessions (gaps not filled)",
         "window_role": "latest_expected",
-        "start": "2026-12-02",
-        "end": "2026-12-29",
+        "start": "2026-12-03",
+        "end": "2026-12-30",
         "natural_days": 28,
         "scope": "Fixed 510300 Huatai-PineBridge CSI 300 ETF only: estimated net creation/redemption using same-day NAV; not mainland foreign or all A-share flows",
         "unit": "CNY",
-        "source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-29",
+        "source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-30",
         "source_vintage": "SSE_510300_SHARE_DELTA_NAV_V1",
         "coverage": {
           "reported_funds": 1,
           "expected_funds": 1
         },
         "status": "complete",
-        "net_flow": 48843952650.0,
+        "net_flow": 51198560910.0,
         "partial_subtotal": null,
-        "net_per_natural_day": 1744426880.357143,
+        "net_per_natural_day": 1828520032.5,
         "gross_in": null,
         "gross_out": null,
         "gross_definition": null,
@@ -3175,14 +4256,8 @@
         "calendar_source": "https://www.sse.com.cn/disclosure/dealinstruc/closed/",
         "calendar_note": "Known exchange closures excluded; unverified missing weekdays remain missing",
         "excluded_confirmed_closures": [],
-        "expected_latest_session": "2026-12-29",
+        "expected_latest_session": "2026-12-30",
         "evidence": [
-          {
-            "date": "2026-12-02",
-            "sha256": "728bb3a6546f1606020dabcc269e3f7319bbdce7010f8e8dfcd73d04ff8350c7",
-            "retrieved_at": "2026-12-25T05:56:10.277235+00:00",
-            "source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-02"
-          },
           {
             "date": "2026-12-03",
             "sha256": "06e92bab445fc95a224130e19b4571832afe5415de9bd12de88266fa354c6616",
@@ -3296,6 +4371,12 @@
             "sha256": "7c5389c4a10d9ffb14450cf4bec677ba24ccaf007e81a7d213b312c50532f0e0",
             "retrieved_at": "2026-12-30T06:13:58.832826+00:00",
             "source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-29"
+          },
+          {
+            "date": "2026-12-30",
+            "sha256": "c4e2ef0c89d4d3bb1be05e3a844be8da03b9acb57b4c11405ef065605a7493ef",
+            "retrieved_at": "2026-12-31T01:58:37.699428+00:00",
+            "source_url": "https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-30"
           }
         ],
         "is_estimated_proxy": true,
@@ -3306,20 +4387,20 @@
         "market": "Taiwan",
         "window": "1 dated trading sessions (gaps not filled)",
         "window_role": "latest_expected",
-        "start": "2026-12-29",
-        "end": "2026-12-29",
+        "start": "2026-12-30",
+        "end": "2026-12-30",
         "natural_days": 1,
         "scope": "外資及陸資(不含外資自營商)",
         "unit": "TWD",
-        "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261229&type=day&response=json",
+        "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261230&type=day&response=json",
         "source_vintage": "TWSE_FOREIGN_EX_DEALER_V1",
         "coverage": {},
         "status": "complete",
-        "net_flow": 22444260643.0,
+        "net_flow": -16440980663.0,
         "partial_subtotal": null,
-        "net_per_natural_day": 22444260643.0,
-        "gross_in": 209715692940.0,
-        "gross_out": 187271432297.0,
+        "net_per_natural_day": -16440980663.0,
+        "gross_in": 170642924336.0,
+        "gross_out": 187083904999.0,
         "gross_definition": "reported securities purchase and sale amounts",
         "comparison_status": "comparable",
         "prior_window": {
@@ -3327,20 +4408,20 @@
           "market": "Taiwan",
           "window": "1 dated trading sessions (gaps not filled)",
           "window_role": "latest_observed",
-          "start": "2026-12-28",
-          "end": "2026-12-28",
+          "start": "2026-12-29",
+          "end": "2026-12-29",
           "natural_days": 1,
           "scope": "外資及陸資(不含外資自營商)",
           "unit": "TWD",
-          "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261229&type=day&response=json",
+          "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261230&type=day&response=json",
           "source_vintage": "TWSE_FOREIGN_EX_DEALER_V1",
           "coverage": {},
           "status": "complete",
-          "net_flow": 1706151188.0,
+          "net_flow": 22444260643.0,
           "partial_subtotal": null,
-          "net_per_natural_day": 1706151188.0,
-          "gross_in": 211731384630.0,
-          "gross_out": 210025233442.0,
+          "net_per_natural_day": 22444260643.0,
+          "gross_in": 209715692940.0,
+          "gross_out": 187271432297.0,
           "gross_definition": "reported securities purchase and sale amounts",
           "comparison_status": "not_comparable",
           "prior_window": null,
@@ -3353,38 +4434,38 @@
           "calendar_source": "https://www.twse.com.tw/holidaySchedule/holidaySchedule?response=html",
           "calendar_note": "Known exchange closures excluded; unverified missing weekdays remain missing",
           "excluded_confirmed_closures": [],
-          "expected_latest_session": "2026-12-29",
+          "expected_latest_session": "2026-12-30",
           "evidence": [
             {
-              "date": "2026-12-28",
-              "sha256": "9b32f882b18df67f16c8aa70a785db9f7988b78fc1f98968290a37ef45c97200",
-              "retrieved_at": "2026-12-29T07:00:15.432426+00:00",
-              "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261228&type=day&response=json"
+              "date": "2026-12-29",
+              "sha256": "51c996358782bd9a5fc50082b10bb28a24906bf01c4cec2e9ffe9a957b8db1bc",
+              "retrieved_at": "2026-12-30T06:13:52.512268+00:00",
+              "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261229&type=day&response=json"
             }
           ],
           "foreign_dealer_reported_periods": 1,
           "foreign_dealer_net": 0.0,
-          "foreign_including_dealers_net": 1706151188.0
+          "foreign_including_dealers_net": 22444260643.0
         },
         "prior_equivalent": {
           "indicator": "asia_equity_flow",
           "market": "Taiwan",
           "window": "1 dated trading sessions (gaps not filled)",
           "window_role": "latest_observed",
-          "start": "2026-12-28",
-          "end": "2026-12-28",
+          "start": "2026-12-29",
+          "end": "2026-12-29",
           "natural_days": 1,
           "scope": "外資及陸資(不含外資自營商)",
           "unit": "TWD",
-          "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261229&type=day&response=json",
+          "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261230&type=day&response=json",
           "source_vintage": "TWSE_FOREIGN_EX_DEALER_V1",
           "coverage": {},
           "status": "complete",
-          "net_flow": 1706151188.0,
+          "net_flow": 22444260643.0,
           "partial_subtotal": null,
-          "net_per_natural_day": 1706151188.0,
-          "gross_in": 211731384630.0,
-          "gross_out": 210025233442.0,
+          "net_per_natural_day": 22444260643.0,
+          "gross_in": 209715692940.0,
+          "gross_out": 187271432297.0,
           "gross_definition": "reported securities purchase and sale amounts",
           "comparison_status": "not_comparable",
           "prior_window": null,
@@ -3397,34 +4478,34 @@
           "calendar_source": "https://www.twse.com.tw/holidaySchedule/holidaySchedule?response=html",
           "calendar_note": "Known exchange closures excluded; unverified missing weekdays remain missing",
           "excluded_confirmed_closures": [],
-          "expected_latest_session": "2026-12-29",
+          "expected_latest_session": "2026-12-30",
           "evidence": [
             {
-              "date": "2026-12-28",
-              "sha256": "9b32f882b18df67f16c8aa70a785db9f7988b78fc1f98968290a37ef45c97200",
-              "retrieved_at": "2026-12-29T07:00:15.432426+00:00",
-              "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261228&type=day&response=json"
+              "date": "2026-12-29",
+              "sha256": "51c996358782bd9a5fc50082b10bb28a24906bf01c4cec2e9ffe9a957b8db1bc",
+              "retrieved_at": "2026-12-30T06:13:52.512268+00:00",
+              "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261229&type=day&response=json"
             }
           ],
           "foreign_dealer_reported_periods": 1,
           "foreign_dealer_net": 0.0,
-          "foreign_including_dealers_net": 1706151188.0
+          "foreign_including_dealers_net": 22444260643.0
         },
-        "speed_change_per_natural_day": 20738109455.0,
-        "speed_direction": "accelerating",
+        "speed_change_per_natural_day": -38885241306.0,
+        "speed_direction": "reversal",
         "period_count": 1,
         "reported_periods": 1,
         "missing_dates": [],
         "calendar_source": "https://www.twse.com.tw/holidaySchedule/holidaySchedule?response=html",
         "calendar_note": "Known exchange closures excluded; unverified missing weekdays remain missing",
         "excluded_confirmed_closures": [],
-        "expected_latest_session": "2026-12-29",
+        "expected_latest_session": "2026-12-30",
         "evidence": [
           {
-            "date": "2026-12-29",
-            "sha256": "51c996358782bd9a5fc50082b10bb28a24906bf01c4cec2e9ffe9a957b8db1bc",
-            "retrieved_at": "2026-12-30T06:13:52.512268+00:00",
-            "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261229&type=day&response=json"
+            "date": "2026-12-30",
+            "sha256": "6a4e26b744a8ab3170ec13b1bcfb207912cb0b24753f4833c6b76e91cd047c2e",
+            "retrieved_at": "2026-12-31T01:58:32.248774+00:00",
+            "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261230&type=day&response=json"
           }
         ],
         "foreign_dealer_reported_periods": 0,
@@ -3436,20 +4517,20 @@
         "market": "Taiwan",
         "window": "5 dated trading sessions (gaps not filled)",
         "window_role": "latest_expected",
-        "start": "2026-12-22",
-        "end": "2026-12-29",
+        "start": "2026-12-23",
+        "end": "2026-12-30",
         "natural_days": 8,
         "scope": "外資及陸資(不含外資自營商)",
         "unit": "TWD",
-        "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261229&type=day&response=json",
+        "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261230&type=day&response=json",
         "source_vintage": "TWSE_FOREIGN_EX_DEALER_V1",
         "coverage": {},
         "status": "complete",
-        "net_flow": 44076884835.0,
+        "net_flow": 43446783608.0,
         "partial_subtotal": null,
-        "net_per_natural_day": 5509610604.375,
-        "gross_in": 1183426442540.0,
-        "gross_out": 1139349557705.0,
+        "net_per_natural_day": 5430847951.0,
+        "gross_in": 1089112523852.0,
+        "gross_out": 1045665740244.0,
         "gross_definition": "reported securities purchase and sale amounts",
         "comparison_status": "not_comparable_unequal_window_length",
         "prior_window": {
@@ -3457,20 +4538,20 @@
           "market": "Taiwan",
           "window": "5 dated trading sessions (gaps not filled)",
           "window_role": "latest_observed",
-          "start": "2026-12-15",
-          "end": "2026-12-21",
+          "start": "2026-12-16",
+          "end": "2026-12-22",
           "natural_days": 7,
           "scope": "外資及陸資(不含外資自營商)",
           "unit": "TWD",
-          "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261229&type=day&response=json",
+          "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261230&type=day&response=json",
           "source_vintage": "TWSE_FOREIGN_EX_DEALER_V1",
           "coverage": {},
           "status": "complete",
-          "net_flow": 52786257562.0,
+          "net_flow": 45952152577.0,
           "partial_subtotal": null,
-          "net_per_natural_day": 7540893937.428572,
-          "gross_in": 1720057289318.0,
-          "gross_out": 1667271031756.0,
+          "net_per_natural_day": 6564593225.285714,
+          "gross_in": 1727493039785.0,
+          "gross_out": 1681540887208.0,
           "gross_definition": "reported securities purchase and sale amounts",
           "comparison_status": "not_comparable",
           "prior_window": null,
@@ -3483,14 +4564,8 @@
           "calendar_source": "https://www.twse.com.tw/holidaySchedule/holidaySchedule?response=html",
           "calendar_note": "Known exchange closures excluded; unverified missing weekdays remain missing",
           "excluded_confirmed_closures": [],
-          "expected_latest_session": "2026-12-29",
+          "expected_latest_session": "2026-12-30",
           "evidence": [
-            {
-              "date": "2026-12-15",
-              "sha256": "46dd4b4bff9956c4a4bbce5ed91a5b8736037727a7b0ebefd9299e79d93916ed",
-              "retrieved_at": "2026-12-24T08:03:35.275335+00:00",
-              "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261215&type=day&response=json"
-            },
             {
               "date": "2026-12-16",
               "sha256": "008b9095396a3b0dcbc442f758634754523ae91b838054880d83c8b5875d554e",
@@ -3514,11 +4589,17 @@
               "sha256": "1d42231a1ca8a32fc8a33450f2f40260cc1589f5bf6fc7dadc41d1ef9eca8bb1",
               "retrieved_at": "2026-12-24T08:03:33.126807+00:00",
               "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261221&type=day&response=json"
+            },
+            {
+              "date": "2026-12-22",
+              "sha256": "1c10261cc2dfcd99682adbaffe76f129c5a854ae828621d43a132664cc9dde24",
+              "retrieved_at": "2026-12-24T08:03:32.572519+00:00",
+              "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261222&type=day&response=json"
             }
           ],
           "foreign_dealer_reported_periods": 5,
           "foreign_dealer_net": 0.0,
-          "foreign_including_dealers_net": 52786257562.0
+          "foreign_including_dealers_net": 45952152577.0
         },
         "prior_equivalent": null,
         "speed_change_per_natural_day": null,
@@ -3531,14 +4612,8 @@
         "excluded_confirmed_closures": [
           "2026-12-25"
         ],
-        "expected_latest_session": "2026-12-29",
+        "expected_latest_session": "2026-12-30",
         "evidence": [
-          {
-            "date": "2026-12-22",
-            "sha256": "1c10261cc2dfcd99682adbaffe76f129c5a854ae828621d43a132664cc9dde24",
-            "retrieved_at": "2026-12-24T08:03:32.572519+00:00",
-            "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261222&type=day&response=json"
-          },
           {
             "date": "2026-12-23",
             "sha256": "8ca789cc3459b652c0832824a89d1ed1acad9f0623e78c651fdd8888a0b23b69",
@@ -3562,6 +4637,12 @@
             "sha256": "51c996358782bd9a5fc50082b10bb28a24906bf01c4cec2e9ffe9a957b8db1bc",
             "retrieved_at": "2026-12-30T06:13:52.512268+00:00",
             "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261229&type=day&response=json"
+          },
+          {
+            "date": "2026-12-30",
+            "sha256": "6a4e26b744a8ab3170ec13b1bcfb207912cb0b24753f4833c6b76e91cd047c2e",
+            "retrieved_at": "2026-12-31T01:58:32.248774+00:00",
+            "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261230&type=day&response=json"
           }
         ],
         "foreign_dealer_reported_periods": 4,
@@ -3573,20 +4654,20 @@
         "market": "Taiwan",
         "window": "20 dated trading sessions (gaps not filled)",
         "window_role": "latest_expected",
-        "start": "2026-12-01",
-        "end": "2026-12-29",
+        "start": "2026-12-02",
+        "end": "2026-12-30",
         "natural_days": 29,
         "scope": "外資及陸資(不含外資自營商)",
         "unit": "TWD",
-        "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261229&type=day&response=json",
+        "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261230&type=day&response=json",
         "source_vintage": "TWSE_FOREIGN_EX_DEALER_V1",
         "coverage": {},
         "status": "complete",
-        "net_flow": -13446964929.0,
+        "net_flow": -31648631238.0,
         "partial_subtotal": null,
-        "net_per_natural_day": -463688445.82758623,
-        "gross_in": 5840014477609.0,
-        "gross_out": 5853461442538.0,
+        "net_per_natural_day": -1091332111.6551723,
+        "gross_in": 5613460147855.0,
+        "gross_out": 5645108779093.0,
         "gross_definition": "reported securities purchase and sale amounts",
         "comparison_status": "not_comparable_unequal_window_length",
         "prior_window": {
@@ -3594,20 +4675,20 @@
           "market": "Taiwan",
           "window": "20 dated trading sessions (gaps not filled)",
           "window_role": "latest_observed",
-          "start": "2026-11-03",
-          "end": "2026-11-30",
+          "start": "2026-11-04",
+          "end": "2026-12-01",
           "natural_days": 28,
           "scope": "外資及陸資(不含外資自營商)",
           "unit": "TWD",
-          "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261229&type=day&response=json",
+          "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261230&type=day&response=json",
           "source_vintage": "TWSE_FOREIGN_EX_DEALER_V1",
           "coverage": {},
           "status": "complete",
-          "net_flow": -1013859186442.0,
+          "net_flow": -904791780439.0,
           "partial_subtotal": null,
-          "net_per_natural_day": -36209256658.64286,
-          "gross_in": 7622343315821.0,
-          "gross_out": 8636202502263.0,
+          "net_per_natural_day": -32313992158.535713,
+          "gross_in": 7665645411501.0,
+          "gross_out": 8570437191940.0,
           "gross_definition": "reported securities purchase and sale amounts",
           "comparison_status": "not_comparable",
           "prior_window": null,
@@ -3620,14 +4701,8 @@
           "calendar_source": "https://www.twse.com.tw/holidaySchedule/holidaySchedule?response=html",
           "calendar_note": "Known exchange closures excluded; unverified missing weekdays remain missing",
           "excluded_confirmed_closures": [],
-          "expected_latest_session": "2026-12-29",
+          "expected_latest_session": "2026-12-30",
           "evidence": [
-            {
-              "date": "2026-11-03",
-              "sha256": "b42690476d32cf018c6c97b7b667d22c4dc704dff28d99d6bf8bf1c4c43b6cce",
-              "retrieved_at": "2026-12-26T05:47:59.075611+00:00",
-              "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261103&type=day&response=json"
-            },
             {
               "date": "2026-11-04",
               "sha256": "1f445f5c1c96d5b44c22fe7594c53a0826b3c8cc0eb5db97d7352947840a51ba",
@@ -3741,11 +4816,17 @@
               "sha256": "2d07de5dbf35dda87d715b0379cfad442a9fb7d3e2c20cc2a32639d0fa1016f1",
               "retrieved_at": "2026-12-25T05:55:58.570393+00:00",
               "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261130&type=day&response=json"
+            },
+            {
+              "date": "2026-12-01",
+              "sha256": "f7fa54936959f10725b5bd936a51567d2632738c24645a7d0555aa3c088b60d7",
+              "retrieved_at": "2026-12-25T05:55:58.490237+00:00",
+              "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261201&type=day&response=json"
             }
           ],
           "foreign_dealer_reported_periods": 20,
           "foreign_dealer_net": 0.0,
-          "foreign_including_dealers_net": -1013859186442.0
+          "foreign_including_dealers_net": -904791780439.0
         },
         "prior_equivalent": null,
         "speed_change_per_natural_day": null,
@@ -3758,14 +4839,8 @@
         "excluded_confirmed_closures": [
           "2026-12-25"
         ],
-        "expected_latest_session": "2026-12-29",
+        "expected_latest_session": "2026-12-30",
         "evidence": [
-          {
-            "date": "2026-12-01",
-            "sha256": "f7fa54936959f10725b5bd936a51567d2632738c24645a7d0555aa3c088b60d7",
-            "retrieved_at": "2026-12-25T05:55:58.490237+00:00",
-            "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261201&type=day&response=json"
-          },
           {
             "date": "2026-12-02",
             "sha256": "3ebc5306de1f76e1c6b3dbe9dfe012d5040d0b4708a8407a7e07daf629b3f490",
@@ -3879,6 +4954,12 @@
             "sha256": "51c996358782bd9a5fc50082b10bb28a24906bf01c4cec2e9ffe9a957b8db1bc",
             "retrieved_at": "2026-12-30T06:13:52.512268+00:00",
             "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261229&type=day&response=json"
+          },
+          {
+            "date": "2026-12-30",
+            "sha256": "6a4e26b744a8ab3170ec13b1bcfb207912cb0b24753f4833c6b76e91cd047c2e",
+            "retrieved_at": "2026-12-31T01:58:32.248774+00:00",
+            "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261230&type=day&response=json"
           }
         ],
         "foreign_dealer_reported_periods": 19,
@@ -3933,14 +5014,15 @@
       "session_time_note": "Regular local close/auction upper bound; early-close exact minute not verified. Only after 30-minute buffer.",
       "status": "reported",
       "source_scope": "Yahoo Finance cash index historical daily quote; secondary; not ETF or actual flow",
-      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EHSI?period1=1796883239&period2=1798611239&interval=1d&includePrePost=false",
-      "retrieved_at": "2026-12-30T06:13:59.858512+00:00",
-      "sha256": "655f994d79506872eef8352a8cfc76a85e341b0c83ec0666692122c3d11b567e",
-      "expected_latest_weekday": "2026-12-29",
-      "expected_latest_session": "2026-12-29",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EHSI?period1=1796954318&period2=1798682318&interval=1d&includePrePost=false",
+      "retrieved_at": "2026-12-31T01:58:38.738286+00:00",
+      "sha256": "d7705683a90da46e02cf278550ccc0f04a89a78782b84ac52fe022d9b541d63f",
+      "expected_latest_weekday": "2026-12-30",
+      "expected_latest_session": "2026-12-30",
       "calendar_confirmed_closures": {},
       "calendar_note": "Cash-equity weekdays minus explicit verified exchange closures; no inferred holidays. Legacy expected_latest_weekday is the expected cash session.",
-      "calendar_screen": "date_matches_expected_weekday"
+      "calendar_screen": "older_than_expected_weekday_holiday_or_lag_unverified",
+      "route_errors": {}
     },
     {
       "market": "Mainland China",
@@ -3957,14 +5039,15 @@
       "session_time_note": "Regular local close/auction upper bound; early-close exact minute not verified. Only after 30-minute buffer.",
       "status": "reported",
       "source_scope": "Yahoo Finance cash index historical daily quote; secondary; not ETF or actual flow",
-      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/000001.SS?period1=1796883239&period2=1798611239&interval=1d&includePrePost=false",
-      "retrieved_at": "2026-12-30T06:13:59.819049+00:00",
-      "sha256": "6207158f13671d5dccf9c46be8853a1706d7294aed4833df30e48ec9c88073da",
-      "expected_latest_weekday": "2026-12-29",
-      "expected_latest_session": "2026-12-29",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/000001.SS?period1=1796954318&period2=1798682318&interval=1d&includePrePost=false",
+      "retrieved_at": "2026-12-31T01:58:38.737054+00:00",
+      "sha256": "1f19ffece99f6bf6a9b09c48e4990a641a4cd528fac7ea32c319849abafed34a",
+      "expected_latest_weekday": "2026-12-30",
+      "expected_latest_session": "2026-12-30",
       "calendar_confirmed_closures": {},
       "calendar_note": "Cash-equity weekdays minus explicit verified exchange closures; no inferred holidays. Legacy expected_latest_weekday is the expected cash session.",
-      "calendar_screen": "date_matches_expected_weekday"
+      "calendar_screen": "older_than_expected_weekday_holiday_or_lag_unverified",
+      "route_errors": {}
     },
     {
       "market": "South Korea",
@@ -3981,14 +5064,15 @@
       "session_time_note": "Regular local close/auction upper bound; early-close exact minute not verified. Only after 30-minute buffer.",
       "status": "reported",
       "source_scope": "Yahoo Finance cash index historical daily quote; secondary; not ETF or actual flow",
-      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11?period1=1796883239&period2=1798611239&interval=1d&includePrePost=false",
-      "retrieved_at": "2026-12-30T06:13:59.785209+00:00",
-      "sha256": "7e951baec717bad1e391f305aacded38b4069848b145acbc14b2a7d9e58f982b",
-      "expected_latest_weekday": "2026-12-29",
-      "expected_latest_session": "2026-12-29",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11?period1=1796954318&period2=1798682318&interval=1d&includePrePost=false",
+      "retrieved_at": "2026-12-31T01:58:38.729662+00:00",
+      "sha256": "11351c8e8390351c6248a084a72988c02b84dd0f8134fa4f6d4e618c69339c13",
+      "expected_latest_weekday": "2026-12-30",
+      "expected_latest_session": "2026-12-30",
       "calendar_confirmed_closures": {},
       "calendar_note": "Cash-equity weekdays minus explicit verified exchange closures; no inferred holidays. Legacy expected_latest_weekday is the expected cash session.",
-      "calendar_screen": "date_matches_expected_weekday"
+      "calendar_screen": "older_than_expected_weekday_holiday_or_lag_unverified",
+      "route_errors": {}
     },
     {
       "market": "Taiwan",
@@ -3996,23 +5080,24 @@
       "index": "TAIEX",
       "currency": "TWD",
       "unit": "index points",
-      "observation_date": "2026-12-30",
-      "value": 39075.91015625,
-      "previous_observation_date": "2026-12-29",
-      "previous_value": 38774.44140625,
-      "change_pct": 0.7774934700965241,
-      "session_close_regular_bound": "2026-12-30T13:30:00+08:00",
+      "observation_date": "2026-12-29",
+      "value": 38774.44140625,
+      "previous_observation_date": "2026-12-28",
+      "previous_value": 37870.33984375,
+      "change_pct": 2.3873605735524217,
+      "session_close_regular_bound": "2026-12-29T13:30:00+08:00",
       "session_time_note": "Regular local close/auction upper bound; early-close exact minute not verified. Only after 30-minute buffer.",
       "status": "reported",
       "source_scope": "Yahoo Finance cash index historical daily quote; secondary; not ETF or actual flow",
-      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETWII?period1=1796883239&period2=1798611239&interval=1d&includePrePost=false",
-      "retrieved_at": "2026-12-30T06:13:59.788772+00:00",
-      "sha256": "2c82f684e96e16f1760ec797a5554d30457b98297678d61505eb3667e923e9fd",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETWII?period1=1796954318&period2=1798682318&interval=1d&includePrePost=false",
+      "retrieved_at": "2026-12-31T01:58:38.728270+00:00",
+      "sha256": "2c31c8e29baf110041499ba619c8178d76dce5449bea54e72bc46699531ae6fa",
       "expected_latest_weekday": "2026-12-30",
       "expected_latest_session": "2026-12-30",
       "calendar_confirmed_closures": {},
       "calendar_note": "Cash-equity weekdays minus explicit verified exchange closures; no inferred holidays. Legacy expected_latest_weekday is the expected cash session.",
-      "calendar_screen": "date_matches_expected_weekday"
+      "calendar_screen": "older_than_expected_weekday_holiday_or_lag_unverified",
+      "route_errors": {}
     },
     {
       "market": "Japan",
@@ -4029,14 +5114,15 @@
       "session_time_note": "Regular local close/auction upper bound; early-close exact minute not verified. Only after 30-minute buffer.",
       "status": "reported",
       "source_scope": "Yahoo Finance cash index historical daily quote; secondary; not ETF or actual flow",
-      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EN225?period1=1796883239&period2=1798611239&interval=1d&includePrePost=false",
-      "retrieved_at": "2026-12-30T06:13:59.777369+00:00",
-      "sha256": "c59b5822cc2a0f6e55a33d4da269cc5efa4081c686d3be9dcd588ab6243f9d7f",
-      "expected_latest_weekday": "2026-12-29",
-      "expected_latest_session": "2026-12-29",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EN225?period1=1796954318&period2=1798682318&interval=1d&includePrePost=false",
+      "retrieved_at": "2026-12-31T01:58:38.732344+00:00",
+      "sha256": "e68877f2b712594deb0cdc74e351e6a427e47394852e83c98f7b096758fee74b",
+      "expected_latest_weekday": "2026-12-30",
+      "expected_latest_session": "2026-12-30",
       "calendar_confirmed_closures": {},
       "calendar_note": "Cash-equity weekdays minus explicit verified exchange closures; no inferred holidays. Legacy expected_latest_weekday is the expected cash session.",
-      "calendar_screen": "date_matches_expected_weekday"
+      "calendar_screen": "older_than_expected_weekday_holiday_or_lag_unverified",
+      "route_errors": {}
     }
   ]
 }
