@@ -2,6 +2,13 @@
   "schema": "glt-v2.2-packet-receipts-v1",
   "receipts": [
     {
+      "packet_commit_sha": "34595d14779b1aab13f024bdec2ca284dc6400be",
+      "packet_generated_at_utc": "2026-12-31T06:13:02.367206+00:00",
+      "available_by_utc": "2026-12-31T06:13:04.269840+00:00",
+      "proof_type": "remote_ref_verified_after_push",
+      "workflow_run_id": "52914020272"
+    },
+    {
       "packet_commit_sha": "d18938aff066e60229729050978e73a9733ddb9f",
       "packet_generated_at_utc": "2026-12-31T01:58:38.958666+00:00",
       "available_by_utc": "2026-12-31T01:58:40.637667+00:00",
@@ -77,13 +84,6 @@
       "available_by_utc": "2026-12-26T02:10:19.686756+00:00",
       "proof_type": "remote_ref_verified_after_push",
       "workflow_run_id": "51881982709"
-    },
-    {
-      "packet_commit_sha": "a5bb3897b0bd24545e659606edbd2d727b1e2fac",
-      "packet_generated_at_utc": "2026-12-26T01:49:33.393564+00:00",
-      "available_by_utc": "2026-12-26T01:49:35.606044+00:00",
-      "proof_type": "remote_ref_verified_after_push",
-      "workflow_run_id": "51879616017"
     }
   ]
 }
