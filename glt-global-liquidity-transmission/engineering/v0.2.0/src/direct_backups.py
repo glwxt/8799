@@ -8,6 +8,8 @@ import csv
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date,datetime,timedelta,timezone
 import hashlib
+from http.client import HTTPException
+import math
 import io
 import json
 from pathlib import Path
@@ -25,22 +27,64 @@ def fetch(url):
 def row(day,value,unit,scope,url,raw,stamp):
     if value is None:raise ValueError("no numeric observation")
     return {"status":"reported","observation_date":date.fromisoformat(day).isoformat(),"value":float(value),"unit":unit,"scope":scope,"source_url":url,"sha256":hashlib.sha256(raw).hexdigest(),"retrieved_at":stamp,"source_release_timestamp_verified":False}
-def treasury(real,today):
-    name="daily_treasury_real_yield_curve" if real else "daily_treasury_yield_curve"
-    field="field_tdr_date_value_month"
-    url="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?"+urlencode({"data":name,field:today.strftime("%Y%m")})
-    raw,stamp=fetch(url)
-    data=[]
-    for p in ET.fromstring(raw).iter():
-        if p.tag.split("}")[-1]!="properties":continue
-        values={x.tag.split("}")[-1]:x.text for x in p}
-        d=values.get("NEW_DATE","")[:10]
-        v=values.get("TC_10YEAR" if real else "BC_10YEAR")
-        if d and v not in (None,""):
-            data.append((d,float(v)))
-    if not data:raise ValueError("no valid Treasury 10y points")
-    d,v=max(data)
-    return row(d,v,"Percent","Treasury 10-year "+("real" if real else "nominal")+" par constant-maturity yield",url,raw,stamp)
+def _treasury_point(raw, real, month, today):
+    """Only accept the requested series, month and dates through the NY as-of day."""
+    field = "TC_10YEAR" if real else "BC_10YEAR"
+    feed = ET.fromstring(raw)
+    if feed.tag.split("}")[-1] != "feed":
+        raise ValueError("unexpected Treasury XML root")
+    values = {}
+    for p in feed.iter():
+        if p.tag.split("}")[-1] != "properties":
+            continue
+        fields = {x.tag.split("}")[-1]: x.text for x in p}
+        try:
+            day = date.fromisoformat(fields["NEW_DATE"][:10])
+            value = float(fields[field])
+        except (KeyError, TypeError, ValueError):
+            continue
+        if (day <= today and day.weekday() < 5
+                and day.strftime("%Y%m") == month and math.isfinite(value)):
+            values.setdefault(day, set()).add(value)
+    if not values:
+        return None
+    day = max(values)
+    if len(values[day]) != 1:
+        raise ValueError("conflicting Treasury points")
+    return day.isoformat(), next(iter(values[day]))
+
+
+def treasury(real, today):
+    """Return dated evidence, not a decision that a prior-month row is current."""
+    name = "daily_treasury_real_yield_curve" if real else "daily_treasury_yield_curve"
+    scope = "Treasury 10-year " + ("real" if real else "nominal") + " par constant-maturity yield"
+    previous = today.replace(day=1) - timedelta(days=1)
+    attempts = []
+    for period in (today, previous):
+        month = period.strftime("%Y%m")
+        url = "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?" + urlencode(
+            {"data": name, "field_tdr_date_value_month": month})
+        attempt = {"month": month, "source_url": url}
+        try:
+            raw, stamp = fetch(url)
+            attempt.update(retrieved_at=stamp, sha256=hashlib.sha256(raw).hexdigest())
+            point = _treasury_point(raw, real, month, today)
+        except (OSError, HTTPException, ValueError, ET.ParseError, LookupError) as exc:
+            attempt["reason"] = type(exc).__name__ + ": " + str(exc)[:100]
+        else:
+            if point is not None:
+                result = row(*point, "Percent", scope, url, raw, stamp)
+                if attempts:
+                    result["prior_month_fallback"] = attempts[0]
+                    result["requires_calendar_check"] = True
+                return result
+            # An empty Atom feed around a market holiday is not a transport failure.
+            attempt["reason"] = "no_eligible_point"
+        attempts.append(attempt)
+    raise ValueError("no valid Treasury 10y points: " + "; ".join(
+        a["month"] + " " + a["reason"] for a in attempts))
+
+
 def cboe(today):
     url="https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
     raw,stamp=fetch(url)
@@ -78,7 +122,11 @@ def collect():
     with ThreadPoolExecutor(max_workers=4) as ex:
         jobs={k:ex.submit(f) for k,f in routes.items()}
         for k,f in jobs.items():
-            try:observations[k]=f.result()
+            try:
+                observations[k] = f.result()
+                fallback = observations[k].get("prior_month_fallback")
+                if fallback and fallback["reason"] != "no_eligible_point":
+                    errors[k] = fallback["month"] + " " + fallback["reason"]
             except Exception as exc:errors[k]=type(exc).__name__+": "+str(exc)[:180]
     return {"observations":observations,"errors":errors}
 def main():
