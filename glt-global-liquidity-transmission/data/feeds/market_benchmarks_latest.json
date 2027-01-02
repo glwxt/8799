@@ -1,7 +1,7 @@
 {
   "schema": "glt-asia-index-benchmarks-v1",
-  "started_at": "2027-01-01T06:47:54.560006+00:00",
-  "finished_at": "2027-01-01T06:47:54.636408+00:00",
+  "started_at": "2027-01-02T02:14:18.139294+00:00",
+  "finished_at": "2027-01-02T02:14:18.212315+00:00",
   "note": "Completed observed index closes only; latest cash calendar eligibility uses explicit year-end closures, otherwise weekdays; report cutoff must be checked. A missing session does not prove a holiday. Previous is prior observed source row, not necessarily adjacent verified session; check date before use. Values are price benchmarks, not cash flow.",
   "observations": [
     {
@@ -19,12 +19,14 @@
       "session_time_note": "Regular local close/auction upper bound; early-close exact minute not verified. Only after 30-minute buffer.",
       "status": "reported",
       "source_scope": "Yahoo Finance cash index historical daily quote; secondary; not ETF or actual flow",
-      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EHSI?period1=1797058074&period2=1798786074&interval=1d&includePrePost=false",
-      "retrieved_at": "2027-01-01T06:47:54.621959+00:00",
-      "sha256": "ad1b1614fe87dbb9defef5732276f987fda220369e21e8682e36ee9695328e6f",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EHSI?period1=1797128058&period2=1798856058&interval=1d&includePrePost=false",
+      "retrieved_at": "2027-01-02T02:14:18.210482+00:00",
+      "sha256": "9a894d857829a7a0899c8b0b35e844b91c68aa34d0159175036440cb248cf463",
       "expected_latest_weekday": "2026-12-31",
       "expected_latest_session": "2026-12-31",
-      "calendar_confirmed_closures": {},
+      "calendar_confirmed_closures": {
+        "2027-01-01": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/cc_SEHK_CT_077_2026.pdf#page=1"
+      },
       "calendar_note": "Cash-equity weekdays minus explicit verified exchange closures; no inferred holidays. Legacy expected_latest_weekday is the expected cash session.",
       "calendar_screen": "date_matches_expected_weekday"
     },
@@ -43,12 +45,14 @@
       "session_time_note": "Regular local close/auction upper bound; early-close exact minute not verified. Only after 30-minute buffer.",
       "status": "reported",
       "source_scope": "Yahoo Finance cash index historical daily quote; secondary; not ETF or actual flow",
-      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/000001.SS?period1=1797058074&period2=1798786074&interval=1d&includePrePost=false",
-      "retrieved_at": "2027-01-01T06:47:54.628922+00:00",
-      "sha256": "997cbdfd3d5e83cc7747885d8854eee179a511e29aee75f857c6baab0a16472e",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/000001.SS?period1=1797128058&period2=1798856058&interval=1d&includePrePost=false",
+      "retrieved_at": "2027-01-02T02:14:18.207117+00:00",
+      "sha256": "fd2865d206deb8b2136856a2b37f0e72965721741c55136ef8ee8a844dd42e5d",
       "expected_latest_weekday": "2026-12-31",
       "expected_latest_session": "2026-12-31",
-      "calendar_confirmed_closures": {},
+      "calendar_confirmed_closures": {
+        "2027-01-01": "https://www.sse.com.cn/disclosure/dealinstruc/closed/"
+      },
       "calendar_note": "Cash-equity weekdays minus explicit verified exchange closures; no inferred holidays. Legacy expected_latest_weekday is the expected cash session.",
       "calendar_screen": "date_matches_expected_weekday"
     },
@@ -67,12 +71,13 @@
       "session_time_note": "Regular local close/auction upper bound; early-close exact minute not verified. Only after 30-minute buffer.",
       "status": "reported",
       "source_scope": "Yahoo Finance cash index historical daily quote; secondary; not ETF or actual flow",
-      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11?period1=1797058074&period2=1798786074&interval=1d&includePrePost=false",
-      "retrieved_at": "2027-01-01T06:47:54.620492+00:00",
-      "sha256": "8599a571539df312165605c705e4d9b0eae9b3c57bcc5287f76b7642b6aa7bfe",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11?period1=1797128058&period2=1798856058&interval=1d&includePrePost=false",
+      "retrieved_at": "2027-01-02T02:14:18.209529+00:00",
+      "sha256": "7fec55df06da9467cedfdeed8460dc9cbfc2cfeb831ec6a993fe447bb6191e69",
       "expected_latest_weekday": "2026-12-30",
       "expected_latest_session": "2026-12-30",
       "calendar_confirmed_closures": {
+        "2027-01-01": "https://kind.krx.co.kr/external/2026/12/17/000119/20261216003059/99303.htm",
         "2026-12-31": "https://kind.krx.co.kr/external/2026/12/17/000119/20261216003059/99303.htm"
       },
       "calendar_note": "Cash-equity weekdays minus explicit verified exchange closures; no inferred holidays. Legacy expected_latest_weekday is the expected cash session.",
@@ -93,9 +98,9 @@
       "session_time_note": "Regular local close/auction upper bound; early-close exact minute not verified. Only after 30-minute buffer.",
       "status": "reported",
       "source_scope": "Yahoo Finance cash index historical daily quote; secondary; not ETF or actual flow",
-      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETWII?period1=1797058074&period2=1798786074&interval=1d&includePrePost=false",
-      "retrieved_at": "2027-01-01T06:47:54.636042+00:00",
-      "sha256": "4920f1348fbe545a3f380b1e7922ae961c2abf026765df6994cfe3771b1ea805",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETWII?period1=1797128058&period2=1798856058&interval=1d&includePrePost=false",
+      "retrieved_at": "2027-01-02T02:14:18.211862+00:00",
+      "sha256": "b3d48736ee93fe1297a76f707d1ecb9d923eac3b61500e4b8a5729eb14a03d32",
       "expected_latest_weekday": "2026-12-31",
       "expected_latest_session": "2026-12-31",
       "calendar_confirmed_closures": {
@@ -119,12 +124,13 @@
       "session_time_note": "Regular local close/auction upper bound; early-close exact minute not verified. Only after 30-minute buffer.",
       "status": "reported",
       "source_scope": "Yahoo Finance cash index historical daily quote; secondary; not ETF or actual flow",
-      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EN225?period1=1797058074&period2=1798786074&interval=1d&includePrePost=false",
-      "retrieved_at": "2027-01-01T06:47:54.622726+00:00",
-      "sha256": "a081e2939b73e5039f538a309445f1592d7f8534d16f03b90bcfb9a918eccb0f",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EN225?period1=1797128058&period2=1798856058&interval=1d&includePrePost=false",
+      "retrieved_at": "2027-01-02T02:14:18.210913+00:00",
+      "sha256": "52b0e1ca1103bcf7e72cfeec5c3e50bcd95ecef35504d0bf6c0de3f4ca7f070d",
       "expected_latest_weekday": "2026-12-30",
       "expected_latest_session": "2026-12-30",
       "calendar_confirmed_closures": {
+        "2027-01-01": "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/",
         "2026-12-31": "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/"
       },
       "calendar_note": "Cash-equity weekdays minus explicit verified exchange closures; no inferred holidays. Legacy expected_latest_weekday is the expected cash session.",
