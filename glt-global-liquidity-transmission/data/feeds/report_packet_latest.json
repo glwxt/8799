@@ -1,35 +1,35 @@
 {
   "schema": "glt-v2.2-report-evidence-v1",
-  "generated_at": "2027-01-02T02:14:18.309342+00:00",
+  "generated_at": "2027-01-02T06:02:22.463032+00:00",
   "note": "Raw evidence only; validate source time, cutoff, observation period, coverage and freshness independently. Not scores or actual ETF flows from pressure.",
   "source_files": {
     "fred": {
       "path": "fred_latest.json",
-      "sha256": "77e6eea4588e9993b6bb251f59483bd5c6389b5155a173be54995c7ec33656cd"
+      "sha256": "6fc04bf590bb49de69c029a8ab096c5f32333ddbb4bbf301e9b3f36f3e0ca017"
     },
     "official": {
       "path": "official_latest.json",
-      "sha256": "691c26ddb64882dccd88795a5df3f9f88a1fd70d3c3093ff39ee978e4b74706b"
+      "sha256": "20346b899e02fe0fdf84586ca6c8b181c794c443ce3635afe6c40dea98d4d852"
     },
     "flows": {
       "path": "l4_scheduled_latest.json",
-      "sha256": "2fd7778455989a5776d10d60b77ffb1b56f3e82f22c3404c546a9897351e23c5"
+      "sha256": "b6b9bd047b20e45b5a15c0301cab3f4f2501f1cf6a2bbe5f8ec6e6582b32eeaf"
     },
     "pressure": {
       "path": "pressure_latest.json",
-      "sha256": "9e0be74e841cd0a8af3e20a5d467066090bfa8af4eb76a8eba4c6c53a5e74eca"
+      "sha256": "5f3e0d1454efcacb73942c6975b6414239faf3692b3464beb5fbe477b6d35640"
     },
     "benchmarks": {
       "path": "market_benchmarks_latest.json",
-      "sha256": "e8557b25f25ca683d1bb2929140def814e0cc34d961ecc0c3cacbf55e7d12d52"
+      "sha256": "f465c5bd431e12b406f0eaaf73b6f54c575826f5c8e10e727914a84821b61693"
     }
   },
   "data": {
     "fred": {
       "schema": "glt-fred-evidence-summary-v1",
-      "data_retrieved_at_utc": "2027-01-02T02:13:51.217371+00:00",
-      "data_retrieved_at_taipei": "2027-01-02T10:13:51.217371+08:00",
-      "generated_at_utc": "2027-01-02T02:13:54.351284+00:00",
+      "data_retrieved_at_utc": "2027-01-02T06:01:54.712649+00:00",
+      "data_retrieved_at_taipei": "2027-01-02T14:01:54.712649+08:00",
+      "generated_at_utc": "2027-01-02T06:01:58.496778+00:00",
       "collection_status": "OK",
       "expected_series": 10,
       "success_count": 10,
@@ -43,7 +43,7 @@
           "unit": "Millions of USD",
           "frequency": "weekly",
           "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=WRESBAL&file_type=json&observation_start=2026-12-12&observation_end=2027-01-02",
-          "retrieved_at_utc": "2027-01-02T02:13:51.723760+00:00",
+          "retrieved_at_utc": "2027-01-02T06:01:54.980327+00:00",
           "release_timestamp_verified": false,
           "historical_vintage_verified": false
         },
@@ -54,7 +54,7 @@
           "unit": "Millions of USD",
           "frequency": "weekly",
           "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=WALCL&file_type=json&observation_start=2026-12-12&observation_end=2027-01-02",
-          "retrieved_at_utc": "2027-01-02T02:13:52.008889+00:00",
+          "retrieved_at_utc": "2027-01-02T06:01:55.691420+00:00",
           "release_timestamp_verified": false,
           "historical_vintage_verified": false
         },
@@ -65,7 +65,7 @@
           "unit": "Billions of USD",
           "frequency": "daily",
           "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=RRPONTSYD&file_type=json&observation_start=2026-12-12&observation_end=2027-01-02",
-          "retrieved_at_utc": "2027-01-02T02:13:52.250125+00:00",
+          "retrieved_at_utc": "2027-01-02T06:01:55.983800+00:00",
           "release_timestamp_verified": false,
           "historical_vintage_verified": false
         },
@@ -76,7 +76,7 @@
           "unit": "Percent",
           "frequency": "daily",
           "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=DFII10&file_type=json&observation_start=2026-12-12&observation_end=2027-01-02",
-          "retrieved_at_utc": "2027-01-02T02:13:52.504259+00:00",
+          "retrieved_at_utc": "2027-01-02T06:01:56.186812+00:00",
           "release_timestamp_verified": false,
           "historical_vintage_verified": false
         },
@@ -87,7 +87,7 @@
           "unit": "Percent",
           "frequency": "daily",
           "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS10&file_type=json&observation_start=2026-12-12&observation_end=2027-01-02",
-          "retrieved_at_utc": "2027-01-02T02:13:52.757066+00:00",
+          "retrieved_at_utc": "2027-01-02T06:01:56.409520+00:00",
           "release_timestamp_verified": false,
           "historical_vintage_verified": false
         },
@@ -98,7 +98,7 @@
           "unit": "Percent",
           "frequency": "daily",
           "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=BAMLH0A0HYM2&file_type=json&observation_start=2026-12-12&observation_end=2027-01-02",
-          "retrieved_at_utc": "2027-01-02T02:13:53.030854+00:00",
+          "retrieved_at_utc": "2027-01-02T06:01:56.881381+00:00",
           "release_timestamp_verified": false,
           "historical_vintage_verified": false
         },
@@ -109,7 +109,7 @@
           "unit": "Percent",
           "frequency": "daily",
           "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=VIXCLS&file_type=json&observation_start=2026-12-12&observation_end=2027-01-02",
-          "retrieved_at_utc": "2027-01-02T02:13:53.423787+00:00",
+          "retrieved_at_utc": "2027-01-02T06:01:57.155848+00:00",
           "release_timestamp_verified": false,
           "historical_vintage_verified": false
         },
@@ -120,7 +120,7 @@
           "unit": "Millions of USD",
           "frequency": "weekly",
           "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=SWPT&file_type=json&observation_start=2026-12-12&observation_end=2027-01-02",
-          "retrieved_at_utc": "2027-01-02T02:13:53.731430+00:00",
+          "retrieved_at_utc": "2027-01-02T06:01:57.575022+00:00",
           "release_timestamp_verified": false,
           "historical_vintage_verified": false
         },
@@ -131,7 +131,7 @@
           "unit": "Percent",
           "frequency": "daily",
           "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=SOFR&file_type=json&observation_start=2026-12-12&observation_end=2027-01-02",
-          "retrieved_at_utc": "2027-01-02T02:13:54.010278+00:00",
+          "retrieved_at_utc": "2027-01-02T06:01:58.169371+00:00",
           "release_timestamp_verified": false,
           "historical_vintage_verified": false
         },
@@ -142,14 +142,14 @@
           "unit": "Percent",
           "frequency": "daily",
           "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=IORB&file_type=json&observation_start=2026-12-12&observation_end=2027-01-02",
-          "retrieved_at_utc": "2027-01-02T02:13:54.258931+00:00",
+          "retrieved_at_utc": "2027-01-02T06:01:58.408891+00:00",
           "release_timestamp_verified": false,
           "historical_vintage_verified": false
         }
       }
     },
     "official": {
-      "started_at": "2027-01-02T10:13:54.426830+08:00",
+      "started_at": "2027-01-02T14:01:58.568347+08:00",
       "errors": {},
       "source_release_timestamps_verified": false,
       "observations": {
@@ -159,7 +159,7 @@
           "unit": "USD millions",
           "scope": "Treasury DTS Table I closing balance",
           "source_url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/operating_cash_balance?filter=record_date%3Agte%3A2026-12-26%2Crecord_date%3Alte%3A2027-01-02&sort=-record_date&page%5Bsize%5D=100",
-          "retrieved_at": "2027-01-02T10:13:54.708958+08:00",
+          "retrieved_at": "2027-01-02T14:01:58.755305+08:00",
           "sha256": "66cda5e06f00f9452af374630693a802cacfe335c556a46da7142eef39d7f217"
         },
         "TWSE_FOREIGN_NET": {
@@ -168,7 +168,7 @@
           "unit": "TWD",
           "scope": "外資及陸資(不含外資自營商)",
           "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261231&type=day&response=json",
-          "retrieved_at": "2027-01-02T10:13:56.291489+08:00",
+          "retrieved_at": "2027-01-02T14:02:00.473686+08:00",
           "purchases": 189150952278,
           "sales": 210622199264,
           "sha256": "1821fc7f306aa7ba9cae1e6da63ded38dbbc25d3cf624641c2b350f5d9b9e9d5"
@@ -177,11 +177,11 @@
     },
     "flows": {
       "schema": "glt-l4-scheduled-evidence-v1",
-      "started_at": "2027-01-02T02:14:05.400334+00:00",
+      "started_at": "2027-01-02T06:02:12.398160+00:00",
       "errors": {
         "ici": "https://www.ici.org/research/stats/etf_flows: HTTPError: HTTP Error 403: Forbidden; https://www.iciglobal.org/research/stats/etf_flows: HTTPError: HTTP Error 403: Forbidden; https://www.ici.org/etf_flows_data_2027.xls: HTTPError: HTTP Error 403: Forbidden; https://www.iciglobal.org/etf_flows_data_2027.xls: HTTPError: HTTP Error 403: Forbidden",
         "asia_Hong_Kong": "2026-12-16: ValueError: substring not found; 2026-12-03: ValueError: substring not found; 2026-11-27: ValueError: substring not found",
-        "asia_Mainland_China": "2026-11-27: ValueError: same-day or previous verified-session NAV absent; do not bridge gap; 2026-11-26: ValueError: same-day or previous verified-session NAV absent; do not bridge gap; 2026-11-25: ValueError: same-day or previous verified-session NAV absent; do not bridge gap; 2026-11-24: ValueError: same-day or previous verified-session NAV absent; do not bridge gap; 2026-11-23: ValueError: same-day or previous verified-session NAV absent; do not bridge gap; 2026-11-20: ValueError: same-day or previous verified-session NAV absent; do not bridge gap; 2026-11-19: ValueError: same-day or previous verified-session NAV absent; do not bridge gap"
+        "asia_Mainland_China": "newest observation carried from prior verified retrieval; 2026-12-31: HTTPError: HTTP Error 403: Forbidden"
       },
       "wgc_recent_verified_versions": [
         {
@@ -213,7 +213,7 @@
           "unit": "USD millions",
           "scope": "US spot bitcoin ETFs covered by Farside",
           "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-          "retrieved_at": "2027-01-02T02:14:06.831637+00:00",
+          "retrieved_at": "2027-01-02T06:02:13.583823+00:00",
           "status": "complete",
           "reported_funds": 12,
           "expected_funds": 12,
@@ -231,7 +231,7 @@
             "GBTC",
             "BTC"
           ],
-          "sha256": "cb6f13cfd7e2816dfbedca635b112dba04c5003fcb73f541b82a3dcca2e35bed"
+          "sha256": "79ee412ad40cd5297f07ec23e3de8ed7848b24e9bdbdb69ac808a796d3dac51c"
         },
         {
           "indicator": "btc_flow",
@@ -242,7 +242,7 @@
           "unit": "USD millions",
           "scope": "US spot bitcoin ETFs covered by Farside",
           "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-          "retrieved_at": "2027-01-02T02:14:06.831637+00:00",
+          "retrieved_at": "2027-01-02T06:02:13.583823+00:00",
           "status": "missing_funds",
           "reported_funds": 11,
           "expected_funds": 12,
@@ -260,7 +260,7 @@
             "GBTC",
             "BTC"
           ],
-          "sha256": "cb6f13cfd7e2816dfbedca635b112dba04c5003fcb73f541b82a3dcca2e35bed"
+          "sha256": "79ee412ad40cd5297f07ec23e3de8ed7848b24e9bdbdb69ac808a796d3dac51c"
         },
         {
           "indicator": "asia_equity_flow",
@@ -272,7 +272,7 @@
           "unit": "JPY",
           "scope": "JPX Tokyo and Nagoya markets aggregate, foreign institutions and individuals",
           "source_url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/q9bvm90000002zve-att/stock_1_w_20261214_20261218.xlsx",
-          "retrieved_at": "2027-01-02T02:14:08.117859+00:00",
+          "retrieved_at": "2027-01-02T06:02:14.572449+00:00",
           "status": "reported",
           "published_at": null,
           "purchases": 27990842488000,
@@ -288,7 +288,7 @@
           "unit": "USD millions",
           "scope": "WGC global physically backed gold ETF flow estimate",
           "source_url": "https://www.gold.org/download/file/21490/WMM_21_Dec_2026_Twice_the_fun.pdf",
-          "retrieved_at": "2027-01-02T02:14:10.877661+00:00",
+          "retrieved_at": "2027-01-02T06:02:17.380753+00:00",
           "status": "reported_estimate",
           "published_at": "2026-12-21T12:00:00+00:00",
           "source_page": 16,
@@ -309,7 +309,7 @@
           "unit": "HKD millions",
           "scope": "HKEX Shanghai and Shenzhen Southbound Stock Connect only",
           "source_url": "https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261231e.js",
-          "retrieved_at": "2027-01-02T02:14:11.296208+00:00",
+          "retrieved_at": "2027-01-02T06:02:17.510665+00:00",
           "status": "reported",
           "published_at": null,
           "source_page": "https://www.hkex.com.hk/Mutual-Market/Stock-Connect/Statistics/Daily-Statistics?sc_lang=en",
@@ -340,13 +340,13 @@
           "unit": "KRW",
           "scope": "KRX KOSPI (STK) stocks; foreign investors plus other foreigners",
           "source_url": "https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd",
-          "retrieved_at": "2027-01-02T02:14:11.350318+00:00",
+          "retrieved_at": "2027-01-02T06:02:17.625343+00:00",
           "status": "reported",
           "published_at": null,
           "source_page": "https://data.krx.co.kr/contents/MDC/MDI/outerLoader/index.cmd?screenId=MDCSTAT022",
           "purchases": 3540091095995,
           "sales": 3783184821635,
-          "sha256": "e9ac9dc0e1365b9084f238a04c79990812e307066fc05b01b8bc772f3b3d542b",
+          "sha256": "24ef3323c4ad09cf6c5e7a43ec7f8e9a2d0a34537be777d60c639b58a0404739",
           "coverage_key": "KRX_STK_FOREIGN_V1",
           "query_date": "20261230",
           "request_bld": "dbms/MDC_OUT/STAT/standard/MDCSTAT02201_OUT"
@@ -392,7 +392,7 @@
           "unit": "TWD",
           "scope": "外資及陸資(不含外資自營商)",
           "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261231&type=day&response=json",
-          "retrieved_at": "2027-01-02T02:14:11.595674+00:00",
+          "retrieved_at": "2027-01-02T06:02:18.062965+00:00",
           "status": "reported",
           "published_at": null,
           "purchases": 189150952278,
@@ -404,8 +404,8 @@
     },
     "pressure": {
       "schema": "glt-v2.2-pressure-v1",
-      "started_at": "2027-01-02T02:14:17.504719+00:00",
-      "finished_at": "2027-01-02T02:14:18.048720+00:00",
+      "started_at": "2027-01-02T06:02:21.719229+00:00",
+      "finished_at": "2027-01-02T06:02:22.185964+00:00",
       "complete_count_at_collection": 6,
       "is_actual_fund_flow": false,
       "calendar_source": "https://www.nyse.com/trade/hours-calendars",
@@ -419,7 +419,7 @@
           "status": "reported",
           "observation_date": "2026-12-31",
           "value": 107.44000244140625,
-          "retrieved_at": "2027-01-02T02:14:17.581592+00:00",
+          "retrieved_at": "2027-01-02T06:02:21.818483+00:00",
           "selection_status": "newly_retrieved"
         },
         "DXY_latest_attempt": {
@@ -431,7 +431,7 @@
           "status": "reported",
           "observation_date": "2026-12-31",
           "value": 107.44000244140625,
-          "retrieved_at": "2027-01-02T02:14:17.581592+00:00"
+          "retrieved_at": "2027-01-02T06:02:21.818483+00:00"
         }
       },
       "observations": [
@@ -446,7 +446,7 @@
           "last_session_close": "2026-12-31T16:00:00-05:00",
           "required_bar_count": 5,
           "source_url": "https://api.nasdaq.com/api/quote/UUP/historical?assetclass=etf&fromdate=2026-12-23&todate=2026-12-31&limit=64",
-          "retrieved_at": "2027-01-02T02:14:17.725938+00:00",
+          "retrieved_at": "2027-01-02T06:02:21.988123+00:00",
           "status": "complete",
           "buy_pressure_usd": 169261176.47493672,
           "sell_pressure_usd": 14187661.035,
@@ -472,7 +472,7 @@
           "last_session_close": "2026-12-31T16:00:00-05:00",
           "required_bar_count": 5,
           "source_url": "https://api.nasdaq.com/api/quote/TLT/historical?assetclass=etf&fromdate=2026-12-23&todate=2026-12-31&limit=64",
-          "retrieved_at": "2027-01-02T02:14:17.724835+00:00",
+          "retrieved_at": "2027-01-02T06:02:21.967569+00:00",
           "status": "complete",
           "buy_pressure_usd": 1023864392.2915452,
           "sell_pressure_usd": 7248094923.873292,
@@ -498,7 +498,7 @@
           "last_session_close": "2026-12-31T16:00:00-05:00",
           "required_bar_count": 5,
           "source_url": "https://api.nasdaq.com/api/quote/SPY/historical?assetclass=etf&fromdate=2026-12-23&todate=2026-12-31&limit=64",
-          "retrieved_at": "2027-01-02T02:14:17.696774+00:00",
+          "retrieved_at": "2027-01-02T06:02:21.911328+00:00",
           "status": "complete",
           "buy_pressure_usd": 39553084461.72369,
           "sell_pressure_usd": 25991050182.380527,
@@ -524,7 +524,7 @@
           "last_session_close": "2026-12-31T16:00:00-05:00",
           "required_bar_count": 10,
           "source_url": "https://api.nasdaq.com/api/quote/GLD/historical?assetclass=etf&fromdate=2026-12-16&todate=2026-12-31&limit=64",
-          "retrieved_at": "2027-01-02T02:14:17.687124+00:00",
+          "retrieved_at": "2027-01-02T06:02:21.989277+00:00",
           "status": "complete",
           "buy_pressure_usd": 3751398623.245191,
           "sell_pressure_usd": 7264491664.330702,
@@ -550,7 +550,7 @@
           "last_session_close": "2026-12-31T16:00:00-05:00",
           "required_bar_count": 5,
           "source_url": "https://api.nasdaq.com/api/quote/USO/historical?assetclass=etf&fromdate=2026-12-23&todate=2026-12-31&limit=64",
-          "retrieved_at": "2027-01-02T02:14:17.713393+00:00",
+          "retrieved_at": "2027-01-02T06:02:21.968471+00:00",
           "status": "complete",
           "buy_pressure_usd": 265152540.519148,
           "sell_pressure_usd": 657022585.0782453,
@@ -576,7 +576,7 @@
           "last_session_close": "2027-01-02T00:00:00+00:00",
           "required_bar_count": 3,
           "source_url": "https://api.binance.us/api/v3/klines?symbol=BTCUSD&interval=1d&startTime=1798502400000&endTime=1798847999999&limit=10",
-          "retrieved_at": "2027-01-02T02:14:18.048143+00:00",
+          "retrieved_at": "2027-01-02T06:02:22.185314+00:00",
           "status": "complete",
           "buy_pressure_usd": 6014891.96682021,
           "sell_pressure_usd": 11815771.891008483,
@@ -595,8 +595,8 @@
     },
     "benchmarks": {
       "schema": "glt-asia-index-benchmarks-v1",
-      "started_at": "2027-01-02T02:14:18.139294+00:00",
-      "finished_at": "2027-01-02T02:14:18.212315+00:00",
+      "started_at": "2027-01-02T06:02:22.281833+00:00",
+      "finished_at": "2027-01-02T06:02:22.360125+00:00",
       "note": "Completed observed index closes only; latest cash calendar eligibility uses explicit year-end closures, otherwise weekdays; report cutoff must be checked. A missing session does not prove a holiday. Previous is prior observed source row, not necessarily adjacent verified session; check date before use. Values are price benchmarks, not cash flow.",
       "observations": [
         {
@@ -614,9 +614,9 @@
           "session_time_note": "Regular local close/auction upper bound; early-close exact minute not verified. Only after 30-minute buffer.",
           "status": "reported",
           "source_scope": "Yahoo Finance cash index historical daily quote; secondary; not ETF or actual flow",
-          "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EHSI?period1=1797128058&period2=1798856058&interval=1d&includePrePost=false",
-          "retrieved_at": "2027-01-02T02:14:18.210482+00:00",
-          "sha256": "9a894d857829a7a0899c8b0b35e844b91c68aa34d0159175036440cb248cf463",
+          "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EHSI?period1=1797141742&period2=1798869742&interval=1d&includePrePost=false",
+          "retrieved_at": "2027-01-02T06:02:22.359746+00:00",
+          "sha256": "9bc8a472970459e7c5c0d4120777287e8aa10a7dca222b05cc4680a29dd4ecb7",
           "expected_latest_weekday": "2026-12-31",
           "expected_latest_session": "2026-12-31",
           "calendar_confirmed_closures": {
@@ -640,9 +640,9 @@
           "session_time_note": "Regular local close/auction upper bound; early-close exact minute not verified. Only after 30-minute buffer.",
           "status": "reported",
           "source_scope": "Yahoo Finance cash index historical daily quote; secondary; not ETF or actual flow",
-          "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/000001.SS?period1=1797128058&period2=1798856058&interval=1d&includePrePost=false",
-          "retrieved_at": "2027-01-02T02:14:18.207117+00:00",
-          "sha256": "fd2865d206deb8b2136856a2b37f0e72965721741c55136ef8ee8a844dd42e5d",
+          "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/000001.SS?period1=1797141742&period2=1798869742&interval=1d&includePrePost=false",
+          "retrieved_at": "2027-01-02T06:02:22.355784+00:00",
+          "sha256": "6a09a62b5909f17d7b78e86c3ed6526e7c51ba367e38e9c2ad1e9a559a288f21",
           "expected_latest_weekday": "2026-12-31",
           "expected_latest_session": "2026-12-31",
           "calendar_confirmed_closures": {
@@ -666,9 +666,9 @@
           "session_time_note": "Regular local close/auction upper bound; early-close exact minute not verified. Only after 30-minute buffer.",
           "status": "reported",
           "source_scope": "Yahoo Finance cash index historical daily quote; secondary; not ETF or actual flow",
-          "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11?period1=1797128058&period2=1798856058&interval=1d&includePrePost=false",
-          "retrieved_at": "2027-01-02T02:14:18.209529+00:00",
-          "sha256": "7fec55df06da9467cedfdeed8460dc9cbfc2cfeb831ec6a993fe447bb6191e69",
+          "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11?period1=1797141742&period2=1798869742&interval=1d&includePrePost=false",
+          "retrieved_at": "2027-01-02T06:02:22.356970+00:00",
+          "sha256": "e26fcddade359df681f0c39aef4119a7c9ed6a67ee2b0fa3664ec906ccdb8a18",
           "expected_latest_weekday": "2026-12-30",
           "expected_latest_session": "2026-12-30",
           "calendar_confirmed_closures": {
@@ -693,9 +693,9 @@
           "session_time_note": "Regular local close/auction upper bound; early-close exact minute not verified. Only after 30-minute buffer.",
           "status": "reported",
           "source_scope": "Yahoo Finance cash index historical daily quote; secondary; not ETF or actual flow",
-          "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETWII?period1=1797128058&period2=1798856058&interval=1d&includePrePost=false",
-          "retrieved_at": "2027-01-02T02:14:18.211862+00:00",
-          "sha256": "b3d48736ee93fe1297a76f707d1ecb9d923eac3b61500e4b8a5729eb14a03d32",
+          "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETWII?period1=1797141742&period2=1798869742&interval=1d&includePrePost=false",
+          "retrieved_at": "2027-01-02T06:02:22.353613+00:00",
+          "sha256": "9e3b53528100afd6a10f57e460bedb0b0fd0ad8ac7888d837a8439f7167b82c1",
           "expected_latest_weekday": "2026-12-31",
           "expected_latest_session": "2026-12-31",
           "calendar_confirmed_closures": {
@@ -719,9 +719,9 @@
           "session_time_note": "Regular local close/auction upper bound; early-close exact minute not verified. Only after 30-minute buffer.",
           "status": "reported",
           "source_scope": "Yahoo Finance cash index historical daily quote; secondary; not ETF or actual flow",
-          "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EN225?period1=1797128058&period2=1798856058&interval=1d&includePrePost=false",
-          "retrieved_at": "2027-01-02T02:14:18.210913+00:00",
-          "sha256": "52b0e1ca1103bcf7e72cfeec5c3e50bcd95ecef35504d0bf6c0de3f4ca7f070d",
+          "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EN225?period1=1797141742&period2=1798869742&interval=1d&includePrePost=false",
+          "retrieved_at": "2027-01-02T06:02:22.352328+00:00",
+          "sha256": "840db07fb09b413bea37fdaf2c5ba1bfea81c24a3aeedcdc43e304df65234839",
           "expected_latest_weekday": "2026-12-30",
           "expected_latest_session": "2026-12-30",
           "calendar_confirmed_closures": {
@@ -750,7 +750,7 @@
         "last_session_close": "2026-12-31T16:00:00-05:00",
         "required_bar_count": 5,
         "source_url": "https://api.nasdaq.com/api/quote/UUP/historical?assetclass=etf&fromdate=2026-12-23&todate=2026-12-31&limit=64",
-        "retrieved_at": "2027-01-02T02:14:17.725938+00:00",
+        "retrieved_at": "2027-01-02T06:02:21.988123+00:00",
         "status": "complete",
         "buy_pressure_usd": 169261176.47493672,
         "sell_pressure_usd": 14187661.035,
@@ -776,7 +776,7 @@
         "last_session_close": "2026-12-31T16:00:00-05:00",
         "required_bar_count": 5,
         "source_url": "https://api.nasdaq.com/api/quote/TLT/historical?assetclass=etf&fromdate=2026-12-23&todate=2026-12-31&limit=64",
-        "retrieved_at": "2027-01-02T02:14:17.724835+00:00",
+        "retrieved_at": "2027-01-02T06:02:21.967569+00:00",
         "status": "complete",
         "buy_pressure_usd": 1023864392.2915452,
         "sell_pressure_usd": 7248094923.873292,
@@ -802,7 +802,7 @@
         "last_session_close": "2026-12-31T16:00:00-05:00",
         "required_bar_count": 5,
         "source_url": "https://api.nasdaq.com/api/quote/SPY/historical?assetclass=etf&fromdate=2026-12-23&todate=2026-12-31&limit=64",
-        "retrieved_at": "2027-01-02T02:14:17.696774+00:00",
+        "retrieved_at": "2027-01-02T06:02:21.911328+00:00",
         "status": "complete",
         "buy_pressure_usd": 39553084461.72369,
         "sell_pressure_usd": 25991050182.380527,
@@ -828,7 +828,7 @@
         "last_session_close": "2026-12-31T16:00:00-05:00",
         "required_bar_count": 10,
         "source_url": "https://api.nasdaq.com/api/quote/GLD/historical?assetclass=etf&fromdate=2026-12-16&todate=2026-12-31&limit=64",
-        "retrieved_at": "2027-01-02T02:14:17.687124+00:00",
+        "retrieved_at": "2027-01-02T06:02:21.989277+00:00",
         "status": "complete",
         "buy_pressure_usd": 3751398623.245191,
         "sell_pressure_usd": 7264491664.330702,
@@ -854,7 +854,7 @@
         "last_session_close": "2026-12-31T16:00:00-05:00",
         "required_bar_count": 5,
         "source_url": "https://api.nasdaq.com/api/quote/USO/historical?assetclass=etf&fromdate=2026-12-23&todate=2026-12-31&limit=64",
-        "retrieved_at": "2027-01-02T02:14:17.713393+00:00",
+        "retrieved_at": "2027-01-02T06:02:21.968471+00:00",
         "status": "complete",
         "buy_pressure_usd": 265152540.519148,
         "sell_pressure_usd": 657022585.0782453,
@@ -880,7 +880,7 @@
         "last_session_close": "2027-01-02T00:00:00+00:00",
         "required_bar_count": 3,
         "source_url": "https://api.binance.us/api/v3/klines?symbol=BTCUSD&interval=1d&startTime=1798502400000&endTime=1798847999999&limit=10",
-        "retrieved_at": "2027-01-02T02:14:18.048143+00:00",
+        "retrieved_at": "2027-01-02T06:02:22.185314+00:00",
         "status": "complete",
         "buy_pressure_usd": 6014891.96682021,
         "sell_pressure_usd": 11815771.891008483,
@@ -1340,7 +1340,7 @@
         "scope": "US spot bitcoin ETFs covered by Farside",
         "unit": "USD millions",
         "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-        "source_vintage": "cb6f13cfd7e2816dfbedca635b112dba04c5003fcb73f541b82a3dcca2e35bed",
+        "source_vintage": "79ee412ad40cd5297f07ec23e3de8ed7848b24e9bdbdb69ac808a796d3dac51c",
         "coverage": {
           "reported_funds": 11,
           "expected_funds": 12
@@ -1369,7 +1369,7 @@
         "scope": "US spot bitcoin ETFs covered by Farside",
         "unit": "USD millions",
         "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-        "source_vintage": "cb6f13cfd7e2816dfbedca635b112dba04c5003fcb73f541b82a3dcca2e35bed",
+        "source_vintage": "79ee412ad40cd5297f07ec23e3de8ed7848b24e9bdbdb69ac808a796d3dac51c",
         "coverage": {
           "reported_funds": 12,
           "expected_funds": 12
@@ -1398,7 +1398,7 @@
         "scope": "US spot bitcoin ETFs covered by Farside",
         "unit": "USD millions",
         "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-        "source_vintage": "cb6f13cfd7e2816dfbedca635b112dba04c5003fcb73f541b82a3dcca2e35bed",
+        "source_vintage": "79ee412ad40cd5297f07ec23e3de8ed7848b24e9bdbdb69ac808a796d3dac51c",
         "coverage": {
           "expected_funds": 12,
           "reported_funds_per_session_min": 11,
@@ -1434,7 +1434,7 @@
         "scope": "US spot bitcoin ETFs covered by Farside",
         "unit": "USD millions",
         "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-        "source_vintage": "cb6f13cfd7e2816dfbedca635b112dba04c5003fcb73f541b82a3dcca2e35bed",
+        "source_vintage": "79ee412ad40cd5297f07ec23e3de8ed7848b24e9bdbdb69ac808a796d3dac51c",
         "coverage": {
           "expected_funds": 12,
           "reported_funds_per_session_min": 11,
@@ -1470,7 +1470,7 @@
         "scope": "US spot bitcoin ETFs covered by Farside",
         "unit": "USD millions",
         "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-        "source_vintage": "cb6f13cfd7e2816dfbedca635b112dba04c5003fcb73f541b82a3dcca2e35bed",
+        "source_vintage": "79ee412ad40cd5297f07ec23e3de8ed7848b24e9bdbdb69ac808a796d3dac51c",
         "coverage": {
           "reported_funds": 12,
           "expected_funds": 12,
@@ -1496,7 +1496,7 @@
           "scope": "US spot bitcoin ETFs covered by Farside",
           "unit": "USD millions",
           "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-          "source_vintage": "cb6f13cfd7e2816dfbedca635b112dba04c5003fcb73f541b82a3dcca2e35bed",
+          "source_vintage": "79ee412ad40cd5297f07ec23e3de8ed7848b24e9bdbdb69ac808a796d3dac51c",
           "coverage": {
             "reported_funds": 12,
             "expected_funds": 12,
@@ -1537,7 +1537,7 @@
         "scope": "US spot bitcoin ETFs covered by Farside",
         "unit": "USD millions",
         "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-        "source_vintage": "cb6f13cfd7e2816dfbedca635b112dba04c5003fcb73f541b82a3dcca2e35bed",
+        "source_vintage": "79ee412ad40cd5297f07ec23e3de8ed7848b24e9bdbdb69ac808a796d3dac51c",
         "coverage": {
           "expected_funds": 12,
           "reported_funds_per_session_min": 11,
@@ -1573,7 +1573,7 @@
         "scope": "US spot bitcoin ETFs covered by Farside",
         "unit": "USD millions",
         "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-        "source_vintage": "cb6f13cfd7e2816dfbedca635b112dba04c5003fcb73f541b82a3dcca2e35bed",
+        "source_vintage": "79ee412ad40cd5297f07ec23e3de8ed7848b24e9bdbdb69ac808a796d3dac51c",
         "coverage": {
           "reported_funds": 12,
           "expected_funds": 12,
@@ -1599,7 +1599,7 @@
           "scope": "US spot bitcoin ETFs covered by Farside",
           "unit": "USD millions",
           "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-          "source_vintage": "cb6f13cfd7e2816dfbedca635b112dba04c5003fcb73f541b82a3dcca2e35bed",
+          "source_vintage": "79ee412ad40cd5297f07ec23e3de8ed7848b24e9bdbdb69ac808a796d3dac51c",
           "coverage": {
             "reported_funds": 12,
             "expected_funds": 12,
@@ -1633,7 +1633,7 @@
           "scope": "US spot bitcoin ETFs covered by Farside",
           "unit": "USD millions",
           "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-          "source_vintage": "cb6f13cfd7e2816dfbedca635b112dba04c5003fcb73f541b82a3dcca2e35bed",
+          "source_vintage": "79ee412ad40cd5297f07ec23e3de8ed7848b24e9bdbdb69ac808a796d3dac51c",
           "coverage": {
             "reported_funds": 12,
             "expected_funds": 12,
@@ -1970,7 +1970,7 @@
             "start": "2026-12-14",
             "end": "2026-12-18",
             "sha256": "68dc49e6bb3f1f3185a67e7b1848f92bbae2f0fe8a0b054d9a323a2f820aee6f",
-            "retrieved_at": "2027-01-02T02:14:08.117859+00:00",
+            "retrieved_at": "2027-01-02T06:02:14.572449+00:00",
             "source_url": "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/q9bvm90000002zve-att/stock_1_w_20261214_20261218.xlsx"
           }
         ]
@@ -2091,7 +2091,7 @@
           {
             "date": "2026-12-31",
             "sha256": "2eada43f6b440a4b2923743e3dfff24245397df20e5611c4d14abdca85ffe0cd",
-            "retrieved_at": "2027-01-02T02:14:11.296208+00:00",
+            "retrieved_at": "2027-01-02T06:02:17.510665+00:00",
             "source_url": "https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261231e.js"
           }
         ]
@@ -2222,7 +2222,7 @@
           {
             "date": "2026-12-31",
             "sha256": "2eada43f6b440a4b2923743e3dfff24245397df20e5611c4d14abdca85ffe0cd",
-            "retrieved_at": "2027-01-02T02:14:11.296208+00:00",
+            "retrieved_at": "2027-01-02T06:02:17.510665+00:00",
             "source_url": "https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261231e.js"
           }
         ]
@@ -2370,7 +2370,7 @@
           {
             "date": "2026-12-31",
             "sha256": "2eada43f6b440a4b2923743e3dfff24245397df20e5611c4d14abdca85ffe0cd",
-            "retrieved_at": "2027-01-02T02:14:11.296208+00:00",
+            "retrieved_at": "2027-01-02T06:02:17.510665+00:00",
             "source_url": "https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_20261231e.js"
           }
         ],
@@ -2491,8 +2491,8 @@
         "evidence": [
           {
             "date": "2026-12-30",
-            "sha256": "e9ac9dc0e1365b9084f238a04c79990812e307066fc05b01b8bc772f3b3d542b",
-            "retrieved_at": "2027-01-02T02:14:11.350318+00:00",
+            "sha256": "24ef3323c4ad09cf6c5e7a43ec7f8e9a2d0a34537be777d60c639b58a0404739",
+            "retrieved_at": "2027-01-02T06:02:17.625343+00:00",
             "source_url": "https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd"
           }
         ]
@@ -2622,8 +2622,8 @@
           },
           {
             "date": "2026-12-30",
-            "sha256": "e9ac9dc0e1365b9084f238a04c79990812e307066fc05b01b8bc772f3b3d542b",
-            "retrieved_at": "2027-01-02T02:14:11.350318+00:00",
+            "sha256": "24ef3323c4ad09cf6c5e7a43ec7f8e9a2d0a34537be777d60c639b58a0404739",
+            "retrieved_at": "2027-01-02T06:02:17.625343+00:00",
             "source_url": "https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd"
           }
         ]
@@ -2933,8 +2933,8 @@
           },
           {
             "date": "2026-12-30",
-            "sha256": "e9ac9dc0e1365b9084f238a04c79990812e307066fc05b01b8bc772f3b3d542b",
-            "retrieved_at": "2027-01-02T02:14:11.350318+00:00",
+            "sha256": "24ef3323c4ad09cf6c5e7a43ec7f8e9a2d0a34537be777d60c639b58a0404739",
+            "retrieved_at": "2027-01-02T06:02:17.625343+00:00",
             "source_url": "https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd"
           }
         ]
@@ -3565,7 +3565,7 @@
           {
             "date": "2026-12-31",
             "sha256": "1821fc7f306aa7ba9cae1e6da63ded38dbbc25d3cf624641c2b350f5d9b9e9d5",
-            "retrieved_at": "2027-01-02T02:14:11.595674+00:00",
+            "retrieved_at": "2027-01-02T06:02:18.062965+00:00",
             "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261231&type=day&response=json"
           }
         ],
@@ -3702,7 +3702,7 @@
           {
             "date": "2026-12-31",
             "sha256": "1821fc7f306aa7ba9cae1e6da63ded38dbbc25d3cf624641c2b350f5d9b9e9d5",
-            "retrieved_at": "2027-01-02T02:14:11.595674+00:00",
+            "retrieved_at": "2027-01-02T06:02:18.062965+00:00",
             "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261231&type=day&response=json"
           }
         ],
@@ -4019,7 +4019,7 @@
           {
             "date": "2026-12-31",
             "sha256": "1821fc7f306aa7ba9cae1e6da63ded38dbbc25d3cf624641c2b350f5d9b9e9d5",
-            "retrieved_at": "2027-01-02T02:14:11.595674+00:00",
+            "retrieved_at": "2027-01-02T06:02:18.062965+00:00",
             "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261231&type=day&response=json"
           }
         ],
@@ -4075,9 +4075,9 @@
       "session_time_note": "Regular local close/auction upper bound; early-close exact minute not verified. Only after 30-minute buffer.",
       "status": "reported",
       "source_scope": "Yahoo Finance cash index historical daily quote; secondary; not ETF or actual flow",
-      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EHSI?period1=1797128058&period2=1798856058&interval=1d&includePrePost=false",
-      "retrieved_at": "2027-01-02T02:14:18.210482+00:00",
-      "sha256": "9a894d857829a7a0899c8b0b35e844b91c68aa34d0159175036440cb248cf463",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EHSI?period1=1797141742&period2=1798869742&interval=1d&includePrePost=false",
+      "retrieved_at": "2027-01-02T06:02:22.359746+00:00",
+      "sha256": "9bc8a472970459e7c5c0d4120777287e8aa10a7dca222b05cc4680a29dd4ecb7",
       "expected_latest_weekday": "2026-12-31",
       "expected_latest_session": "2026-12-31",
       "calendar_confirmed_closures": {
@@ -4101,9 +4101,9 @@
       "session_time_note": "Regular local close/auction upper bound; early-close exact minute not verified. Only after 30-minute buffer.",
       "status": "reported",
       "source_scope": "Yahoo Finance cash index historical daily quote; secondary; not ETF or actual flow",
-      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/000001.SS?period1=1797128058&period2=1798856058&interval=1d&includePrePost=false",
-      "retrieved_at": "2027-01-02T02:14:18.207117+00:00",
-      "sha256": "fd2865d206deb8b2136856a2b37f0e72965721741c55136ef8ee8a844dd42e5d",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/000001.SS?period1=1797141742&period2=1798869742&interval=1d&includePrePost=false",
+      "retrieved_at": "2027-01-02T06:02:22.355784+00:00",
+      "sha256": "6a09a62b5909f17d7b78e86c3ed6526e7c51ba367e38e9c2ad1e9a559a288f21",
       "expected_latest_weekday": "2026-12-31",
       "expected_latest_session": "2026-12-31",
       "calendar_confirmed_closures": {
@@ -4127,9 +4127,9 @@
       "session_time_note": "Regular local close/auction upper bound; early-close exact minute not verified. Only after 30-minute buffer.",
       "status": "reported",
       "source_scope": "Yahoo Finance cash index historical daily quote; secondary; not ETF or actual flow",
-      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11?period1=1797128058&period2=1798856058&interval=1d&includePrePost=false",
-      "retrieved_at": "2027-01-02T02:14:18.209529+00:00",
-      "sha256": "7fec55df06da9467cedfdeed8460dc9cbfc2cfeb831ec6a993fe447bb6191e69",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11?period1=1797141742&period2=1798869742&interval=1d&includePrePost=false",
+      "retrieved_at": "2027-01-02T06:02:22.356970+00:00",
+      "sha256": "e26fcddade359df681f0c39aef4119a7c9ed6a67ee2b0fa3664ec906ccdb8a18",
       "expected_latest_weekday": "2026-12-30",
       "expected_latest_session": "2026-12-30",
       "calendar_confirmed_closures": {
@@ -4154,9 +4154,9 @@
       "session_time_note": "Regular local close/auction upper bound; early-close exact minute not verified. Only after 30-minute buffer.",
       "status": "reported",
       "source_scope": "Yahoo Finance cash index historical daily quote; secondary; not ETF or actual flow",
-      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETWII?period1=1797128058&period2=1798856058&interval=1d&includePrePost=false",
-      "retrieved_at": "2027-01-02T02:14:18.211862+00:00",
-      "sha256": "b3d48736ee93fe1297a76f707d1ecb9d923eac3b61500e4b8a5729eb14a03d32",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETWII?period1=1797141742&period2=1798869742&interval=1d&includePrePost=false",
+      "retrieved_at": "2027-01-02T06:02:22.353613+00:00",
+      "sha256": "9e3b53528100afd6a10f57e460bedb0b0fd0ad8ac7888d837a8439f7167b82c1",
       "expected_latest_weekday": "2026-12-31",
       "expected_latest_session": "2026-12-31",
       "calendar_confirmed_closures": {
@@ -4180,9 +4180,9 @@
       "session_time_note": "Regular local close/auction upper bound; early-close exact minute not verified. Only after 30-minute buffer.",
       "status": "reported",
       "source_scope": "Yahoo Finance cash index historical daily quote; secondary; not ETF or actual flow",
-      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EN225?period1=1797128058&period2=1798856058&interval=1d&includePrePost=false",
-      "retrieved_at": "2027-01-02T02:14:18.210913+00:00",
-      "sha256": "52b0e1ca1103bcf7e72cfeec5c3e50bcd95ecef35504d0bf6c0de3f4ca7f070d",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EN225?period1=1797141742&period2=1798869742&interval=1d&includePrePost=false",
+      "retrieved_at": "2027-01-02T06:02:22.352328+00:00",
+      "sha256": "840db07fb09b413bea37fdaf2c5ba1bfea81c24a3aeedcdc43e304df65234839",
       "expected_latest_weekday": "2026-12-30",
       "expected_latest_session": "2026-12-30",
       "calendar_confirmed_closures": {

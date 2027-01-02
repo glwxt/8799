@@ -1,7 +1,7 @@
 # GLT 运行状态
 
-评分检查截点：2027-01-02T02:14:18+00:00
-采集证据时间：2027-01-02T10:13:51.217371+08:00（台湾时间）
+评分检查截点：2027-01-02T06:02:22+00:00
+采集证据时间：2027-01-02T14:01:54.712649+08:00（台湾时间）
 FRED：10/10 条成功，状态 OK
 评分输入覆盖：0%；可计分覆盖：0%
 正式综合分发布条件：未通过
@@ -32,7 +32,7 @@ FRED：10/10 条成功，状态 OK
 
 ## 财政部与台湾证交所
 
-采集时间：2027-01-02T10:13:54.426830+08:00（台湾时间）
+采集时间：2027-01-02T14:01:58.568347+08:00（台湾时间）
 
 | 指标 | 观测日 | 数值 | 单位 | 口径 |
 | --- | --- | ---: | --- | --- |
@@ -41,7 +41,7 @@ FRED：10/10 条成功，状态 OK
 
 ## 实际资金流采集证据
 
-采集开始：2027-01-02T02:14:05.400334+00:00（UTC）
+采集开始：2027-01-02T06:02:12.398160+00:00（UTC）
 
 | 指标与来源 | 统计日或周末 | 频率 | 净流 | 单位 | 状态 |
 | --- | --- | --- | ---: | --- | --- |
@@ -54,7 +54,7 @@ FRED：10/10 条成功，状态 OK
 | [亚洲股票](https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-31) | 2026-12-31 | daily | 14669502300 | CNY | 来源估计 1/1 |
 | [亚洲股票](https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261231&type=day&response=json) | 2026-12-31 | daily | -21471246986 | TWD | 已报告 |
 
-资金流采集异常：asia_Hong_Kong（2026-12-16: ValueError: substring not found; 2026-12-03: ValueError: substring not found; 2026-11-27: ValueError: substring not found）、asia_Mainland_China（2026-11-27: ValueError: same-day or previous verified-session NAV absent; do not bridge gap; 2026-11-26: ValueError: same-day or previous verified-session NAV absent; do not bridge gap; 2026-11-25: ValueError: same-day or previous verified-session NAV absent; do not bridge gap; 2026-11-24: ValueError: same-day or previous verified-session NAV absent; do not bridge gap; 2026-11-23: ValueError: same-day or previous verified-session NAV absent; do not bridge gap; 2026-11-20: ValueError: same-day or previous verified-session NAV absent; do not bridge gap; 2026-11-19: ValueError: same-day or previous verified-session NAV absent; do not bridge gap）、ici（https://www.ici.org/research/stats/etf_flows: HTTPError: HTTP Error 403: Forbidden; https://www.iciglobal.org/research/stats/etf_flows: HTTPError: HTTP Error 403: Forbidden; https://www.ici.org/etf_flows_data_2027.xls: HTTPError: HTTP Error 403: Forbidden; https://www.iciglobal.org/etf_flows_data_2027.xls: HTTPError: HTTP Error 403: Forbidden）。
+资金流采集异常：asia_Hong_Kong（2026-12-16: ValueError: substring not found; 2026-12-03: ValueError: substring not found; 2026-11-27: ValueError: substring not found）、asia_Mainland_China（newest observation carried from prior verified retrieval; 2026-12-31: HTTPError: HTTP Error 403: Forbidden）、ici（https://www.ici.org/research/stats/etf_flows: HTTPError: HTTP Error 403: Forbidden; https://www.iciglobal.org/research/stats/etf_flows: HTTPError: HTTP Error 403: Forbidden; https://www.ici.org/etf_flows_data_2027.xls: HTTPError: HTTP Error 403: Forbidden; https://www.iciglobal.org/etf_flows_data_2027.xls: HTTPError: HTTP Error 403: Forbidden）。
 
 [采集原始记录与披露时点](l4_scheduled_latest.json)
 
